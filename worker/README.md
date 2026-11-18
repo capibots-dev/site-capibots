@@ -64,6 +64,10 @@ Em `wrangler.toml`, preencha `PIX_CHAVE` (a chave Pix que recebe), confira `PIX_
 Como funciona:
 
 - Cada pedido ocupa uma faixa contínua (ex.: 501 a 505). O contador avança de forma atômica, então dois pedidos nunca recebem o mesmo número.
+- Pedidos fora do site (venda presencial) são cadastrados em `/rifa/admin` > "Novo pedido"; reservam os números na hora e podem já nascer como pagos.
+- Venda por criança: cada uma tem um link `/rifa?v=<slug de team.json>` (botão "Copiar link" em `/rifa/admin`). O pedido fica creditado a ela e a equipe pode passar o crédito a um colega pelo seletor do pedido. O físico (bloquinhos 1 a 500) é lançado à mão no mesmo painel, com a meta de cada criança.
+- O último número digital à venda pode ser ampliado em `/rifa/admin` ("Último número digital à venda"), sem novo deploy. O valor fica na tabela `rifa_config` e prevalece sobre `RIFA_ULTIMO`.
+- Ao atualizar um banco já existente: aplique `schema.sql` de novo (cria as tabelas novas) e rode o `ALTER TABLE` indicado no fim dele.
 - Os números não expiram. Se alguém desistir, cancele o pedido em `/rifa/admin`; os números cancelados ficam de fora do sorteio e não são reaproveitados.
 - O Pix é estático: o banco não avisa o site. Para conferir, compare nome e valor no extrato com a lista de "Aguardando".
 - O comprador acompanha o bilhete por um endereço com código aleatório (`/rifa/pedido/<id>`); ele só vê o primeiro nome, nunca telefone ou e-mail.

@@ -17,5 +17,23 @@ CREATE TABLE IF NOT EXISTS rifa_pedidos (
   valor_centavos INTEGER NOT NULL,
   status TEXT NOT NULL DEFAULT 'aguardando',
   criado_em TEXT NOT NULL,
-  pago_em TEXT
+  pago_em TEXT,
+  vendedor TEXT
+);
+
+-- 'vendedor' é a criança que leva o crédito do pedido digital (slug de team.json); a equipe pode trocar no admin.
+-- Em banco já existente a coluna não nasce sozinha, rode uma vez:
+--   npx wrangler d1 execute capibots-rifa --remote --command "ALTER TABLE rifa_pedidos ADD COLUMN vendedor TEXT"
+
+-- Meta e vendas dos bloquinhos físicos (1 a 500), lançadas à mão no admin
+CREATE TABLE IF NOT EXISTS rifa_vendedores (
+  slug TEXT PRIMARY KEY,
+  meta INTEGER NOT NULL DEFAULT 56,
+  fisico INTEGER NOT NULL DEFAULT 0
+);
+
+-- Ajustes feitos pelo admin (hoje só 'ultimo': último número digital à venda)
+CREATE TABLE IF NOT EXISTS rifa_config (
+  chave TEXT PRIMARY KEY,
+  valor TEXT NOT NULL
 );

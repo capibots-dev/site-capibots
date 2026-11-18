@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
+import team from '@/data/team.json';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Card, CardContent } from '@/components/ui/card';
@@ -16,6 +17,9 @@ const ATALHOS = [1, 5, 10, 20];
 
 const Rifa = () => {
   const navigate = useNavigate();
+  const [params] = useSearchParams();
+  // Link pessoal de cada criança: /rifa?v=<slug do team.json>. O pedido conta para ela.
+  const vendedor = team.find((m) => m.slug === params.get('v'));
   const [info, setInfo] = useState<RifaInfo | null>(null);
   const [falhaInfo, setFalhaInfo] = useState(false);
   const [quantidade, setQuantidade] = useState(5);
@@ -48,9 +52,9 @@ const Rifa = () => {
     try {
       const { pedido } = await chamarRifa<{ pedido: RifaPedido }>('reservar', {
         metodo: 'POST',
-        corpo: { nome, telefone, email, quantidade, consentimento, site },
+        corpo: { nome, telefone, email, quantidade, consentimento, site, vendedor: vendedor?.slug },
       });
-      trackEvent('rifa_reserva', { quantidade });
+      trackEvent('rifa_reserva', { quantidade, vendedor: vendedor?.slug ?? 'site' });
       navigate(`/rifa/pedido/${pedido.id}`);
     } catch (err) {
       setErro(err instanceof Error ? err.message : 'Não foi possível reservar os bilhetes.');
@@ -80,6 +84,10 @@ const Rifa = () => {
                 {RIFA_PREMIO && <p><strong>Prêmio:</strong> {RIFA_PREMIO}</p>}
                 {RIFA_DATA_SORTEIO && <p><strong>Sorteio:</strong> {RIFA_DATA_SORTEIO}</p>}
               </div>
+            )}
+
+            {vendedor && (
+              <p className="text-center text-sm">Você está comprando pelo link de <strong>{vendedor.name}</strong>. Obrigado por ajudar!</p>
             )}
 
             {falhaInfo && <p className="text-sm text-destructive" role="alert">Não foi possível carregar a rifa agora. Tente de novo em instantes.</p>}

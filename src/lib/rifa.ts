@@ -5,6 +5,9 @@ export const RIFA_PREMIO =
   '2 sorteios, cada um com um combo família: 2 pizzas grandes + refrigerante. Quem morar fora de Uberlândia pode optar por receber R$ 200 em dinheiro.';
 export const RIFA_DATA_SORTEIO = '26 de novembro de 2026';
 
+// Meta de cada criança nos bloquinhos físicos (1 a 500 divididos entre 9)
+export const META_PADRAO = 56;
+
 export type StatusPedido = 'aguardando' | 'pago' | 'cancelado';
 
 export type RifaInfo = { precoCentavos: number; primeiro: number; ultimo: number; restantes: number; maxPorPedido: number };
