@@ -1712,5 +1712,31 @@
     "excerpt": "O trabalho de Mérito Científico sobre estudar sem conexão está aberto no Zenodo, com DOI e licença livre, para quem quiser ler, citar ou reaproveitar.",
     "content": "A pesquisa da Capibots sobre estudar sem conexão agora tem DOI. No dia 21 de novembro, a equipe publicou o trabalho de Mérito Científico no Zenodo, o repositório aberto mantido pelo CERN, e qualquer pessoa pode ler, baixar e citar o texto sem pedir permissão a ninguém.\n\n## O que foi publicado\n\nO arquivo é a versão nacional do trabalho, em português, com o título **Aprender sem conexão: desigualdade digital e apoio ao estudo offline para crianças sem internet de qualidade**. Ele reúne o caminho inteiro da pesquisa: os dados oficiais (Censo Escolar, TIC Domicílios, TIC Kids Online Brasil, TIC Educação e PISA), a visita à escola rural, o questionário aplicado a 46 estudantes e o desenvolvimento do Capi-Aprende.\n\nUm dos números que mais pesaram: quase todos os estudantes ouvidos têm internet em casa, mas o equipamento separa os grupos. Na escola rural, 15 de 26 estudantes não têm computador nem tablet.\n\n## O que o experimento mostrou\n\nEm novembro, 26 estudantes do 5º ano de duas escolas fizeram pré-teste e pós-teste, estudando no aplicativo ou numa apostila impressa. Na ESEBA/UFU, os dois grupos tiveram o mesmo ganho, de 0,75 acerto em provas de dez questões. Na Escola Municipal Dom Bosco, na zona rural, o grupo do aplicativo ganhou 1,40 acerto e o da apostila perdeu 0,80. O aplicativo funcionou sem nenhuma conexão nas duas escolas.\n\nSão grupos pequenos, e o texto diz isso. Mesmo assim, o resultado aponta uma direção que a equipe quer continuar testando.\n\n## Por que o Zenodo\n\nO trabalho foi submetido ao Torneio Brasil de Robótica 2026 e alinhado ao ODS 4 da ONU, educação de qualidade. A equipe decidiu abrir o texto porque a pesquisa só serve se outras pessoas puderem conferir, criticar e aproveitar o que a equipe aprendeu. O arquivo usa a licença Creative Commons Atribuição 4.0: dá para compartilhar e adaptar, desde que citando a autoria.\n\nLer e baixar: [doi.org/10.5281/zenodo.24424015](https://doi.org/10.5281/zenodo.24424015)\n\nQuer ver o resultado funcionando? O protótipo navegável do Capi-Aprende está em [capiaprende.capibots.com.br](https://capiaprende.capibots.com.br/).",
     "featured": false
+  },
+  {
+    "id": "capibots-2-lugar-feira-ciencia-viva",
+    "title": "Capibots conquista o 2º lugar na feira Ciência Viva, da UFU",
+    "date": "2026-11-19",
+    "season": 2026,
+    "author": "Equipe Capibots",
+    "category": "Competições",
+    "readTime": "2 min",
+    "image": "/images/blog/ciencia-viva-2-lugar.jpg",
+    "excerpt": "A pesquisa sobre estudar sem conexão ficou em segundo lugar na categoria Ensino Fundamental 1 da 31ª Feira Ciência Viva.",
+    "content": "A pesquisa da Capibots ficou em 2º lugar na categoria Ensino Fundamental 1 da 31ª Feira Ciência Viva, da Universidade Federal de Uberlândia. O resultado saiu em 19 de novembro, três dias depois da apresentação no campus Santa Mônica.\n\n## A feira\n\nA Ciência Viva é organizada pelo Museu Diversão com Ciência e Arte (Dica), do Instituto de Física da UFU, e faz parte da Semana Nacional de Ciência e Tecnologia. O tema de 2026 foi \"Ciência Delas\". Por isso a equipe escolheu a Gabriela, a Luísa e a Sophia para apresentar o trabalho, com a orientação da técnica Lorena e da mentora Luciana.\n\n## O que elas levaram\n\nO trabalho que concorreu é o mesmo de todo o segundo semestre: a pesquisa sobre quem estuda sem internet de qualidade, com os dados oficiais, os 46 estudantes ouvidos em duas escolas e o Capi-Aprende, o aplicativo que funciona sem conexão. Os resultados estão em [46 crianças responderam](/blog/capibots-resultados-pesquisa-46-criancas), e o texto completo está no [Zenodo](https://doi.org/10.5281/zenodo.24424015).\n\n## O troféu\n\nNa foto, o troféu da premiação, em acrílico rosa, com o 2º lugar e o logotipo da UFU, do Instituto de Física e do Dica. Três integrantes de 10 e 11 anos apresentaram uma pesquisa feita pela equipe numa feira da universidade, e a Capibots volta com um lugar no pódio.\n\nObrigado a quem votou na página do trabalho e mandou o link para a família. A equipe agora volta o foco para os treinos da Final Nacional, em Curitiba, de 11 a 13 de dezembro.",
+    "featured": false
+  },
+  {
+    "id": "capibots-capi-aprende-uber-hub-code-club",
+    "title": "Capibots apresenta o Capi-Aprende ao Uber Hub Code Club",
+    "date": "2026-11-19",
+    "season": 2026,
+    "author": "Equipe Capibots",
+    "category": "Divulgação",
+    "readTime": "2 min",
+    "image": "/images/blog/capi-aprende-uberhub.jpg",
+    "excerpt": "Walber Schwartz, diretor do Uber Hub Code Club, viu a IA do aplicativo continuar respondendo com o tablet em modo avião e conversou com a equipe sobre o futuro do projeto.",
+    "content": "Na quinta-feira, 19 de novembro, a Capibots apresentou o Capi-Aprende a Walber Schwartz, diretor do Uber Hub Code Club, que foi ao colégio em nome da instituição. O Uber Hub incentiva a inovação em tecnologia em Uberlândia. A reunião foi no Colégio Batista Mineiro.\n\n## Como foi\n\nNa foto, as crianças da equipe em pé, de uniforme, diante dos visitantes. A equipe apresentou a solução e fez uma demonstração do Capi-Aprende. Para provar que ele funciona sem internet, colocou o tablet em modo avião, e a IA continuou respondendo normalmente.\n\nDepois, a conversa foi sobre o futuro: as possibilidades de ampliar o projeto e de ele continuar depois do torneio.\n\n## E agora?\n\nNenhuma parceria foi fechada, e a equipe prefere dizer isso com clareza. O que existe é uma conversa aberta com mais uma instituição, que se soma à reunião com a [Prefeitura](/blog/capibots-capi-aprende-prefeitura-uberlandia) e à visita do assessor da Câmara Municipal, contadas em [Como o Capi-Aprende pode se tornar uma política pública](/blog/capibots-capi-aprende-politica-publica).\n\nQuer ver o aplicativo? O protótipo e o tutorial estão em [capiaprende.capibots.com.br](https://capiaprende.capibots.com.br).",
+    "featured": false
   }
 ]

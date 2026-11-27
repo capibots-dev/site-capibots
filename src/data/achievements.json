@@ -62,5 +62,17 @@
     "description": "No Regional do TBR em Ituiutaba (MG), no dia 31 de outubro, a equipe Capibots terminou em 3º lugar geral na Kids 2 e garantiu vaga na Final Nacional, que acontece de 11 a 13 de dezembro, em Curitiba (PR).",
     "image": "/images/blog/regional-tbr-2026-equipe.jpg",
     "highlight": true
+  },
+  {
+    "id": "feira-ciencia-viva-2026",
+    "year": "2026",
+    "date": "Novembro 2026",
+    "title": "31ª Feira Ciência Viva — UFU",
+    "awards": [
+      "2º lugar — Ensino Fundamental 1"
+    ],
+    "description": "Com a pesquisa sobre estudo sem conexão e o aplicativo Capi-Aprende, a equipe foi representada por Gabriela, Luísa e Sophia na feira da Universidade Federal de Uberlândia, cujo tema de 2026 foi \"Ciência Delas\", e conquistou o 2º lugar na categoria Ensino Fundamental 1.",
+    "image": "/images/blog/ciencia-viva-2-lugar.jpg",
+    "highlight": true
   }
 ]
