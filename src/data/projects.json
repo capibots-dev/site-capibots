@@ -88,7 +88,7 @@
       "Canva"
     ],
     "category": "Kids 2",
-    "progress": 85,
+    "progress": 99,
     "challenges": [
       "Compreender e pesquisar um tema novo com profundidade (ODS 4)",
       "Desenvolver uma solução científica inovadora para o contexto educacional",
@@ -143,7 +143,7 @@
         { "title": "Dados públicos", "summary": "O que o Cetic.br e o Censo Escolar dizem sobre internet nas escolas brasileiras.", "status": "concluida", "posts": ["capibots-dados-oficiais-internet-escolas", "capibots-maquete-conectividade"] },
         { "title": "Pesquisa de campo", "summary": "A conversa com a escola rural, a visita das crianças, os cuidados ao ouvir crianças e o formulário online.", "status": "concluida", "posts": ["capibots-primeira-conversa-escola-rural", "capibots-pesquisa-com-criancas-cuidados", "capibots-visita-escola-dom-bosco", "capibots-pesquisa-formulario-online"] },
         { "title": "Resultados", "summary": "Os números do diagnóstico feito com 46 crianças.", "status": "concluida", "posts": ["capibots-resultados-pesquisa-46-criancas"] },
-        { "title": "Solução", "summary": "O Capi-Aprende, com protótipo navegável aberto ao público e aplicativo com conteúdos do 5º ano.", "status": "andamento", "posts": ["capibots-prototipo-capi-aprende", "capibots-capi-aprende-aplicativo"] }
+        { "title": "Solução", "summary": "O Capi-Aprende, com protótipo navegável aberto ao público e aplicativo com conteúdos do 5º ano.", "status": "concluida", "posts": ["capibots-prototipo-capi-aprende", "capibots-capi-aprende-aplicativo"] }
       ]
     },
     "timeline": [

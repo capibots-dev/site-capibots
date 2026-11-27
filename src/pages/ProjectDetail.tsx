@@ -48,6 +48,20 @@ const ProjectDetail = () => {
         .sort((a, b) => b.date.localeCompare(a.date))
     : [];
 
+  // Etapas do torneio: cada treino entra na etapa para a qual preparava (data limite = fim da etapa anterior)
+  const diaryStages = [
+    { id: 'nacional', label: 'Preparação para o Nacional', until: '9999-12-31' },
+    { id: 'regional', label: 'Preparação para o Regional', until: '2026-10-31' },
+    { id: 'interno', label: 'Preparação para o Interno', until: '2026-06-30' },
+  ]
+    .map((stage, i, all) => ({
+      ...stage,
+      posts: diaryPosts.filter(
+        (p) => p.date <= stage.until && (i === all.length - 1 || p.date > all[i + 1].until)
+      ),
+    }))
+    .filter((stage) => stage.posts.length > 0);
+
   const seasonNews = project
     ? blogData
         .filter((p) => p.season === project.season && p.date <= today && SEASON_NEWS_CATEGORIES.includes(p.category))
@@ -349,30 +363,44 @@ const ProjectDetail = () => {
                   <CardContent className="p-6">
                     <h2 className="text-2xl font-bold mb-2 text-gradient">Diário de Bordo dos Treinos</h2>
                     <p className="text-sm text-muted-foreground mb-4">
-                      O registro de cada encontro de treino da temporada, do mais recente ao mais antigo. Clique para ler.
+                      O registro de cada encontro de treino da temporada, separado por etapa, do mais recente ao mais antigo. Clique para expandir.
                     </p>
-                    <Accordion type="multiple">
-                      {diaryPosts.map((post) => (
-                        <AccordionItem key={post.id} value={post.id}>
-                          <AccordionTrigger className="group gap-4 text-left hover:no-underline">
-                            <span className="flex w-32 shrink-0 items-center gap-2 text-sm font-normal text-muted-foreground whitespace-nowrap">
-                              <Calendar className="h-4 w-4 text-primary" />
-                              {post.date.split('-').reverse().join('/')}
-                            </span>
-                            <span className="flex-1 text-sm font-semibold text-slate-700 transition-colors group-hover:text-primary">
-                              {post.title.replace(/^Treino de \d{2}\/\d{2}: /, '').replace(/^./, (c) => c.toUpperCase())}
+                    <Accordion type="multiple" defaultValue={['nacional']} className="space-y-3">
+                      {diaryStages.map((stage) => (
+                        <AccordionItem key={stage.id} value={stage.id} className="rounded-lg border px-4">
+                          <AccordionTrigger className="text-left hover:no-underline">
+                            <span className="flex flex-wrap items-center gap-2 font-semibold">
+                              {stage.label}
+                              <Badge variant="secondary">{stage.posts.length} {stage.posts.length === 1 ? 'treino' : 'treinos'}</Badge>
                             </span>
                           </AccordionTrigger>
                           <AccordionContent>
-                            <div className="space-y-2 text-sm text-muted-foreground">
-                              {post.content.split('\n').filter(Boolean).map((line, i) => (
-                                <p key={i}>
-                                  {line.split(/\*\*(.+?)\*\*/g).map((part, j) =>
-                                    j % 2 === 1 ? <strong key={j} className="font-semibold text-foreground">{part}</strong> : part
-                                  )}
-                                </p>
-                              ))}
-                            </div>
+                          <Accordion type="multiple">
+                            {stage.posts.map((post) => (
+                              <AccordionItem key={post.id} value={post.id}>
+                                <AccordionTrigger className="group gap-4 text-left hover:no-underline">
+                                  <span className="flex w-32 shrink-0 items-center gap-2 text-sm font-normal text-muted-foreground whitespace-nowrap">
+                                    <Calendar className="h-4 w-4 text-primary" />
+                                    {post.date.split('-').reverse().join('/')}
+                                  </span>
+                                  <span className="flex-1 text-sm font-semibold text-slate-700 transition-colors group-hover:text-primary">
+                                    {post.title.replace(/^Treino de \d{2}\/\d{2}: /, '').replace(/^./, (c) => c.toUpperCase())}
+                                  </span>
+                                </AccordionTrigger>
+                                <AccordionContent>
+                                  <div className="space-y-2 text-sm text-muted-foreground">
+                                    {post.content.split('\n').filter(Boolean).map((line, i) => (
+                                      <p key={i}>
+                                        {line.split(/\*\*(.+?)\*\*/g).map((part, j) =>
+                                          j % 2 === 1 ? <strong key={j} className="font-semibold text-foreground">{part}</strong> : part
+                                        )}
+                                      </p>
+                                    ))}
+                                  </div>
+                                </AccordionContent>
+                              </AccordionItem>
+                            ))}
+                          </Accordion>
                           </AccordionContent>
                         </AccordionItem>
                       ))}
