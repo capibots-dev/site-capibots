@@ -8,6 +8,7 @@ import { Calendar, User, ArrowLeft, Share2, Play } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { useEffect, useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
+import { TestimonialFull } from '@/components/Testimonials';
 import blogData from '@/data/blog.json';
 import { isNewsPost } from '@/lib/blog';
 import { trackEvent } from '@/lib/analytics';
@@ -100,6 +101,7 @@ const YouTubeEmbed = ({ id, vertical, title }: { id: string; vertical: boolean; 
 
 const IMAGE_LINE = /^!\[([^\]]*)\]\(([^)]+)\)\s*$/;
 const GALLERY_MARKER = '[galeria]';
+const TESTIMONIAL_LINE = /^\[depoimento:([\w-]+)\]\s*$/;
 
 const BlogPost = () => {
   const { slug } = useParams();
@@ -458,6 +460,10 @@ const BlogPost = () => {
                   {contentLines.map((paragraph, index) => {
                     if (paragraph.trim() === GALLERY_MARKER) {
                       return gallery.length > 0 ? renderGallery(gallery, index) : null;
+                    }
+                    const testimonialMatch = paragraph.match(TESTIMONIAL_LINE);
+                    if (testimonialMatch) {
+                      return <TestimonialFull key={index} id={testimonialMatch[1]} />;
                     }
                     const youtubeMatch = paragraph.match(YOUTUBE_LINE);
                     const video = youtubeMatch ? parseYouTube(youtubeMatch[1]) : null;

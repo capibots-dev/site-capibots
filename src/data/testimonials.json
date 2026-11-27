@@ -1,0 +1,48 @@
+[
+  {
+    "id": "fernanda-cristina-campos",
+    "season": 2026,
+    "name": "Fernanda Cristina Campos",
+    "role": "Professora regente do 5º ano A",
+    "organization": "ESEBA/UFU",
+    "date": "2026-11-23",
+    "quote": "Ponto positivo do aplicativo é essa autonomia que é dada ao estudante, ao fazer os exercícios, ao revisar o conteúdo.",
+    "passages": [
+      "Percebemos que os estudantes do quinto ano A ficaram interessados durante todo o processo de aplicação dos exercícios. Houve envolvimento, houve participação, houve dúvidas, mas logo elas foram esclarecidas pelos aplicadores, o que demonstrou interesse e empenho ao responder as perguntas.",
+      "O aplicativo ofereceu uma excelente contribuição à consolidação do conhecimento, do conteúdo aplicado.",
+      "Ponto positivo do aplicativo é essa autonomia que é dada ao estudante, ao fazer os exercícios, ao revisar o conteúdo. [...] E penso que esse tipo de ferramenta pode ser oferecida não só para os quintos anos, como para as outras séries também.",
+      "Um ponto positivo a ser acrescentado é o empenho da equipe ao atender os estudantes durante a aplicação do conteúdo."
+    ],
+    "post": "capibots-o-que-dizem-sobre-o-capi-aprende"
+  },
+  {
+    "id": "thaynan-salviano",
+    "season": 2026,
+    "name": "Thaynan Salviano",
+    "role": "Secretário Municipal da Juventude",
+    "organization": "Prefeitura de Uberlândia",
+    "date": "2026-11-24",
+    "quote": "É uma forma de inclusão social muito efetiva e de causar igualdade dentro de uma sala de aula, que afinal de contas é o objetivo de toda a escola e de todo o professor.",
+    "passages": [
+      "Eles nos apresentaram uma solução de um problema real, que a gente ainda enfrenta em nossas escolas, principalmente na zona rural, que se dá pela falta de conectividade ou mesmo pela qualidade da conexão à internet.",
+      "A plataforma apresenta uma solução que permite ao aluno continuar estudando sem ter a necessidade da conexão de internet, com a mesma interatividade, com as mesmas ferramentas que ele poderia usar se estivesse conectado, mas agora com um ganho a mais, que é essa acessibilidade para ele, no caso de uma criança que não tem acesso de boa qualidade dentro de sua casa.",
+      "Eu acredito ter um potencial muito alto, especialmente em crianças de famílias que vivem em vulnerabilidade social e econômica. [...] Então ajuda bastante, e é uma forma de inclusão social muito efetiva e de causar igualdade dentro de uma sala de aula, que afinal de contas é o objetivo de toda a escola e de todo o professor.",
+      "A apresentação foi impecável, a capacidade de desenvolver uma solução que integra educação e tecnologia, ainda trazendo um dos ODS da ONU. [...] A gente espera poder apresentar em algumas escolas da rede municipal e por que não adotar o Capibots em algum momento, se assim for do interesse da equipe e a gente conseguir viabilidade para isso."
+    ],
+    "post": "capibots-o-que-dizem-sobre-o-capi-aprende"
+  },
+  {
+    "id": "carla-barbosa-alves",
+    "season": 2026,
+    "name": "Carla Barbosa Alves",
+    "role": "Diretora Pedagógica da Secretaria Municipal de Educação",
+    "organization": "Prefeitura de Uberlândia",
+    "date": "2026-11-25",
+    "quote": "As dificuldades de estudar sem acesso à internet às vezes podem limitar o acesso a informações mais ampliadas. Mas isso não pode ser um motivo para que os estudantes não tenham acesso à aprendizagem [...], garantindo a equidade.",
+    "passages": [
+      "Considerando os desafios da educação, as dificuldades de estudar sem acesso à internet às vezes podem limitar o acesso a informações mais ampliadas. Mas isso não pode ser um motivo para que os estudantes não tenham acesso à aprendizagem, aos conhecimentos necessários para o melhor desenvolvimento, garantindo a equidade.",
+      "Com certeza o aplicativo criado, sendo possível desenvolver atividades sem que seja necessariamente utilizada a internet, mas no formato offline, beneficiará e muito aqueles estudantes que não têm um acesso contínuo à internet, ou que é uma internet que não chega da maneira mais adequada."
+    ],
+    "post": "capibots-o-que-dizem-sobre-o-capi-aprende"
+  }
+]

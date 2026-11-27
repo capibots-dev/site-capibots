@@ -46,6 +46,7 @@ All content is stored as static JSON in `src/data/`:
 - **`projects.json`** — Projects with id (used as slug), technologies, timeline, team members, etc.
 - **`blog.json`** — Blog posts with id (used as slug), content in Markdown-like plain text, and a `featured: boolean` flag.
 - **`achievements.json`** — Competition awards and highlights.
+- **`testimonials.json`** — Testimonials of people who saw the work (`id, season, name, role, organization, date, quote, passages[], post`). `quote` is the short excerpt shown in the strip on the season page (`TestimonialsStrip` in `src/components/Testimonials.tsx`); `passages` are the full excerpts; `post` is the blog post id linked from the strip. Only verbatim excerpts from the transcriptions, and only with the person's authorization.
 
 Pages import these JSON files directly; there is no API or CMS. To add/edit content, edit the relevant JSON file.
 
@@ -60,6 +61,8 @@ Optional `images` field: list of photos shown as a gallery (grid with click-to-e
 Photos can also go in the middle of the text, with lines in `content`: `![descrição](/images/blog/foto.jpg)` shows one photo (full width); consecutive image lines form a grid with the same click-to-enlarge. The line `[galeria]` places the `images` gallery at that point (when present, the gallery no longer appears after the cover image).
 
 YouTube videos go in `content` as a line `[youtube](https://youtube.com/shorts/ID "legenda opcional")`; any YouTube URL format works (watch, youtu.be, shorts, embed). It shows the thumbnail with a play button and only loads the player (`youtube-nocookie.com`) on click; Shorts render vertical (9:16), other videos 16:9. An unrecognized URL falls back to a normal link.
+
+A line `[depoimento:id]` in `content` renders the full testimonial card (all `passages`) of that `id` from `testimonials.json`.
 
 Inline formatting supports `**bold**` and `[text](url)` links (links open in a new tab; local files such as `/docs/arquivo.pdf` work too).
 
