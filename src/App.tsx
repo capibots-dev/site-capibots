@@ -15,6 +15,7 @@ import CardapioFutsal from "./pages/CardapioFutsal";
 import TeamMember from "./pages/TeamMember";
 import CapiAprende from "./pages/CapiAprende";
 import CadernosTecnicos from "./pages/CadernosTecnicos";
+import SimuladorTapete from "./pages/SimuladorTapete";
 import Rifa from "./pages/Rifa";
 import RifaPedido from "./pages/RifaPedido";
 import RifaAdmin from "./pages/RifaAdmin";
@@ -48,6 +49,7 @@ const App = () => (
           <Route path="/2026/cadernos-tecnicos" element={<CadernosTecnicos />} />
           <Route path="/imprensa" element={<Imprensa />} />
           <Route path="/imprensa/:slug" element={<ImprensaRelease />} />
+          <Route path="/simulador-tapete" element={<SimuladorTapete />} />
           <Route path="/rifa" element={<Rifa />} />
           <Route path="/rifa/pedido/:id" element={<RifaPedido />} />
           <Route path="/rifa/admin" element={<RifaAdmin />} />
