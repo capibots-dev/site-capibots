@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import PartnersCarousel from '@/components/PartnersCarousel';
+import IntervaloCapibots from '@/components/IntervaloCapibots';
 import {
   ArrowRight,
   Trophy,
@@ -448,6 +449,11 @@ const Index = () => {
             </Button>
           </div>
         </div>
+      </section>
+
+      {/* ── Intervalo Capibots ── */}
+      <section className="py-12 md:py-16 gradient-orange-green text-white">
+        <IntervaloCapibots />
       </section>
 
       {/* ── As 4 Dimensões ── */}

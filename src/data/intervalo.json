@@ -1,0 +1,52 @@
+{
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLBFYHTBZO6ds",
+  "videos": [
+    {
+      "id": "FQ0dmR5YlRw",
+      "episode": 1,
+      "title": "Como tudo começou?",
+      "date": "2026-11-24",
+      "participant": "Arthur",
+      "description": "O Arthur abre a série contando como a Capibots começou. Um episódio para conhecer a origem da equipe."
+    },
+    {
+      "id": "GuTniUq2Aow",
+      "episode": 2,
+      "title": "ODS 4 Educação de Qualidade",
+      "date": "2026-11-25",
+      "participant": "Gabriela",
+      "description": "A Gabriela fala sobre a ODS 4, Educação de Qualidade, um dos objetivos de desenvolvimento sustentável da ONU. É o tema que aproxima o trabalho da equipe das escolas."
+    },
+    {
+      "id": "4PMa_bcLZ9Q",
+      "episode": 3,
+      "title": "Quem arrumou essa bangunça?",
+      "date": "2026-11-29",
+      "participant": "Luísa",
+      "description": "A Luísa pergunta quem arrumou essa bangunça. Um episódio leve, no estilo do programa."
+    },
+    {
+      "id": "Ha0D6aMwx4I",
+      "episode": 4,
+      "title": "Errar faz parte?",
+      "date": "2026-12-02",
+      "participant": "João Gomes",
+      "description": "O João Gomes conversa sobre errar: faz parte do caminho? Um episódio sobre aprender com o que não sai como o planejado."
+    },
+    {
+      "id": "5MnVTcMaDGg",
+      "episode": 5,
+      "title": "Engenharia",
+      "date": "2026-12-03",
+      "description": "Episódio sobre engenharia, com a participação do Augusto."
+    },
+    {
+      "id": "xRxjYHMWeTM",
+      "episode": 6,
+      "title": "Você usa ou cria tecnologia?",
+      "date": "2026-12-05",
+      "participant": "Lucca",
+      "description": "O Lucca levanta a dúvida do episódio: você usa ou cria tecnologia? Um convite para pensar no lado de quem constrói."
+    }
+  ]
+}
