@@ -78,3 +78,34 @@ Como funciona:
 - Os PDFs nunca entram no Git nem em `public/`. Só vão para o R2 pelo comando acima.
 - Para trocar um caderno, rode o `r2 object put` de novo com o mesmo nome.
 - Para tirar o acesso do ar, apague os objetos do bucket ou rode `npx wrangler delete`.
+
+## Contas e placar do CapLingo
+
+O CapLingo tem contas simples (`src/caplingo.js`): a criança escolhe **apelido, senha e avatar**, sem nome real nem e-mail. Com a conta, o progresso (estrelas, XP, erros, sequência) fica guardado no servidor e vale em qualquer aparelho, e o XP do dia alimenta o placar. Os dados ficam no banco D1 da rifa. O Worker cria e atualiza as próprias tabelas na primeira chamada, então não é preciso rodar o `schema.sql` para o CapLingo. Depois de mudar o Worker: `npx wrangler deploy` (dentro de `worker/`).
+
+- **Senha:** nunca é guardada. Fica só um hash PBKDF2 (100 mil voltas) com sal próprio de cada conta.
+- **Aparelhos:** cada aparelho que entra ganha a sua sessão. Sair de um não derruba os outros. Ao sair, o app apaga o progresso daquele aparelho depois de guardá-lo na conta, e o aparelho recomeça do zero para a próxima pessoa.
+- **Sem conta:** dá para jogar só no aparelho. A primeira missão não pede nada, e no fim de cada missão o app convida a criar a conta.
+- **Mais de um aparelho no mesmo dia:** o XP do dia no placar vale o maior entre os aparelhos, não a soma.
+- **Contas criadas antes das senhas:** continuam funcionando no aparelho de origem. Na aba Perfil aparece o aviso para criar uma senha; só depois disso dá para entrar em outros aparelhos e sair da conta.
+- **Muitas senhas erradas:** 20 erros em uma hora travam a conta por um tempo.
+
+### A criança esqueceu a senha
+
+Não há e-mail para recuperar. A equipe define uma senha nova (as sessões antigas deixam de valer). Precisa do segredo `RIFA_ADMIN_TOKEN`, o mesmo da rifa:
+
+```bash
+curl -X POST https://<endereço do Worker>/caplingo/admin/senha \
+  -H "Origin: https://capibots.com.br" -H "Authorization: Bearer <RIFA_ADMIN_TOKEN>" \
+  -H "Content-Type: application/json" -d '{"apelido":"Fulano","senha":"nova1234"}'
+```
+
+### Tirar um apelido do placar (ou zerar tudo no fim do torneio)
+
+```bash
+npx wrangler d1 execute capibots-rifa --remote --command "DELETE FROM caplingo_pontos WHERE jogador_id IN (SELECT id FROM caplingo_jogadores WHERE apelido = 'Fulano')"
+npx wrangler d1 execute capibots-rifa --remote --command "DELETE FROM caplingo_sessoes WHERE jogador_id IN (SELECT id FROM caplingo_jogadores WHERE apelido = 'Fulano')"
+npx wrangler d1 execute capibots-rifa --remote --command "DELETE FROM caplingo_jogadores WHERE apelido = 'Fulano'"
+```
+
+Cada criança também ganha um avatar sorteado (68 opções: as 84 imagens de `public/images/caplingo/avatares/` menos as 16 removidas em `AVATARES_REMOVIDOS`).

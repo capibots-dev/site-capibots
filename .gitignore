@@ -27,3 +27,6 @@ trabalhos/
 *.sln
 *.sw?
 *.code-workspace
+
+# Estado local do Wrangler (wrangler dev)
+.wrangler/

@@ -37,3 +37,6 @@ CREATE TABLE IF NOT EXISTS rifa_config (
   chave TEXT PRIMARY KEY,
   valor TEXT NOT NULL
 );
+
+-- CapLingo (contas, sessões, progresso e placar): as tabelas caplingo_* são criadas e atualizadas pelo próprio Worker
+-- na primeira chamada (worker/src/caplingo.js). Não é preciso rodar nada aqui para o CapLingo.

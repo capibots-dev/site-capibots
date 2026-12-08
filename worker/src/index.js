@@ -7,8 +7,10 @@
 //   GET  /baixar?t=<token>                                         ->  o PDF
 //   POST /beta-capi-aprende  { nome, email, perfil, cidade, consentimento, site }  ->  { ok: true }
 //   /rifa/*                                                        ->  rifa digital (ver src/rifa.js)
+//   /caplingo/*                                                    ->  placar do CapLingo (ver src/caplingo.js)
 
 import { rifa } from './rifa.js';
+import { caplingo } from './caplingo.js';
 
 // Só as versões resumidas passam por aqui; os cadernos oficiais entregues ao torneio não ficam no bucket.
 // Para trocar a lista, rode `npx wrangler deploy`
@@ -171,6 +173,8 @@ export default {
     if (request.method === 'GET' && pathname === '/baixar') return baixar(request, env);
     const resposta = await rifa(request, env, { cors, json, origensPermitidas, dentroDoLimite });
     if (resposta) return resposta;
+    const placar = await caplingo(request, env, { cors, json, origensPermitidas, dentroDoLimite });
+    if (placar) return placar;
     return new Response('Não encontrado.', { status: 404 });
   },
 };
