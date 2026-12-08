@@ -9,6 +9,7 @@ import type { AnimNome } from "@/lib/animacao";
 import { usePageMeta } from "@/hooks/usePageMeta";
 import {
   buscarPlacar,
+  placarGuardado,
   lerProgresso,
   sairDaConta,
   sincronizar,
@@ -108,6 +109,7 @@ const CapLingoPlacar = () => {
   const [erroSair, setErroSair] = useState("");
   const [placar, setPlacar] = useState<Placar | null>(null);
   const [falhou, setFalhou] = useState(false);
+  const [antigo, setAntigo] = useState(false);
   const [aba, setAba] = useState<"hoje" | "total">("hoje");
   const [subiu, setSubiu] = useState<{
     para: number;
@@ -116,10 +118,16 @@ const CapLingoPlacar = () => {
 
   const carregar = useCallback(async () => {
     setFalhou(false);
+    setAntigo(false);
     await sincronizar(); // garante que seus pontos de hoje já estão no servidor antes de pedir a lista
     const dados = await buscarPlacar();
     if (!dados) {
-      setFalhou(true);
+      // sem sinal: mostra o último placar que deu para baixar
+      const guardado = placarGuardado();
+      if (guardado) {
+        setPlacar(guardado);
+        setAntigo(true);
+      } else setFalhou(true);
       return;
     }
     setPlacar(dados);
@@ -232,10 +240,15 @@ const CapLingoPlacar = () => {
         </div>
         {falhou ? (
           <p className="rounded-2xl border-2 border-red-200 bg-red-50 p-4 text-center text-red-800">
-            Não consegui carregar o placar. Veja a internet e tente de novo.
+            Sem internet para carregar o placar. O jogo continua normal; abra de novo quando o sinal voltar.
           </p>
         ) : placar ? (
           <>
+            {antigo && (
+              <p role="status" className="mb-3 rounded-2xl bg-amber-100 p-3 text-center text-sm font-bold text-amber-900">
+                Sem internet agora: este é o último placar que baixei. Ele atualiza quando o sinal voltar.
+              </p>
+            )}
             {subiu && subiu.aba === aba && (
               <p
                 role="status"

@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import fs from "fs";
+import { createHash } from "crypto";
 import type { Plugin } from "vite";
 import { componentTagger } from "lovable-tagger";
 import { DEFAULT_IMAGE, postMeta, staticRoutes } from "./src/lib/pageMeta";
@@ -102,6 +103,40 @@ const pageMetaTags = (): Plugin => {
   };
 };
 
+
+// CapLingo offline: preenche public/caplingo-sw.js (copiado para dist/) com a versão do build e a lista de arquivos
+// que o jogo precisa (página, JS, CSS, ícones, avatares, fotos e animações), para o aparelho guardar tudo.
+const caplingoOffline = (): Plugin => {
+  let outDir = "dist";
+  const listar = (dir: string, base: string): string[] =>
+    fs.existsSync(dir)
+      ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? listar(path.join(dir, e.name), `${base}/${e.name}`) : [`${base}/${e.name}`]))
+      : [];
+  return {
+    name: "caplingo-offline",
+    apply: "build",
+    configResolved(config) {
+      outDir = path.resolve(config.root, config.build.outDir);
+    },
+    closeBundle() {
+      const arquivo = path.join(outDir, "caplingo-sw.js");
+      if (!fs.existsSync(arquivo)) return;
+      const lista = [
+        "/caplingo/",
+        ...listar(path.join(outDir, "assets"), "/assets").filter((f) => /\.(js|css)$/.test(f)),
+        ...listar(path.join(outDir, "caplingo"), "/caplingo").filter((f) => f !== "/caplingo/index.html"),
+        ...listar(path.join(outDir, "images", "caplingo"), "/images/caplingo"),
+      ].map((f) => encodeURI(f));
+      const versao = createHash("sha1").update(lista.join("\n")).update(fs.readFileSync(path.join(outDir, "caplingo", "index.html"))).digest("hex").slice(0, 10);
+      const texto = fs
+        .readFileSync(arquivo, "utf-8")
+        .replace("__VERSAO__", versao)
+        .replace("/*__ARQUIVOS__*/ []", JSON.stringify(lista));
+      fs.writeFileSync(arquivo, texto);
+    },
+  };
+};
+
 // Gera sitemap.xml e feed.xml (RSS) com os posts publicados na data do build. Posts agendados entram
 // no sitemap e no feed no primeiro deploy depois da data deles.
 const seoFiles = (): Plugin => {
@@ -168,6 +203,7 @@ export default defineConfig(({ mode }) => ({
     react(),
     pageMetaTags(),
     seoFiles(),
+    caplingoOffline(),
     mode === 'development' &&
     componentTagger(),
   ].filter(Boolean),

@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { RefreshCw, Trash2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { RefreshCw, Trash2, WifiOff } from 'lucide-react';
 import { AppShell } from '@/components/caplingo/AppShell';
 import { Avatar } from '@/components/caplingo/Avatar';
 import { IconeAnim } from '@/components/caplingo/Mascote';
@@ -7,6 +7,7 @@ import { FormConta } from '@/components/caplingo/FormConta';
 import { Placar as Cartao } from '@/components/caplingo/Comum';
 import { Button } from '@/components/ui/button';
 import { usePageMeta } from '@/hooks/usePageMeta';
+import { jogoGuardado } from '@/lib/caplingoOffline';
 import { INDICE, TRILHAS, apagarProgresso, coberturaDe, definirSenha, estadoDaSincronizacao, estrelas, formatarTempo, lerProgresso, sairDaConta, sequenciaAtual, sincronizar, sortearAvatar, trocarAvatar } from '@/lib/caplingo';
 
 const meta = { title: 'Perfil | CapLingo', description: 'Seus números no CapLingo.', noindex: true };
@@ -18,6 +19,10 @@ const CapLingoPerfil = () => {
   const [novaSenha, setNovaSenha] = useState('');
   const [ocupado, setOcupado] = useState(false);
   const [rolando, setRolando] = useState(0);
+  const [guardado, setGuardado] = useState<boolean | null>(null);
+  useEffect(() => {
+    void jogoGuardado().then(setGuardado);
+  }, []);
   // relê o progresso depois de trocar o avatar, sair do placar ou apagar tudo
   const p = useMemo(() => lerProgresso(), [versao]); // eslint-disable-line react-hooks/exhaustive-deps
   const jogador = p.jogador;
@@ -52,7 +57,7 @@ const CapLingoPerfil = () => {
     setOcupado(true);
     const ok = await sincronizar();
     setOcupado(false);
-    setMensagem(ok ? 'Tudo guardado na sua conta.' : 'Não deu para sincronizar agora. Veja a internet e tente de novo.');
+    setMensagem(ok ? 'Tudo guardado na sua conta.' : 'Sem internet agora. O jogo continua, e o progresso fica guardado no aparelho até dar para sincronizar.');
     setVersao((v) => v + 1);
   };
 
@@ -86,7 +91,7 @@ const CapLingoPerfil = () => {
             Trocar avatar
           </Button>
           <p className="text-xs text-muted-foreground" role="status">
-            {estadoDaSincronizacao() === 'erro' ? 'Ainda não deu para guardar o último progresso. Tentamos de novo daqui a pouco.' : 'Seu progresso é guardado na sua conta e vale em qualquer aparelho.'}
+            {estadoDaSincronizacao() === 'erro' ? 'Sem sinal para guardar o último progresso na conta. Tudo está salvo neste aparelho e tentamos de novo daqui a pouco.' : 'Seu progresso é guardado na sua conta e vale em qualquer aparelho.'}
           </p>
           <Button variant="outline" size="sm" onClick={() => void sincronizarAgora()} disabled={ocupado}>
             <RefreshCw className="mr-1.5 h-4 w-4" />
@@ -200,6 +205,16 @@ const CapLingoPerfil = () => {
           </>
         )}
       </div>
+      <section className="mt-4 flex items-start gap-3 rounded-3xl border-2 p-4 text-sm" aria-label="Jogar sem internet">
+        <WifiOff className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+        <p>
+          {guardado
+            ? <><b>Pronto para jogar sem internet.</b> Todo o jogo está guardado neste aparelho. Sem sinal, o progresso fica salvo aqui e vai para a conta quando a internet voltar.</>
+            : guardado === false
+              ? <><b>Para jogar sem internet:</b> abra o CapLingo uma vez com internet e espere um minuto. Quando tudo estiver guardado, esta mensagem avisa.</>
+              : 'Verificando se o jogo já está guardado neste aparelho…'}
+        </p>
+      </section>
     </AppShell>
   );
 };

@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import { sincronizar, sincronizarDepois } from '@/lib/caplingo';
+import { registrarOffline } from '@/lib/caplingoOffline';
 
 // Rota-mãe de /caplingo: enquanto o jogo está aberto, a página deixa de parecer o site da Capibots.
 // Troca ícone, nome do app, cor da barra e fonte, esconde o aviso de cookies do site e devolve tudo ao sair.
@@ -43,10 +44,14 @@ export const RaizApp = () => {
     const aoFicarOnline = () => void sincronizar();
     document.addEventListener('visibilitychange', aoVoltar);
     window.addEventListener('online', aoFicarOnline);
+    // na estrada o sinal vai e volta: tenta de novo a cada poucos minutos; se falhar, o jogo segue normal
+    const periodico = window.setInterval(() => document.visibilityState === 'visible' && navigator.onLine && void sincronizar(), 4 * 60 * 1000);
+    registrarOffline();
 
     return () => {
       document.removeEventListener('visibilitychange', aoVoltar);
       window.removeEventListener('online', aoFicarOnline);
+      window.clearInterval(periodico);
       html.classList.remove('caplingo');
       criados.forEach((el) => el.remove());
       trocados.forEach(({ el, href, type, sizes }) => {

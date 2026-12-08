@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { NavLink, useSearchParams } from 'react-router-dom';
 import { Map as MapaIcone, Route, Trophy, User } from 'lucide-react';
 import { IconeAnim } from '@/components/caplingo/Mascote';
@@ -15,10 +15,25 @@ const ABAS = [
   { para: '/caplingo/perfil', rotulo: 'Perfil', icone: User },
 ];
 
+const useOnline = () => {
+  const [online, setOnline] = useState(() => (typeof navigator === 'undefined' ? true : navigator.onLine));
+  useEffect(() => {
+    const muda = () => setOnline(navigator.onLine);
+    window.addEventListener('online', muda);
+    window.addEventListener('offline', muda);
+    return () => {
+      window.removeEventListener('online', muda);
+      window.removeEventListener('offline', muda);
+    };
+  }, []);
+  return online;
+};
+
 export const AppShell = ({ children, estreito = false }: { children: ReactNode; estreito?: boolean }) => {
   const [busca] = useSearchParams();
   const sufixo = busca.has('liberar') ? '?liberar' : '';
   const progresso = lerProgresso();
+  const online = useOnline();
   // a chama só fica acesa depois da primeira missão do dia; apagada, avisa que a sequência precisa de treino hoje
   const joguHoje = progresso.sequencia.ultimoDia === dia();
 
@@ -42,6 +57,11 @@ export const AppShell = ({ children, estreito = false }: { children: ReactNode; 
           </div>
         </div>
       </header>
+      {!online && (
+        <p role="status" className="bg-amber-100 px-4 py-1.5 text-center text-xs font-bold text-amber-900">
+          Sem internet: pode jogar normalmente. O progresso fica salvo e sobe quando o sinal voltar.
+        </p>
+      )}
 
       <main className={cn('mx-auto px-4 pb-28 pt-5', estreito ? 'max-w-xl' : 'max-w-3xl')}>{children}</main>
 

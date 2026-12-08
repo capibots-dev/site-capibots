@@ -268,6 +268,7 @@ const salvar = (p: Progresso) => {
 export const apagarProgresso = () => {
   try {
     localStorage.removeItem(CHAVE);
+    localStorage.removeItem(CHAVE_PLACAR);
   } catch {
     // sem armazenamento: não há o que apagar
   }
@@ -581,7 +582,7 @@ export const trocarAvatar = (avatar: number): boolean => {
   if (!p.jogador) return false;
   p.jogador.avatar = avatar;
   salvar(p);
-  fetch(`${WORKER_API}/caplingo/avatar`, {
+  buscarComPrazo(`${WORKER_API}/caplingo/avatar`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ id: p.jogador.id, token: p.jogador.token, avatar }),
@@ -649,8 +650,19 @@ const semJogador = (p: Progresso) => {
 
 type RespostaConta = { ok: true } | { ok: false; erro: string };
 
+/** fetch que desiste depois de um tempo: com sinal ruim a conexão fica pendurada e o jogo não pode esperar por ela */
+const buscarComPrazo = async (url: string, init?: RequestInit, ms = 12000) => {
+  const controle = new AbortController();
+  const relogio = setTimeout(() => controle.abort(), ms);
+  try {
+    return await fetch(url, { ...init, signal: controle.signal });
+  } finally {
+    clearTimeout(relogio);
+  }
+};
+
 const chamar = async (rota: string, corpo: unknown) => {
-  const resposta = await fetch(`${WORKER_API}/caplingo/${rota}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
+  const resposta = await buscarComPrazo(`${WORKER_API}/caplingo/${rota}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
   const dados = await resposta.json().catch(() => ({}));
   return { ok: resposta.ok, status: resposta.status, dados };
 };
@@ -670,7 +682,7 @@ export const cadastrar = async (apelido: string, senha: string, avatar: number):
     salvar(q);
     return { ok: true };
   } catch {
-    return { ok: false, erro: 'Sem conexão. Tente de novo.' };
+    return { ok: false, erro: 'Sem internet agora. O jogo continua; tente de novo quando o sinal voltar.' };
   }
 };
 
@@ -686,7 +698,7 @@ export const entrarNaConta = async (apelido: string, senha: string): Promise<Res
     await sincronizar();
     return { ok: true };
   } catch {
-    return { ok: false, erro: 'Sem conexão. Tente de novo.' };
+    return { ok: false, erro: 'Sem internet agora. O jogo continua; tente de novo quando o sinal voltar.' };
   }
 };
 
@@ -702,7 +714,7 @@ export const definirSenha = async (senha: string): Promise<RespostaConta> => {
     salvar(q);
     return { ok: true };
   } catch {
-    return { ok: false, erro: 'Sem conexão. Tente de novo.' };
+    return { ok: false, erro: 'Sem internet agora. O jogo continua; tente de novo quando o sinal voltar.' };
   }
 };
 
@@ -717,7 +729,7 @@ export const sairDaConta = async (): Promise<RespostaConta> => {
   const guardou = await sincronizar();
   if (!guardou) return { ok: false, erro: 'Não deu para guardar seu progresso na conta agora (sem internet?). Tente de novo com conexão.' };
   const { id, token } = p.jogador;
-  fetch(`${WORKER_API}/caplingo/sair`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, token }) }).catch(() => undefined);
+  buscarComPrazo(`${WORKER_API}/caplingo/sair`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, token }) }).catch(() => undefined);
   apagarProgresso();
   return { ok: true };
 };
@@ -801,10 +813,29 @@ export const sincronizarDepois = (ms = 900) => {
   temporizador = setTimeout(() => void sincronizar(), ms);
 };
 
+const CHAVE_PLACAR = 'capibots-caplingo-placar';
+
+/** O último placar que deu para baixar (para mostrar sem internet) */
+export const placarGuardado = (): Placar | null => {
+  try {
+    const bruto = localStorage.getItem(CHAVE_PLACAR);
+    return bruto ? (JSON.parse(bruto) as Placar) : null;
+  } catch {
+    return null;
+  }
+};
+
 export const buscarPlacar = async (): Promise<Placar | null> => {
   try {
-    const resposta = await fetch(`${WORKER_API}/caplingo/placar`);
-    return resposta.ok ? ((await resposta.json()) as Placar) : null;
+    const resposta = await buscarComPrazo(`${WORKER_API}/caplingo/placar`);
+    if (!resposta.ok) return null;
+    const placar = (await resposta.json()) as Placar;
+    try {
+      localStorage.setItem(CHAVE_PLACAR, JSON.stringify(placar));
+    } catch {
+      /* sem espaço: só não guarda */
+    }
+    return placar;
   } catch {
     return null;
   }
