@@ -51,6 +51,15 @@ const pageMetaTags = (): Plugin => {
         })),
       );
 
+      // CapLingo: só para quem abre o link (prévia no WhatsApp etc.) ver o nome e o ícone do app, e não os do site.
+      // Fica fora do sitemap e continua noindex.
+      pages.push({
+        route: "/caplingo",
+        meta: { title: "CapLingo", description: "Jogos para treinar as perguntas da banca.", image: "/caplingo/icone-512.png", noindex: true },
+        body: undefined,
+        jsonLd: undefined,
+      });
+
       for (const { route, meta, body, jsonLd } of pages) {
         const url = `${SITE_URL}${route}`;
         const image = `${SITE_URL}${encodeURI(meta.image ?? DEFAULT_IMAGE)}`;
@@ -80,6 +89,9 @@ const pageMetaTags = (): Plugin => {
           .replace(/<meta property="og:[^>]*>\s*/g, "")
           .replace(/<meta name="twitter:(card|image)"[^>]*>\s*/g, "")
           .replace("</head>", `    ${tags}\n  </head>`)
+          .replace(/(<link rel="icon" href=")[^"]*("[^>]*>)/g, (m) => (route === "/caplingo" ? '<link rel="icon" href="/caplingo/icone-192.png" type="image/png">' : m))
+          .replace('<html lang="pt-BR">', () => (route === "/caplingo" ? '<html lang="pt-BR" class="caplingo">' : '<html lang="pt-BR">'))
+          .replace(/(<link rel="apple-touch-icon" href=")[^"]*(")/, (m, a, b) => (route === "/caplingo" ? `${a}/caplingo/apple-touch-icon.png${b}` : m))
           .replace('<div id="root"></div>', () => `<div id="root">${body ?? ""}</div>`);
 
         const dir = path.join(outDir, route);

@@ -1,0 +1,18 @@
+{
+  "name": "CapLingo",
+  "short_name": "CapLingo",
+  "description": "Jogos para treinar as perguntas da banca.",
+  "lang": "pt-BR",
+  "id": "/caplingo",
+  "start_url": "/caplingo",
+  "scope": "/caplingo",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4fbf8",
+  "theme_color": "#059669",
+  "icons": [
+    { "src": "/caplingo/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/caplingo/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/caplingo/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,16 +1,21 @@
 User-agent: Googlebot
+Disallow: /caplingo
 Allow: /
 
 User-agent: Bingbot
+Disallow: /caplingo
 Allow: /
 
 User-agent: Twitterbot
+Disallow: /caplingo
 Allow: /
 
 User-agent: facebookexternalhit
+Disallow: /caplingo
 Allow: /
 
 User-agent: *
+Disallow: /caplingo
 Allow: /
 
 Sitemap: https://capibots.com.br/sitemap.xml

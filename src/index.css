@@ -77,3 +77,126 @@
     background-clip: text;
   }
 }
+
+/* CapLingo: o jogo se apresenta como um aplicativo à parte (ver components/caplingo/RaizApp.tsx).
+   A classe fica no <html>, assim também vale para janelas (Dialog) que o Radix coloca fora da página. */
+html.caplingo {
+  --background: 150 33% 98%;
+  --primary: 160 84% 32%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 160 84% 32%;
+  --secondary: 43 96% 56%;
+  --secondary-foreground: 222 47% 11%;
+  --accent: 160 60% 90%;
+  --accent-foreground: 160 84% 18%;
+  --radius: 1rem;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+html.caplingo body {
+  font-family: 'Nunito', 'Inter', system-ui, sans-serif;
+  background: hsl(var(--background));
+  -webkit-user-select: none;
+  user-select: none;
+}
+html.caplingo input,
+html.caplingo textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+/* o aviso de cookies é do site; o jogo não grava cookies próprios */
+html.caplingo #aviso-cookies,
+html.caplingo #link-cookies {
+  display: none !important;
+}
+
+/* CapLingo: animações de recompensa (ver docs/caplingo/spec-animacoes.md).
+   Só valem com a classe html.caplingo, e nada se mexe para quem pediu menos movimento. */
+@keyframes cap-pop {
+  0% { transform: scale(0.2); opacity: 0; }
+  60% { transform: scale(1.18); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes cap-aparece {
+  from { transform: translateY(14px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes cap-entra {
+  from { transform: translateX(28px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes cap-sobe {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes cap-balanca {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes cap-quebra {
+  0% { transform: scale(1) rotate(0); opacity: 1; }
+  25% { transform: scale(1.3) rotate(-10deg); }
+  50% { transform: scale(1.15) rotate(8deg); }
+  100% { transform: scale(0.9) rotate(0); opacity: 0.85; }
+}
+@keyframes cap-pulso {
+  0% { transform: scale(0.6); opacity: 0; }
+  35% { transform: scale(1.25); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes cap-acende {
+  0% { transform: scale(0.5) rotate(-12deg); filter: grayscale(1) brightness(1.2); }
+  55% { transform: scale(1.35) rotate(6deg); filter: none; }
+  100% { transform: scale(1) rotate(0); filter: none; }
+}
+@keyframes cap-destaque {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+  30% { box-shadow: 0 0 0 8px rgba(249, 115, 22, 0.35); transform: scale(1.03); }
+  70% { box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.2); }
+}
+@keyframes cap-abre {
+  0% { transform: scale(1) rotate(0); opacity: 1; }
+  40% { transform: scale(1.25) rotate(-14deg); opacity: 1; }
+  100% { transform: scale(0.6) translateY(-14px) rotate(-20deg); opacity: 0; }
+}
+@keyframes cap-giro {
+  0% { transform: rotate(0) scale(0.5); opacity: 0.2; }
+  100% { transform: rotate(360deg) scale(1); opacity: 1; }
+}
+@keyframes cap-rola {
+  0% { transform: rotate(0); }
+  100% { transform: rotate(720deg); }
+}
+@keyframes cap-ponto {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-4px); opacity: 1; }
+}
+@keyframes cap-respira {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+@keyframes cap-brilha {
+  0%, 100% { transform: scale(0.7) rotate(0); opacity: 0; }
+  50% { transform: scale(1.2) rotate(25deg); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.caplingo .cap-pop { animation: cap-pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+  html.caplingo .cap-aparece { animation: cap-aparece 0.4s ease-out both; }
+  html.caplingo .cap-entra { animation: cap-entra 0.25s ease-out both; }
+  html.caplingo .cap-sobe { animation: cap-sobe 0.28s ease-out both; }
+  html.caplingo .cap-balanca { animation: cap-balanca 0.4s ease-in-out; }
+  html.caplingo .cap-quebra { animation: cap-quebra 0.7s ease-in-out both; }
+  html.caplingo .cap-pulso { animation: cap-pulso 0.8s ease-out both; }
+  html.caplingo .cap-acende { animation: cap-acende 0.9s cubic-bezier(0.2, 1.3, 0.4, 1) both; }
+  html.caplingo .cap-destaque { animation: cap-destaque 1.6s ease-in-out 2; }
+  html.caplingo .cap-abre { animation: cap-abre 1s ease-in both; }
+  html.caplingo .cap-giro { animation: cap-giro 0.5s ease-out both; }
+  html.caplingo .cap-rola { animation: cap-rola 0.55s ease-in-out; }
+  html.caplingo .cap-ponto { animation: cap-ponto 0.9s ease-in-out infinite; }
+  html.caplingo .cap-respira { animation: cap-respira 2.4s ease-in-out infinite; }
+  html.caplingo .cap-brilha { animation: cap-brilha 1.2s ease-in-out both; }
+}

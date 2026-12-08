@@ -1,0 +1,1765 @@
+{
+  "id": "organizacao-e-metodo",
+  "titulo": "Organização e Método",
+  "descricao": "Como a equipe planeja, se organiza e evolui.",
+  "emoji": "📋",
+  "unidades": [
+    {
+      "id": "quem-somos",
+      "titulo": "Quem somos",
+      "descricao": "A história e as conquistas da Capibots.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Quem teve a ideia de criar a equipe Capibots?",
+          "opcoes": [
+            "Arthur",
+            "Lucca",
+            "Gabriela",
+            "A professora Lorena"
+          ],
+          "correta": 0,
+          "explicacao": "Arthur sonhava com a equipe desde 2024 e, em 2025, pediu apoio à professora Lorena para criá-la."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual era o primeiro nome que Arthur imaginou para a equipe?",
+          "opcoes": [
+            "Capivaras Bot",
+            "Robocapis",
+            "Capibots Kids",
+            "Capi Team"
+          ],
+          "correta": 0,
+          "explicacao": "O nome oficial, Capibots, foi escolhido de forma colaborativa por todos."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O lema da equipe é: Unidos como ___, espertos como ___.",
+          "respostas": [
+            "capivaras",
+            "robôs"
+          ],
+          "distratores": [
+            "formigas",
+            "raposas"
+          ],
+          "explicacao": "O lema mostra o espírito do grupo: união e inteligência."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos integrantes tem a equipe Capibots?",
+          "respostas": [
+            "9",
+            "nove"
+          ],
+          "explicacao": "Nove integrantes, todos do 5º ano do Colégio Batista Mineiro, unidade Martins."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada resultado da temporada 2025 à etapa.",
+          "pares": [
+            {
+              "esquerda": "1º lugar",
+              "direita": "Etapa interna"
+            },
+            {
+              "esquerda": "2º lugar geral",
+              "direita": "Etapa regional"
+            },
+            {
+              "esquerda": "3º lugar geral",
+              "direita": "Etapa nacional"
+            }
+          ],
+          "explicacao": "Na regional de 2025 a equipe também ganhou o 1º lugar no Desafio Prático."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Indique de qual temporada é cada uma das conquistas da Equipe Capibots.",
+          "caixas": [
+            "2025",
+            "2026"
+          ],
+          "itens": [
+            {
+              "texto": "3º lugar geral no Nacional",
+              "caixa": 0
+            },
+            {
+              "texto": "1º lugar no Desafio Prático regional",
+              "caixa": 0
+            },
+            {
+              "texto": "1º lugar na ExpoTech",
+              "caixa": 1
+            },
+            {
+              "texto": "3º lugar geral no Regional",
+              "caixa": 1
+            },
+            {
+              "texto": "2º lugar na Ciência Viva",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "2026 é a segunda temporada da equipe, que começou com a experiência de 2025."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Onde foi a etapa regional do TBR 2026?",
+          "opcoes": [
+            "Ituiutaba",
+            "Uberlândia",
+            "Curitiba",
+            "Uberaba"
+          ],
+          "correta": 0,
+          "explicacao": "A regional do Triângulo Mineiro foi em Ituiutaba, e a equipe ficou em 3º lugar geral."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Em que cidade acontece a etapa nacional de 2026?",
+          "opcoes": [
+            "Curitiba",
+            "São Paulo",
+            "Belo Horizonte",
+            "Rio de Janeiro"
+          ],
+          "correta": 0,
+          "explicacao": "A equipe vai a Curitiba representar Uberlândia, o Colégio Batista Mineiro e Minas Gerais."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A ExpoTech é o torneio interno do Colégio Batista Mineiro.",
+          "correta": true,
+          "explicacao": "Na ExpoTech de 2026, a Capibots ficou em 1º lugar."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A Capibots compete na categoria Kids 2, que é para crianças de [11 a 14] anos.",
+          "correcao": "7 a 10",
+          "explicacao": "O Kids 2 é de 7 a 10 anos. Todos tinham 10 anos em 1º de janeiro de 2026, como pede o Vade Mecum."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Apresentem a equipe de vocês.",
+          "respostas": [
+            "Somos a Capibots, do Colégio Batista Mineiro, unidade Martins, de Uberlândia. Somos nove alunos do 5º ano e esta é a nossa segunda temporada. Em 2025 ficamos em 3º no Nacional e, em 2026, ganhamos a ExpoTech e ficamos em 3º no Regional.",
+            "Somos a Capibots e gostamos muito de robótica.",
+            "Somos uma equipe de robótica de Uberlândia.",
+            "Nós somos uma equipe muito unida e animada, a gente adora robótica, adora capivaras e adora estar juntos, nos treinos sempre tem muita diversão e aprendizado, e as nossas famílias também ajudam muito, então somos como uma grande família da robótica."
+          ],
+          "correta": 0,
+          "explicacao": "Uma boa apresentação diz quem somos, de onde viemos e mostra a evolução com resultados."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Em 2026, a equipe manteve os mesmos nove integrantes de 2025.",
+          "correta": true,
+          "explicacao": "A segunda temporada começou com os mesmos nove e com a experiência do ano anterior."
+        }
+      ]
+    },
+    {
+      "id": "funcoes",
+      "titulo": "Quem faz o quê",
+      "descricao": "As funções e as frentes de trabalho.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada função ao que ela faz.",
+          "pares": [
+            {
+              "esquerda": "Engenheiros",
+              "direita": "Constroem o robô"
+            },
+            {
+              "esquerda": "Programadores",
+              "direita": "Programam as missões"
+            },
+            {
+              "esquerda": "Posicionadores",
+              "direita": "Posicionam o robô na base"
+            },
+            {
+              "esquerda": "Cientistas",
+              "direita": "Pesquisam o tema"
+            },
+            {
+              "esquerda": "Organizadoras",
+              "direita": "Planejam e registram"
+            }
+          ],
+          "explicacao": "Cada um conhece sua função, mas também aprende com os colegas."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada integrante à sua função.",
+          "pares": [
+            {
+              "esquerda": "Arthur e Manuela",
+              "direita": "Posicionadores"
+            },
+            {
+              "esquerda": "Gabriela, Lucca e Nicolas",
+              "direita": "Programadores"
+            },
+            {
+              "esquerda": "João Gomes e Nicolas",
+              "direita": "Cientistas"
+            },
+            {
+              "esquerda": "Luísa e Sophia",
+              "direita": "Organizadoras"
+            }
+          ],
+          "explicacao": "Os engenheiros são Augusto, João Gomes e Sophia."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quem é engenheiro e quem é programador?",
+          "caixas": [
+            "Engenharia",
+            "Programação"
+          ],
+          "itens": [
+            {
+              "texto": "Augusto",
+              "caixa": 0
+            },
+            {
+              "texto": "João Gomes",
+              "caixa": 0
+            },
+            {
+              "texto": "Sophia",
+              "caixa": 0
+            },
+            {
+              "texto": "Gabriela",
+              "caixa": 1
+            },
+            {
+              "texto": "Lucca",
+              "caixa": 1
+            },
+            {
+              "texto": "Nicolas",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Sophia é engenheira e organizadora; Nicolas é programador e cientista."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quem é a tesoureira da equipe?",
+          "opcoes": [
+            "Manuela",
+            "Luísa",
+            "Sophia",
+            "Gabriela"
+          ],
+          "correta": 0,
+          "explicacao": "Manuela planeja e controla o caixa da equipe."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "No começo de 2026, cada integrante pôde escolher se continuava na mesma função ou tentava uma nova.",
+          "correta": true,
+          "explicacao": "A técnica propôs um formulário de escolha de funções, e a nova formação foi definida de forma participativa."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Luísa, que em 2025 era [programadora], passou a ser organizadora em 2026.",
+          "correcao": "posicionadora",
+          "explicacao": "Luísa era posicionadora e escolheu uma função com menos pressão. Manuela assumiu como posicionadora."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada caderno aos responsáveis.",
+          "pares": [
+            {
+              "esquerda": "Mérito Científico",
+              "direita": "João Gomes e Nicolas"
+            },
+            {
+              "esquerda": "Organização e Método",
+              "direita": "Luísa, Sophia e Manuela"
+            },
+            {
+              "esquerda": "Tecnologia e Engenharia",
+              "direita": "Lucca, Gabriela, Arthur e Augusto"
+            }
+          ],
+          "explicacao": "A pesquisa e a captação de recursos ficaram com todos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quem cuidou do layout da plataforma Capi-Aprende?",
+          "opcoes": [
+            "Nicolas e Lucca",
+            "Luísa e Sophia",
+            "Arthur e Manuela",
+            "Augusto e João"
+          ],
+          "correta": 0,
+          "explicacao": "Os programadores Nicolas e Lucca, que também criaram o site da equipe."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada grupo à primeira tarefa que recebeu em 2026.",
+          "pares": [
+            {
+              "esquerda": "Posicionadores",
+              "direita": "Pesquisar réguas de posição"
+            },
+            {
+              "esquerda": "Engenheiros",
+              "direita": "Robôs com hub na vertical"
+            },
+            {
+              "esquerda": "Programadores",
+              "direita": "Ordem das missões"
+            },
+            {
+              "esquerda": "Cientistas",
+              "direita": "Problemas da educação"
+            }
+          ],
+          "explicacao": "As organizadoras cuidaram do planejamento estratégico e das ideias de vídeos."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Isso é papel da mentora ou da técnica?",
+          "caixas": [
+            "Mentora (Luciana)",
+            "Técnica (Lorena)"
+          ],
+          "itens": [
+            {
+              "texto": "Faz a ponte entre pais, equipe e escola",
+              "caixa": 0
+            },
+            {
+              "texto": "Acompanha todas as ações da temporada",
+              "caixa": 0
+            },
+            {
+              "texto": "Acompanha os treinos do Desafio Prático",
+              "caixa": 1
+            },
+            {
+              "texto": "Orienta montagem e programação",
+              "caixa": 1
+            },
+            {
+              "texto": "Orienta Tecnologia e Engenharia",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "As duas orientam, mas sem tirar das crianças o protagonismo."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Quem faz o trabalho na equipe: os adultos ou as crianças?",
+          "respostas": [
+            "As crianças. Escolhemos nossas funções, pesquisamos, propomos e testamos ideias e montamos e programamos o robô. A técnica e a mentora organizam a rotina e tiram dúvidas, e os Capi-Pais ajudam com os textos, sem tirar nosso protagonismo.",
+            "As crianças fazem tudo sozinhas.",
+            "Os adultos ajudam bastante.",
+            "Na nossa equipe todo mundo trabalha muito, tanto as crianças quanto os adultos, a técnica, a mentora e os pais, cada um faz uma parte e todo mundo se ajuda, e no final o importante é que o trabalho fica pronto e bem feito para o torneio."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra o protagonismo e é honesta sobre a ajuda dos adultos."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Os posicionadores também conferem os elementos do tapete antes dos rounds de treino.",
+          "correta": true,
+          "explicacao": "Eles também padronizam a posição de partida e constroem gabaritos, se precisar."
+        }
+      ]
+    },
+    {
+      "id": "como-nos-organizamos",
+      "titulo": "Como nos organizamos",
+      "descricao": "Comunicação, decisões, conflitos e ética.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "caixas",
+          "enunciado": "Qual canal é de comunicação interna e qual é externa?",
+          "caixas": [
+            "Interna",
+            "Externa"
+          ],
+          "itens": [
+            {
+              "texto": "Chat do Teams com as crianças",
+              "caixa": 0
+            },
+            {
+              "texto": "WhatsApp dos pais",
+              "caixa": 0
+            },
+            {
+              "texto": "Reuniões pelo Google Meet",
+              "caixa": 0
+            },
+            {
+              "texto": "Site capibots.com.br",
+              "caixa": 1
+            },
+            {
+              "texto": "Instagram",
+              "caixa": 1
+            },
+            {
+              "texto": "Canal no YouTube",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Os canais internos ajudam nas discussões e votações; os externos mostram a evolução do trabalho."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como a equipe toma decisões importantes, como a logomarca e o tema?",
+          "opcoes": [
+            "Com diálogo e votação",
+            "A mentora decide",
+            "Sorteio",
+            "O mais velho decide"
+          ],
+          "correta": 0,
+          "explicacao": "As decisões são democráticas e valorizam a opinião dos nove integrantes."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como a equipe resolve um conflito.",
+          "passos": [
+            "Os integrantes conversam",
+            "Cada um expõe seu ponto de vista",
+            "Buscam uma solução juntos",
+            "Se precisar, a mentora ou a técnica orientam"
+          ],
+          "explicacao": "Conflitos são resolvidos com diálogo, respeito e escuta das diferentes opiniões."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A cada entrega importante, os integrantes avaliavam pontos fortes, pontos a melhorar e metas.",
+          "correta": true,
+          "explicacao": "É o ciclo de feedback contínuo, que ajudou na autonomia e na evolução da equipe."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Onde ficaram guardados o tapete e o robô para os treinos de fim de semana?",
+          "opcoes": [
+            "Na casa do Lucca",
+            "No colégio",
+            "Na casa da técnica",
+            "Na casa do Arthur"
+          ],
+          "correta": 0,
+          "explicacao": "Os treinos do Desafio Prático nos fins de semana aconteceram na casa do Lucca."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "As reuniões e treinos aconteceram no contraturno, depois das aulas e aos ___, no colégio ou na ___ dos integrantes.",
+          "respostas": [
+            "sábados",
+            "casa"
+          ],
+          "distratores": [
+            "domingos",
+            "praça"
+          ],
+          "explicacao": "As reuniões foram presenciais e online, com todos ou parte da equipe, conforme a pauta."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual foi um dos maiores desafios da temporada 2026?",
+          "opcoes": [
+            "Fazer três etapas do TBR em apenas sete meses",
+            "Achar um tapete",
+            "Escolher a cor da camiseta",
+            "Aprender a usar o tablet"
+          ],
+          "correta": 0,
+          "explicacao": "Torneio interno, regional e nacional em sete meses, junto com a rotina do 5º ano."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada etapa do TBR 2026 ao lugar onde aconteceu.",
+          "pares": [
+            {
+              "esquerda": "Torneio interno (ExpoTech)",
+              "direita": "Colégio Batista Mineiro"
+            },
+            {
+              "esquerda": "Regional",
+              "direita": "Ituiutaba"
+            },
+            {
+              "esquerda": "Nacional",
+              "direita": "Curitiba"
+            }
+          ],
+          "explicacao": "Três etapas em sete meses exigiram muito planejamento."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual lei a equipe segue para proteger a imagem das crianças na internet?",
+          "opcoes": [
+            "Lei Felca (Lei 15.211/2025)",
+            "Lei do Inquilinato",
+            "Código de Trânsito",
+            "Lei da Robótica"
+          ],
+          "correta": 0,
+          "explicacao": "É o Estatuto Digital da Criança e do Adolescente, conhecido como Lei Felca."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como a equipe ficou em conformidade com a Lei Felca.",
+          "passos": [
+            "Criou a Política de Comunicação, Uso de Imagem e Proteção Digital",
+            "Os responsáveis leram a política",
+            "As famílias assinaram o termo de autorização",
+            "A equipe passou a divulgar respeitando as autorizações"
+          ],
+          "explicacao": "A equipe transformou o cuidado com a imagem das crianças em prática."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Nas pesquisas, as crianças das escolas visitadas foram identificadas pelo nome nas fotos.",
+          "correta": false,
+          "explicacao": "Os questionários não tinham nome, e as crianças da Dom Bosco e da ESEBA não foram identificadas nas fotos."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês mantêm uma equipe de nove pessoas comunicada?",
+          "respostas": [
+            "Temos o chat do Teams para as crianças, o WhatsApp dos pais e reuniões presenciais e online, depois da aula e aos sábados. As decisões são por diálogo e votação, e registramos tudo no diário de bordo.",
+            "A gente conversa bastante.",
+            "Usamos o celular.",
+            "A gente é muito amigo, então conversa bastante na escola, no recreio e nos treinos, e quando alguém não sabe de alguma coisa pergunta para o colega, e assim todo mundo fica sabendo de tudo o que está acontecendo na equipe."
+          ],
+          "correta": 0,
+          "explicacao": "A resposta completa cita os canais, a frequência e como as decisões são tomadas e registradas."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A ideia de usar blocos amarrados no robô foi do [Arthur] e foi melhorada por Gabriela, Arthur e Manuela.",
+          "correcao": "Lucca",
+          "explicacao": "A proposta foi do Lucca. Arthur sugeriu uma mudança de posicionamento."
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "titulo": "Identidade e divulgação",
+      "descricao": "Marca, redes sociais, site e stand.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é o mascote da equipe?",
+          "opcoes": [
+            "Uma capivara robô",
+            "Um peixe",
+            "Uma coruja",
+            "Um cachorro robô"
+          ],
+          "correta": 0,
+          "explicacao": "Como a capivara, a equipe é tranquila, amiga e valoriza o grupo; como o robô, usa a tecnologia com inteligência."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "As cores da equipe são ___ e ___, cores análogas que passam alegria e energia.",
+          "respostas": [
+            "verde",
+            "laranja"
+          ],
+          "distratores": [
+            "azul",
+            "roxo"
+          ],
+          "explicacao": "As cores foram escolhidas em 2025 e mantidas na identidade da equipe."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A logomarca foi criada com apoio de inteligência artificial e escolhida por votação.",
+          "correta": true,
+          "explicacao": "A equipe analisou modelos gerados por IA e votou por formulário Google."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Em 2026, a equipe criou um desenho totalmente novo para a logomarca.",
+          "correta": false,
+          "explicacao": "Todos concordaram em manter o desenho original e mudar só as cores."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Grito de garra: Capivara e Robozão, cuidam bem da ___! Com aprendizado e coração, vão salvar toda a ___!",
+          "respostas": [
+            "Educação",
+            "missão"
+          ],
+          "distratores": [
+            "floresta",
+            "cidade"
+          ],
+          "explicacao": "O grito de garra de 2026 combina com o tema da temporada, a educação."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é a música tema da equipe?",
+          "opcoes": [
+            "A Capivara, de Planeta Oca",
+            "Robocop",
+            "Aquarela",
+            "Trem-Bala"
+          ],
+          "correta": 0,
+          "explicacao": "A música faz parte da identidade sonora e marca as publicações do Instagram."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Qual é o @ da equipe no Instagram?",
+          "respostas": [
+            "@equipecapibots",
+            "equipecapibots"
+          ],
+          "explicacao": "Sempre @equipecapibots. O canal do YouTube usa o mesmo nome."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quantos seguidores a equipe conquistou no Instagram?",
+          "opcoes": [
+            "Mais de 1.000",
+            "Mais de 100",
+            "Mais de 100 mil",
+            "Mais de 10 mil"
+          ],
+          "correta": 0,
+          "explicacao": "Mais de 1.000 seguidores, e as publicações tiveram mais de 45 mil visualizações no último mês."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "O que tem no site da equipe?",
+          "caixas": [
+            "Tem no site",
+            "Não tem no site"
+          ],
+          "itens": [
+            {
+              "texto": "Blog e notícias",
+              "caixa": 0
+            },
+            {
+              "texto": "Lojinha Capibots",
+              "caixa": 0
+            },
+            {
+              "texto": "Media Kit",
+              "caixa": 0
+            },
+            {
+              "texto": "Quiz do Desafio Prático",
+              "caixa": 0
+            },
+            {
+              "texto": "Programação do robô",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "O site também leva ao Capi-Aprende e mostra os patrocinadores."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O quiz do Desafio Prático do site foi aberto para todas as equipes do TBR.",
+          "correta": true,
+          "explicacao": "Abrir o quiz para todos reforça o espírito de união e parceria com as outras equipes."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como se chama o programa da equipe no YouTube?",
+          "opcoes": [
+            "Intervalo Capibots",
+            "Capibots News",
+            "Capi Show",
+            "Robô em Ação"
+          ],
+          "correta": 0,
+          "explicacao": "As gravações foram em 20 de novembro, com entrevistas e brincadeiras como torta na cara."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada item da identidade da equipe.",
+          "pares": [
+            {
+              "esquerda": "Bottons para a Nacional",
+              "direita": "Representam Curitiba"
+            },
+            {
+              "esquerda": "Corta-vento",
+              "direita": "Frio de Curitiba"
+            },
+            {
+              "esquerda": "Meias personalizadas",
+              "direita": "Chamar atenção"
+            },
+            {
+              "esquerda": "Capivara inflável",
+              "direita": "Mascote do stand"
+            }
+          ],
+          "explicacao": "As organizadoras Luísa e Sophia criaram o botton de Curitiba; foram encomendados 400."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O stand é obrigatório na categoria Kids 2.",
+          "correta": false,
+          "explicacao": "É opcional, mas a equipe decidiu investir nele para mostrar sua identidade."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que a maquete do stand representa?",
+          "opcoes": [
+            "A conectividade na cidade e nas escolas rurais",
+            "O tapete do Desafio Prático",
+            "A sede do TBR",
+            "O robô da equipe"
+          ],
+          "correta": 0,
+          "explicacao": "Foi feita num sábado no colégio, com materiais reciclados, pelas próprias crianças."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês divulgaram o trabalho da equipe?",
+          "respostas": [
+            "Pelo Instagram @equipecapibots, que passou de mil seguidores, pelo site capibots.com.br e pelo YouTube. Também demos entrevista à Rádio Líder FM, saímos na Revista Soberana e apresentamos na Prefeitura e na Ciência Viva.",
+            "Postamos no Instagram.",
+            "Contamos para os amigos.",
+            "A gente postou bastante coisa no Instagram, fotos dos treinos, vídeos do robô, reels e stories, e pedimos para os amigos e as famílias compartilharem, e muita gente gostou e comentou, então a nossa equipe ficou bem conhecida na escola e na cidade."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra vários canais, números e públicos diferentes."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-equipe",
+      "titulo": "Cartões: palavras da equipe",
+      "descricao": "Funções, organização e marca.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-etapa-interna",
+          "frente": "Etapa interna",
+          "verso": "Torneio do colégio que classifica para o Regional",
+          "explicacao": "A etapa interna do Batista é a ExpoTech."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-trajetoria",
+          "frente": "Trajetória",
+          "verso": "O caminho que a equipe percorreu até agora",
+          "explicacao": "Nossa trajetória começou em 2025, com o 3º lugar no Nacional."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-organograma",
+          "frente": "Organograma",
+          "verso": "Desenho que mostra as funções e quem faz o quê",
+          "explicacao": "O organograma mostra engenheiros, programadores e outras funções."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-protagonismo",
+          "frente": "Protagonismo",
+          "verso": "Quando as próprias crianças decidem e fazem o trabalho",
+          "explicacao": "Os adultos orientam sem tirar o nosso protagonismo."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-frente-de-trabalho",
+          "frente": "Frente de trabalho",
+          "verso": "Grupo responsável por uma parte do projeto",
+          "explicacao": "Cada caderno foi uma frente de trabalho com responsáveis."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-feedback",
+          "frente": "Feedback",
+          "verso": "Retorno sobre o que foi bem e o que melhorar",
+          "explicacao": "A cada entrega importante fazíamos uma rodada de feedback."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-termo-de-autorizacao",
+          "frente": "Termo de autorização",
+          "verso": "Documento que os responsáveis assinam autorizando algo",
+          "explicacao": "As famílias assinaram o termo de uso de imagem."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-identidade-visual",
+          "frente": "Identidade visual",
+          "verso": "Cores, logo e símbolos que representam a equipe",
+          "explicacao": "Nossa identidade visual usa verde, laranja e a capivara robô."
+        }
+      ]
+    },
+    {
+      "id": "treinos-e-visitas",
+      "titulo": "Treinos, visitas e correções",
+      "descricao": "Como a equipe treinou, visitou escolas e aprendeu com as notas.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem os eventos da temporada.",
+          "passos": [
+            "Escolha do tema por votação",
+            "Primeira conversa na Dom Bosco",
+            "Questionário com os alunos da Dom Bosco",
+            "Esquenta TBR (pré-regional)",
+            "Regional em Ituiutaba",
+            "Experimentos na ESEBA e na Dom Bosco"
+          ],
+          "explicacao": "Cada etapa deixou aprendizados para a próxima."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que foi o Esquenta TBR?",
+          "opcoes": [
+            "Um torneio pré-regional feito pelo Colégio Batista",
+            "Uma festa de fim de ano",
+            "O torneio nacional",
+            "Uma aula de aquecimento"
+          ],
+          "correta": 0,
+          "explicacao": "Funcionou como um simulado real: a equipe analisou as notas e corrigiu os trabalhos antes da regional."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Depois de cada torneio, a equipe analisa as notas dos jurados item por item.",
+          "correta": true,
+          "explicacao": "Assim identifica pontos fortes e o que melhorar, e corrige os trabalhos para a próxima etapa."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A Dom Bosco pediu que a primeira reunião fosse só com a mentora e alguns pais.",
+          "correta": true,
+          "explicacao": "A escola quis conhecer o trabalho antes de receber as crianças. A visita da equipe foi em 7 de outubro."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Em 7 de outubro, a equipe apresentou o trabalho e aplicou um questionário com ___ blocos de perguntas aos alunos do 4º e ___ ano.",
+          "respostas": [
+            "4",
+            "5º"
+          ],
+          "distratores": [
+            "10",
+            "9º"
+          ],
+          "explicacao": "O questionário mostrou que o desafio estava também no aparelho, e não só na conexão."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quem vai fazer o papel de jurados nos ensaios antes da Nacional?",
+          "opcoes": [
+            "Os pais",
+            "Outras equipes",
+            "Os professores do colégio",
+            "Ninguém"
+          ],
+          "correta": 0,
+          "explicacao": "Nas 2 semanas antes do torneio, os pais vão “metralhar” as crianças com perguntas."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Isso foi um treino ou uma visita técnica?",
+          "caixas": [
+            "Treino ou reunião",
+            "Visita técnica"
+          ],
+          "itens": [
+            {
+              "texto": "Treinos do robô aos fins de semana",
+              "caixa": 0
+            },
+            {
+              "texto": "Construção da maquete num sábado",
+              "caixa": 0
+            },
+            {
+              "texto": "Questionário na Dom Bosco",
+              "caixa": 1
+            },
+            {
+              "texto": "Experimento na ESEBA/UFU",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Visitas técnicas e treinos fizeram parte do planejamento estratégico."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que vocês fazem depois de receber as notas de um torneio?",
+          "respostas": [
+            "Analisamos as notas e os feedbacks item por item, vemos os pontos fortes e o que melhorar e corrigimos os trabalhos. Fizemos isso depois do Esquenta TBR e depois da Regional, para chegar melhores na Nacional.",
+            "Ficamos felizes ou tristes.",
+            "Guardamos as notas.",
+            "Quando a nota é boa a gente comemora bastante com a equipe e com as famílias, e quando a nota não é tão boa a gente conversa, fica um pouco triste, mas depois se anima de novo e continua treinando para a próxima etapa do torneio."
+          ],
+          "correta": 0,
+          "explicacao": "Mostrar o ciclo de avaliar e corrigir é o que a banca de O&M quer ouvir."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Todos os integrantes vão viajar juntos de ônibus para Curitiba e ficar no mesmo hotel.",
+          "correta": true,
+          "explicacao": "A decisão fortalece a união e facilita a organização da viagem."
+        },
+        {
+          "tipo": "erro",
+          "texto": "O Esquenta TBR funcionou como um simulado, e as correções foram feitas para chegar melhor à etapa [nacional].",
+          "correcao": "regional",
+          "explicacao": "O Esquenta foi o pré-regional. As notas dele ajudaram a preparar a regional de Ituiutaba."
+        }
+      ]
+    },
+    {
+      "id": "financas",
+      "titulo": "Gestão financeira",
+      "descricao": "Patrocínios, ações empreendedoras e controle do caixa.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "caixas",
+          "enunciado": "Cada ação é patrocínio, vaquinha ou empreendedorismo?",
+          "caixas": [
+            "Patrocínio",
+            "Vaquinha",
+            "Empreendedorismo"
+          ],
+          "itens": [
+            {
+              "texto": "Cotas Ouro e Prata",
+              "caixa": 0
+            },
+            {
+              "texto": "Contribuição online pelo site",
+              "caixa": 1
+            },
+            {
+              "texto": "Capi-Lanches",
+              "caixa": 2
+            },
+            {
+              "texto": "Lojinha Capibots",
+              "caixa": 2
+            },
+            {
+              "texto": "Geladinho Gourmet",
+              "caixa": 2
+            }
+          ],
+          "explicacao": "A equipe usou essas três estratégias para captar recursos."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada cota de patrocínio ao valor.",
+          "pares": [
+            {
+              "esquerda": "Ouro",
+              "direita": "R$ 500,00"
+            },
+            {
+              "esquerda": "Prata",
+              "direita": "R$ 300,00"
+            }
+          ],
+          "explicacao": "As duas cotas dão marca na camiseta, post no Instagram e marca no banner."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos patrocinadores a equipe conseguiu em 2026?",
+          "respostas": [
+            "9",
+            "nove"
+          ],
+          "explicacao": "Nove patrocinadores, somando R$ 3.700,00."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quanto a equipe arrecadou com os patrocínios?",
+          "opcoes": [
+            "R$ 3.700,00",
+            "R$ 500,00",
+            "R$ 30.000,00",
+            "R$ 173,78"
+          ],
+          "correta": 0,
+          "explicacao": "R$ 3.700,00 com os nove patrocinadores."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada ação empreendedora ao momento em que aconteceu.",
+          "pares": [
+            {
+              "esquerda": "Capi-Lanches",
+              "direita": "Jogos Estudantis"
+            },
+            {
+              "esquerda": "Lojinha Capibots",
+              "direita": "Copa do Mundo"
+            },
+            {
+              "esquerda": "Geladinho Gourmet",
+              "direita": "Saída da escola no calor"
+            }
+          ],
+          "explicacao": "Cada ação aproveitou uma oportunidade e um público diferente."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Os espetinhos do Capi-Lanches foram preparados com apoio dos pais, por segurança.",
+          "correta": true,
+          "explicacao": "O preparo usa equipamentos inflamáveis. As crianças cuidaram da divulgação e das vendas."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que o Geladinho Gourmet foi vendido numa sexta-feira no início do mês?",
+          "respostas": [
+            "Foi estratégia: na sexta as famílias estão mais tranquilas, perto do fim de semana, e no início do mês muitas já receberam o salário. Também vendemos na saída da escola, quando os pais chegam, e num período de calor.",
+            "Porque era o dia livre.",
+            "Porque geladinho é gostoso.",
+            "Porque sexta-feira é um dia muito legal, todo mundo fica feliz porque vai chegar o fim de semana, e o geladinho é uma comida que toda criança adora, então a gente achou que seria uma ótima ideia vender nesse dia para a escola inteira."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra análise de mercado: data, horário, público e clima."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual foi um dos principais investimentos feitos com o dinheiro da etapa regional?",
+          "opcoes": [
+            "O tapete TBR 2026",
+            "Um robô novo",
+            "Viagem de avião",
+            "Um computador"
+          ],
+          "correta": 0,
+          "explicacao": "O tapete deu mais autonomia nos treinos. Também pagou a inscrição, materiais, botons e o stand."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada momento ao saldo da equipe.",
+          "pares": [
+            {
+              "esquerda": "Depois da regional",
+              "direita": "R$ 2.548,25"
+            },
+            {
+              "esquerda": "Reta final para a Nacional",
+              "direita": "R$ 3.171,52"
+            }
+          ],
+          "explicacao": "O saldo ficou positivo graças ao controle das entradas e saídas."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quais ações foram feitas para a etapa nacional?",
+          "caixas": [
+            "Para a Nacional",
+            "Para a Regional"
+          ],
+          "itens": [
+            {
+              "texto": "Rifa com dois combos de pizza",
+              "caixa": 0
+            },
+            {
+              "texto": "Geladinho com o triplo de vendas",
+              "caixa": 0
+            },
+            {
+              "texto": "Vaquinha na lojinha do site",
+              "caixa": 0
+            },
+            {
+              "texto": "Capi-Lanches nos Jogos Estudantis",
+              "caixa": 1
+            },
+            {
+              "texto": "Compra do tapete",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Para a Nacional, a equipe repetiu as ações que já tinham dado certo."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na ação para a Nacional, a equipe vendeu 100% das rifas e dos geladinhos.",
+          "correta": true,
+          "explicacao": "O geladinho triplicou a quantidade vendida, e o sorteio da rifa teve transmissão ao vivo no Instagram."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quanto custou desenvolver e disponibilizar o Capi-Aprende?",
+          "opcoes": [
+            "R$ 173,78",
+            "R$ 3.700,00",
+            "R$ 1.000,00",
+            "Nada"
+          ],
+          "correta": 0,
+          "explicacao": "Só a assinatura do Claude e os créditos da API, com IOF. Como a equipe conseguiu o apoio de uma desenvolvedora sem custos, com pouco gasto, conseguiram viabilizar uma solução completa."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Para garantir transparência, o sorteio da rifa foi transmitido ao vivo pelo [YouTube] da equipe.",
+          "correcao": "Instagram",
+          "explicacao": "O sorteio foi transmitido ao vivo pelo Instagram @equipecapibots e ficou gravado."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem o ciclo da gestão financeira.",
+          "passos": [
+            "Estimar os custos",
+            "Captar recursos",
+            "Registrar entradas e saídas em planilha",
+            "Gastar só dentro do orçamento",
+            "Prestar contas para todos"
+          ],
+          "explicacao": "Nenhuma decisão podia comprometer o saldo da equipe."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "A tesoureira ___ acompanha o caixa, e todos os gastos ficam registrados em ___.",
+          "respostas": [
+            "Manuela",
+            "planilhas"
+          ],
+          "distratores": [
+            "Gabriela",
+            "bilhetes"
+          ],
+          "explicacao": "Transparência e controle garantiram a saúde financeira da equipe."
+        }
+      ]
+    },
+    {
+      "id": "historia-patrocinador-que-nao-veio",
+      "tipo": "historia",
+      "titulo": "História: o patrocinador que não veio",
+      "descricao": "Como a equipe mudou o plano de patrocínio.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "augusto",
+          "nome": "Augusto",
+          "emoji": "🔧"
+        },
+        {
+          "id": "nicolas",
+          "nome": "Nicolas",
+          "emoji": "💻"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "💰"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Começo de 2026. Depois do 3º lugar no Nacional de 2025, a equipe está animada."
+        },
+        {
+          "quem": "augusto",
+          "texto": "Com esse resultado, vai ser fácil conseguir um patrocinador master!"
+        },
+        {
+          "quem": "narrador",
+          "texto": "A equipe procurou empresas grandes, mas a resposta positiva não veio."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Elas têm muitos processos e demoram para aprovar apoio a equipes de escola."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "A equipe conseguiu um patrocinador master em 2026.",
+            "correta": false,
+            "explicacao": "Não conseguiu. Esse foi o insucesso inicial."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "Então vamos mudar o plano. Em vez de um patrocinador grande, vários menores."
+        },
+        {
+          "quem": "augusto",
+          "texto": "Temos duas cotas: Ouro, de 500 reais, e Prata, de 300."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "A cota Ouro vale R$ ___ e a cota Prata vale R$ ___.",
+            "respostas": [
+              "500",
+              "300"
+            ],
+            "distratores": [
+              "1.000",
+              "100"
+            ],
+            "explicacao": "As duas cotas dão marca na camiseta, post no Instagram e marca no banner."
+          }
+        },
+        {
+          "quem": "nicolas",
+          "texto": "E se a marca da cota Prata também fosse na camiseta? Antes não era."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Boa! Assim a cota menor fica mais atraente para as empresas."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que mudou na cota Prata?",
+            "opcoes": [
+              "A marca passou a ir na camiseta",
+              "O valor dobrou",
+              "Ela deixou de existir",
+              "Virou cota master"
+            ],
+            "correta": 0,
+            "explicacao": "Essa foi a correção de percurso."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "No fim, nove patrocinadores apoiaram a equipe, somando 3.700 reais."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantos patrocinadores a equipe conseguiu?",
+            "respostas": [
+              "9",
+              "nove"
+            ],
+            "explicacao": "Nove patrocinadores, mesmo sem um master."
+          }
+        },
+        {
+          "quem": "augusto",
+          "texto": "Aprendemos que planejar também é saber mudar o plano quando ele não funciona."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque o caso na ordem.",
+            "passos": [
+              "Buscar um patrocinador master",
+              "Não conseguir o master",
+              "Focar nas cotas Ouro e Prata",
+              "Pôr a marca Prata na camiseta",
+              "Conseguir nove patrocinadores"
+            ],
+            "explicacao": "Insucesso, correção de percurso e resultado: o formato que a banca de O&M valoriza."
+          }
+        }
+      ]
+    },
+    {
+      "id": "historia-tarde-do-geladinho",
+      "tipo": "historia",
+      "titulo": "História: a tarde do Geladinho",
+      "descricao": "O planejamento de uma ação empreendedora.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "luisa",
+          "nome": "Luísa",
+          "emoji": "📋"
+        },
+        {
+          "id": "sophia",
+          "nome": "Sophia",
+          "emoji": "🎨"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "💰"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "A equipe precisa de dinheiro para a temporada. As organizadoras têm uma ideia."
+        },
+        {
+          "quem": "luisa",
+          "texto": "Está muito calor. Que tal vender geladinho gourmet?"
+        },
+        {
+          "quem": "sophia",
+          "texto": "Boa! Mas onde e quando a gente vende?"
+        },
+        {
+          "quem": "manuela",
+          "texto": "Na saída da escola, quando os pais chegam para buscar os filhos."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Onde a equipe decidiu vender o geladinho?",
+            "opcoes": [
+              "Na saída da escola",
+              "No recreio",
+              "Na sala de aula",
+              "Na praça"
+            ],
+            "correta": 0,
+            "explicacao": "Na saída, os pais podem comprar para a hora ou para levar para casa."
+          }
+        },
+        {
+          "quem": "luisa",
+          "texto": "E numa sexta-feira. As famílias ficam mais tranquilas perto do fim de semana."
+        },
+        {
+          "quem": "sophia",
+          "texto": "No começo do mês também é melhor. Muitas famílias já receberam o salário."
+        },
+        {
+          "pergunta": {
+            "tipo": "pares",
+            "enunciado": "Ligue cada escolha ao motivo.",
+            "pares": [
+              {
+                "esquerda": "Sexta-feira",
+                "direita": "Famílias mais tranquilas"
+              },
+              {
+                "esquerda": "Começo do mês",
+                "direita": "Salário já recebido"
+              },
+              {
+                "esquerda": "Saída da escola",
+                "direita": "Pais chegando"
+              },
+              {
+                "esquerda": "Dias de calor",
+                "direita": "Vontade de algo gelado"
+              }
+            ],
+            "explicacao": "Cada escolha foi uma análise de mercado: data, lugar, público e clima."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "A venda foi um sucesso, e todo valor foi registrado na planilha."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Eu anoto cada entrada e cada saída. Nenhum gasto pode passar do orçamento."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "Nenhum gasto da equipe pode passar do ___.",
+            "respostas": [
+              "orçamento"
+            ],
+            "distratores": [
+              "recreio",
+              "prazo"
+            ],
+            "explicacao": "É assim que a equipe mantém o saldo positivo."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Para a Nacional, a equipe repetiu a ação."
+        },
+        {
+          "quem": "sophia",
+          "texto": "Vendemos o triplo de geladinhos e não sobrou nenhum!"
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Na ação para a Nacional, sobraram geladinhos.",
+            "correta": false,
+            "explicacao": "A equipe triplicou as vendas e vendeu 100% das unidades."
+          }
+        },
+        {
+          "quem": "luisa",
+          "texto": "Aprendemos que planejar data, lugar e público faz a venda dar certo."
+        }
+      ]
+    },
+    {
+      "id": "aprender-com-os-erros",
+      "titulo": "Aprender com os erros",
+      "descricao": "Os três casos de correção de percurso.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem as partes de um caso de correção de percurso.",
+          "passos": [
+            "Insucesso inicial",
+            "Correção de percurso",
+            "Resultado e aprendizado"
+          ],
+          "explicacao": "Os três casos do caderno seguem esse formato."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual foi o insucesso inicial na busca por patrocínio?",
+          "opcoes": [
+            "Não conseguir um patrocinador master",
+            "Nenhum patrocinador aceitou",
+            "Perder o dinheiro",
+            "Esquecer de pedir"
+          ],
+          "correta": 0,
+          "explicacao": "Empresas grandes tinham processos burocráticos para apoiar equipes escolares."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Para atrair patrocinadores, a equipe passou a colocar a marca da cota Prata também na camiseta.",
+          "correta": true,
+          "explicacao": "Esse benefício não estava previsto e tornou a cota de menor valor mais atrativa."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que vocês aprenderam com a falta de um patrocinador master?",
+          "respostas": [
+            "Que planejar exige flexibilidade. Analisamos a causa, focamos nas cotas Ouro e Prata e melhoramos os benefícios. Mesmo sem master, conseguimos nove patrocinadores.",
+            "Que patrocínio é difícil.",
+            "Que precisamos pedir para mais empresas grandes.",
+            "Aprendemos que conseguir patrocínio de empresa grande é muito difícil para equipes de escola, porque elas têm muitos processos e demoram para responder, então no ano que vem a gente vai começar a pedir bem mais cedo para dar tempo."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta tem a causa, a correção e o resultado."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Na Dom Bosco, o que a equipe achou e o que o questionário mostrou?",
+          "caixas": [
+            "Achávamos",
+            "O questionário viu"
+          ],
+          "itens": [
+            {
+              "texto": "Os alunos quase não estudam em casa",
+              "caixa": 0
+            },
+            {
+              "texto": "Os alunos não usam IA",
+              "caixa": 0
+            },
+            {
+              "texto": "13 de 26 estudam principalmente em casa",
+              "caixa": 1
+            },
+            {
+              "texto": "21 de 26 já conversaram com uma IA",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "A escola respondeu sobre a turma toda; cada criança respondeu sobre a própria rotina."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "A primeira informação ___ a investigação. Fechar a investigação cabe aos ___.",
+          "respostas": [
+            "abre",
+            "dados"
+          ],
+          "distratores": [
+            "termina",
+            "adultos"
+          ],
+          "explicacao": "Desde então, a equipe trata toda conversa inicial como hipótese e confere com quem vive a situação."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que aconteceu com o Robôvara no pré-regional?",
+          "opcoes": [
+            "Ficou girando em torno de si mesmo na frente dos jurados",
+            "Saiu do tapete",
+            "A bateria acabou",
+            "Quebrou o braço"
+          ],
+          "correta": 0,
+          "explicacao": "A equipe manteve a calma, terminou a apresentação e saiu com uma tarefa: descobrir o erro."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como a equipe resolveu o problema do giro.",
+          "passos": [
+            "O robô girou sem parar no pré-regional",
+            "Os programadores investigaram a função de giro",
+            "Descobriram que o hub em pé confundia o giroscópio",
+            "Informaram na programação que o hub está na vertical",
+            "Testaram de novo todas as saídas da base"
+          ],
+          "explicacao": "Quando a estrutura muda, a programação inteira precisa ser revista e testada."
+        },
+        {
+          "tipo": "erro",
+          "texto": "O SPIKE calcula os giros como se o hub estivesse [em pé], mas no robô 2.0 ele foi montado na vertical.",
+          "correcao": "deitado",
+          "explicacao": "A posição padrão é deitado. Por isso os giros às vezes funcionavam e às vezes falhavam."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Depois de achar o erro do giro, a equipe testou só o giro que tinha falhado.",
+          "correta": false,
+          "explicacao": "Testou de novo todas as saídas da base, uma por uma, até confirmar que cada missão funcionava."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A equipe considera os três casos como sucessos, porque a correção foi feita a tempo.",
+          "correta": true,
+          "explicacao": "Nos três casos o objetivo foi alcançado depois da correção de percurso."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como uma equipe deve encarar os erros?",
+          "respostas": [
+            "Uma equipe de verdade não precisa acertar tudo de primeira. Precisa ter coragem para aprender, humildade para corrigir e união para continuar evoluindo. Foi assim com o patrocínio, com a Dom Bosco e com o giro do robô.",
+            "Errar é ruim e não pode acontecer.",
+            "Os erros devem ser escondidos dos jurados.",
+            "Os erros fazem parte da vida e todo mundo erra às vezes, até os adultos, então não precisa ficar triste quando erra, é só respirar fundo, ter paciência, pensar positivo e continuar tentando até dar certo."
+          ],
+          "correta": 0,
+          "explicacao": "É a mensagem final do Capibots News, com exemplos reais da temporada."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada caso ao seu aprendizado.",
+          "pares": [
+            {
+              "esquerda": "Patrocínio master",
+              "direita": "Planejar com flexibilidade"
+            },
+            {
+              "esquerda": "Conclusões na Dom Bosco",
+              "direita": "Conferir com os dados"
+            },
+            {
+              "esquerda": "Robô girando",
+              "direita": "Testar tudo depois de mudar"
+            }
+          ],
+          "explicacao": "Cada insucesso virou um aprendizado que a equipe leva para as próximas temporadas."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-gestao",
+      "titulo": "Cartões: palavras da gestão",
+      "descricao": "Planejamento, finanças e correções.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-visita-tecnica",
+          "frente": "Visita técnica",
+          "verso": "Ida a um lugar para aprender e coletar informações",
+          "explicacao": "Fizemos visitas técnicas à Dom Bosco e à ESEBA."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-cronograma",
+          "frente": "Cronograma",
+          "verso": "Plano com tarefas, responsáveis e prazos",
+          "explicacao": "O cronograma organizou as três etapas em sete meses."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-simulado",
+          "frente": "Simulado",
+          "verso": "Treino que imita a situação real",
+          "explicacao": "O Esquenta TBR funcionou como um simulado do Regional."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-orcamento",
+          "frente": "Orçamento",
+          "verso": "Plano de quanto dinheiro entra e quanto sai",
+          "explicacao": "Nenhum gasto podia passar do orçamento da equipe."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-saldo",
+          "frente": "Saldo",
+          "verso": "O dinheiro que sobra depois dos gastos",
+          "explicacao": "Chegamos à Nacional com saldo de R$ 3.171,52."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-prestacao-de-contas",
+          "frente": "Prestação de contas",
+          "verso": "Mostrar para todos como o dinheiro foi usado",
+          "explicacao": "Registramos tudo em planilhas para a prestação de contas."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-correcao-de-percurso",
+          "frente": "Correção de percurso",
+          "verso": "Mudar o plano quando algo não dá certo",
+          "explicacao": "Sem patrocinador master, fizemos uma correção de percurso."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-melhoria-continua",
+          "frente": "Melhoria contínua",
+          "verso": "Avaliar e melhorar sempre, um pouco de cada vez",
+          "explicacao": "Analisar as notas de cada torneio faz parte da melhoria contínua."
+        }
+      ]
+    },
+    {
+      "id": "historia-robo-que-girava",
+      "tipo": "historia",
+      "titulo": "História: o robô que não parava de girar",
+      "descricao": "Um insucesso que virou aprendizado.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "arthur",
+          "nome": "Arthur",
+          "emoji": "🎯"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "💻"
+        },
+        {
+          "id": "lucca",
+          "nome": "Lucca",
+          "emoji": "🧮"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "8 de outubro, pré-regional. Hora de demonstrar o robô para os jurados de Tecnologia e Engenharia."
+        },
+        {
+          "quem": "arthur",
+          "texto": "Coloquei o Robôvara na base e apertei o botão..."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Em vez de fazer o percurso, o robô começou a girar em torno de si mesmo."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Calma, pessoal. A gente termina a apresentação e depois descobre o que aconteceu."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que a equipe fez na hora em que o robô falhou?",
+            "opcoes": [
+              "Manteve a calma e terminou a apresentação",
+              "Saiu da sala",
+              "Pediu para recomeçar o torneio",
+              "Culpou o tapete"
+            ],
+            "correta": 0,
+            "explicacao": "A equipe saiu de lá com uma tarefa clara: descobrir o que tinha dado errado."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "De volta aos treinos, os programadores investigaram a programação."
+        },
+        {
+          "quem": "lucca",
+          "texto": "O problema está na função de giro, que usa o giroscópio do hub."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "No Robôvara 2.0 o hub fica em pé. Mas o SPIKE calcula os giros como se ele estivesse deitado."
+        },
+        {
+          "pergunta": {
+            "tipo": "erro",
+            "texto": "O SPIKE calcula os giros como se o hub estivesse [em pé].",
+            "correcao": "deitado",
+            "explicacao": "A posição padrão é deitado. Por isso os giros às vezes funcionavam e às vezes não."
+          }
+        },
+        {
+          "quem": "lucca",
+          "texto": "Então informamos na programação que o hub está na vertical."
+        },
+        {
+          "quem": "arthur",
+          "texto": "E não testamos só o giro que falhou. Rodamos todas as saídas da base, uma por uma."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Depois de achar o erro, a equipe testou só o giro que tinha falhado.",
+            "correta": false,
+            "explicacao": "Testou todas as saídas, até confirmar que cada missão funcionava."
+          }
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Aprendemos: quando a estrutura muda, a programação inteira precisa ser testada de novo."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque o caso na ordem.",
+            "passos": [
+              "O robô gira na frente dos jurados",
+              "A equipe termina a apresentação com calma",
+              "Os programadores acham o problema no giro",
+              "Informam que o hub está na vertical",
+              "Testam todas as saídas de novo"
+            ],
+            "explicacao": "Insucesso, correção de percurso e aprendizado."
+          }
+        }
+      ]
+    }
+  ]
+}

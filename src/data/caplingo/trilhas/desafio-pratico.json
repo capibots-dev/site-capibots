@@ -1,0 +1,1250 @@
+{
+  "id": "desafio-pratico",
+  "titulo": "Desafio Prático",
+  "descricao": "Missões, pontos, penalidades e regras do Kids 2.",
+  "emoji": "🏁",
+  "unidades": [
+    {
+      "id": "as-missoes",
+      "titulo": "As missões do tapete",
+      "descricao": "Os nomes e o que cada missão pede.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas missões tem o tapete do Kids 2 em 2026, sem contar as penalidades?",
+          "respostas": [
+            "9",
+            "nove"
+          ],
+          "explicacao": "São 9 missões, da Missão 1 (Balanço Controlado) à Missão 9 (Ingresso à Universidade)."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada missão ao objeto do tapete.",
+          "pares": [
+            {
+              "esquerda": "Balanço Controlado",
+              "direita": "Gangorra"
+            },
+            {
+              "esquerda": "Conexão do Conhecimento",
+              "direita": "Quebra-cabeça"
+            },
+            {
+              "esquerda": "Despertar do Conhecimento",
+              "direita": "Livro"
+            },
+            {
+              "esquerda": "Acesso Seguro",
+              "direita": "Carro"
+            },
+            {
+              "esquerda": "Inauguração da Universidade",
+              "direita": "Cancela"
+            }
+          ],
+          "explicacao": "Saber o objeto de cada missão ajuda a explicar a estratégia para a banca."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada missão ao que o robô precisa fazer.",
+          "pares": [
+            {
+              "esquerda": "Alvenaria Educacional",
+              "direita": "Levar blocos às fundações"
+            },
+            {
+              "esquerda": "Check Point",
+              "direita": "Tocar o Hall da Fama"
+            },
+            {
+              "esquerda": "Missão Maker",
+              "direita": "Entregar o Objeto Maker"
+            },
+            {
+              "esquerda": "Ingresso à Universidade",
+              "direita": "Terminar na universidade"
+            }
+          ],
+          "explicacao": "Cada missão tem um objetivo e uma condição exata para pontuar."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é o nome da área que o robô precisa tocar para pontuar na missão Check Point?",
+          "opcoes": [
+            "Hall da Fama",
+            "Almoxarifado",
+            "Área da Universidade",
+            "Vaga do estacionamento"
+          ],
+          "correta": 0,
+          "explicacao": "Missão 6: o robô toca o Hall da Fama."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "As três áreas de fundação da Alvenaria Educacional são a ___, a cinza e a ___.",
+          "respostas": [
+            "verde",
+            "amarela"
+          ],
+          "distratores": [
+            "azul",
+            "vermelha"
+          ],
+          "explicacao": "A verde vale menos; a cinza e a amarela valem mais por bloco."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Para onde se leva um material escolar de penalidade para recuperar os pontos?",
+          "opcoes": [
+            "Almoxarifado",
+            "Hall da Fama",
+            "Base",
+            "Área da Universidade"
+          ],
+          "correta": 0,
+          "explicacao": "Material no almoxarifado volta a valer os 10 pontos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Na Missão 2, o que o robô precisa fazer?",
+          "opcoes": [
+            "Colocar a peça faltante do quebra-cabeça dentro da área",
+            "Abrir o livro",
+            "Levantar a cancela",
+            "Estacionar o carro"
+          ],
+          "correta": 0,
+          "explicacao": "Conexão do Conhecimento: a peça faltante vai para a área correspondente."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Na Missão Acesso Seguro, o robô deve levar o [livro] da posição inicial até a vaga do estacionamento.",
+          "correcao": "carro",
+          "explicacao": "É o carro que vai para a vaga, a área cinza-clara delimitada pela faixa amarela."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na Missão 4, o livro começa fechado e o robô precisa abri-lo.",
+          "correta": true,
+          "explicacao": "Despertar do Conhecimento: para pontuar, a capa precisa tocar o tapete."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Essa missão é sobre levar algo ou sobre mexer em algo no lugar?",
+          "caixas": [
+            "Levar um objeto",
+            "Mexer no lugar"
+          ],
+          "itens": [
+            {
+              "texto": "Peça faltante",
+              "caixa": 0
+            },
+            {
+              "texto": "Blocos de construção",
+              "caixa": 0
+            },
+            {
+              "texto": "Carro",
+              "caixa": 0
+            },
+            {
+              "texto": "Objeto Maker",
+              "caixa": 0
+            },
+            {
+              "texto": "Gangorra",
+              "caixa": 1
+            },
+            {
+              "texto": "Livro",
+              "caixa": 1
+            },
+            {
+              "texto": "Cancela",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Essa diferença explica por que a alavanca tem contenções laterais e também sobe e desce."
+        }
+      ]
+    },
+    {
+      "id": "os-pontos",
+      "titulo": "Quanto vale cada missão",
+      "descricao": "A tabela de pontos do Kids 2.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada missão aos pontos.",
+          "pares": [
+            {
+              "esquerda": "Balanço Controlado",
+              "direita": "30"
+            },
+            {
+              "esquerda": "Despertar do Conhecimento",
+              "direita": "45"
+            },
+            {
+              "esquerda": "Inauguração da Universidade",
+              "direita": "55"
+            },
+            {
+              "esquerda": "Missão Maker",
+              "direita": "75"
+            }
+          ],
+          "explicacao": "A Missão Maker é a que mais vale sozinha."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada situação aos pontos.",
+          "pares": [
+            {
+              "esquerda": "Peça totalmente dentro",
+              "direita": "35"
+            },
+            {
+              "esquerda": "Peça parcialmente dentro",
+              "direita": "20"
+            },
+            {
+              "esquerda": "Carro totalmente na vaga",
+              "direita": "42"
+            },
+            {
+              "esquerda": "Carro parcialmente na vaga",
+              "direita": "23"
+            }
+          ],
+          "explicacao": "Totalmente dentro vale mais. Parcialmente dentro ainda pontua."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual missão vale mais pontos sozinha?",
+          "opcoes": [
+            "Missão Maker",
+            "Inauguração da Universidade",
+            "Despertar do Conhecimento",
+            "Acesso Seguro"
+          ],
+          "correta": 0,
+          "explicacao": "Missão Maker, 75 pontos. Depois vem a cancela, com 55."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos pontos vale o livro aberto, com a capa tocando o tapete?",
+          "respostas": [
+            "45",
+            "quarenta e cinco"
+          ],
+          "explicacao": "Missão 4, Despertar do Conhecimento: 45 pontos."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos pontos vale a cancela levantada?",
+          "respostas": [
+            "55",
+            "cinquenta e cinco"
+          ],
+          "explicacao": "Missão 7, Inauguração da Universidade: 55 pontos."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Cada bloco na área verde vale ___ pontos, e na área cinza ou amarela vale ___ pontos.",
+          "respostas": [
+            "12",
+            "18"
+          ],
+          "distratores": [
+            "10",
+            "20"
+          ],
+          "explicacao": "Se todos os blocos estiverem pontuando, há um bônus de 20 pontos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é o bônus da Alvenaria Educacional quando todos os blocos estão pontuando?",
+          "opcoes": [
+            "20 pontos",
+            "10 pontos",
+            "30 pontos",
+            "50 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "Bônus de 20 pontos. Um bloco fora já faz perder o bônus."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada missão aos pontos.",
+          "pares": [
+            {
+              "esquerda": "Check Point",
+              "direita": "20"
+            },
+            {
+              "esquerda": "Ingresso à Universidade",
+              "direita": "30"
+            },
+            {
+              "esquerda": "Material escolar com o juiz",
+              "direita": "10 cada"
+            }
+          ],
+          "explicacao": "O Check Point só vale se o robô voltar à base e reiniciar."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Uma partida sem nenhum toque no robô fora da base já garante 40 pontos.",
+          "correta": true,
+          "explicacao": "Os 4 materiais escolares ficam com o juiz, e cada um vale 10 pontos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é a pontuação máxima de uma partida do Kids 2, segundo as contas da equipe?",
+          "opcoes": [
+            "500 pontos",
+            "389 pontos",
+            "476 pontos",
+            "1.000 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "30 + 35 + 128 + 45 + 42 + 20 + 55 + 75 + 30 + 40 = 500, com todos os blocos na cinza ou amarela."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Essa missão vale 40 pontos ou mais, ou menos de 40?",
+          "caixas": [
+            "40 ou mais",
+            "Menos de 40"
+          ],
+          "itens": [
+            {
+              "texto": "Livro (45)",
+              "caixa": 0
+            },
+            {
+              "texto": "Carro na vaga (42)",
+              "caixa": 0
+            },
+            {
+              "texto": "Cancela (55)",
+              "caixa": 0
+            },
+            {
+              "texto": "Gangorra (30)",
+              "caixa": 1
+            },
+            {
+              "texto": "Quebra-cabeça (35)",
+              "caixa": 1
+            },
+            {
+              "texto": "Check Point (20)",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Conhecer os valores ajuda a escolher a ordem das missões."
+        },
+        {
+          "tipo": "erro",
+          "texto": "O carro parcialmente dentro da vaga vale [20] pontos na Missão Acesso Seguro.",
+          "correcao": "23",
+          "explicacao": "Carro parcialmente na vaga vale 23. Quem vale 20 parcialmente é a peça do quebra-cabeça."
+        }
+      ]
+    },
+    {
+      "id": "as-condicoes",
+      "titulo": "As condições de cada missão",
+      "descricao": "Os detalhes que fazem a missão valer ou não.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "vf",
+          "enunciado": "Na Missão 2, a rotação da peça do quebra-cabeça importa para pontuar.",
+          "correta": false,
+          "explicacao": "A orientação ou rotação da peça não conta. Só importa estar dentro da área."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A gangorra da Missão 1 está solta, sem nenhuma fixação no tapete.",
+          "correta": true,
+          "explicacao": "Cuidado para não arrastá-la. Ela precisa estar na posição certa no final da partida."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Um bloco toca a área verde e a cinza ao mesmo tempo. Quanto ele vale?",
+          "opcoes": [
+            "12 pontos",
+            "18 pontos",
+            "30 pontos",
+            "0 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "Vale a condição menos vantajosa: a verde, 12 pontos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O robô levantou a cancela, mas a barra ficou apoiada no próprio robô. Quanto vale a Missão 7?",
+          "opcoes": [
+            "0",
+            "55",
+            "27",
+            "20"
+          ],
+          "correta": 0,
+          "explicacao": "A barra precisa ficar levantada sozinha, sem apoio do robô nem de Objeto Estratégico."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Para o livro pontuar, a ___ precisa estar em contato direto com o ___.",
+          "respostas": [
+            "capa",
+            "tapete"
+          ],
+          "distratores": [
+            "página",
+            "robô"
+          ],
+          "explicacao": "Missão 4: livro aberto com a capa tocando o tapete vale 45 pontos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que acontece quando o robô toca o Check Point (Hall da Fama)?",
+          "opcoes": [
+            "Fica inativo e volta para a base, sem penalidade",
+            "Continua andando",
+            "A equipe perde um material escolar",
+            "A partida acaba"
+          ],
+          "correta": 0,
+          "explicacao": "Ele é levado para a base e reinicia. Sem reiniciar pela base, o Check Point vale 0."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na Missão 9, basta qualquer parte do robô tocar a área da universidade no final.",
+          "correta": true,
+          "explicacao": "Ingresso à Universidade: 30 pontos, conferidos no final da partida."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Essa situação pontua ou não pontua?",
+          "caixas": [
+            "Pontua",
+            "Não pontua"
+          ],
+          "itens": [
+            {
+              "texto": "Peça do quebra-cabeça girada, mas dentro",
+              "caixa": 0
+            },
+            {
+              "texto": "Uma roda tocando a área da universidade",
+              "caixa": 0
+            },
+            {
+              "texto": "Barra da cancela tocando o tapete",
+              "caixa": 1
+            },
+            {
+              "texto": "Maker dentro, mas cancela caída",
+              "caixa": 1
+            },
+            {
+              "texto": "Check Point sem voltar à base",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "O juiz confere as condições no final da partida."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O ambiente da Missão Maker pode ficar com uma parte fora da área demarcada.",
+          "correta": false,
+          "explicacao": "O ambiente precisa ficar totalmente dentro da área, sem cola nem fita."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "De onde o robô precisa levar o Objeto Maker?",
+          "opcoes": [
+            "Da base",
+            "Do Hall da Fama",
+            "Do almoxarifado",
+            "Da área verde"
+          ],
+          "correta": 0,
+          "explicacao": "O Objeto Maker sai da base, levado pelo robô, até a área demarcada."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que vocês fazem a cancela antes da Missão Maker?",
+          "respostas": [
+            "Porque a Missão Maker só vale se a Missão 7, a cancela, estiver pontuando no fim da partida. Se a cancela cair, perdemos os 55 da cancela e os 75 da Maker.",
+            "Porque a cancela é mais perto.",
+            "Porque é a ordem do manual.",
+            "Porque a cancela fica no caminho da universidade e a Missão Maker também fica para aquele lado do tapete, então é mais prático passar por ali primeiro, e depois o robô aproveita a mesma viagem para entregar o objeto e terminar perto da área da universidade."
+          ],
+          "correta": 0,
+          "explicacao": "Entender a regra que liga duas missões mostra domínio da estratégia."
+        },
+        {
+          "tipo": "erro",
+          "texto": "As condições de pontuação são conferidas pelo juiz no [começo] da partida.",
+          "correcao": "final",
+          "explicacao": "O juiz olha o que realmente está no tapete no final. Depois da partida, ninguém mexe nas montagens."
+        }
+      ]
+    },
+    {
+      "id": "penalidades",
+      "titulo": "Penalidades",
+      "descricao": "Toques no robô e os materiais escolares.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "O que acontece quando o operador toca no robô fora da base?",
+          "opcoes": [
+            "O robô fica inativo e o juiz coloca um material escolar no tapete",
+            "Nada",
+            "A equipe é desclassificada",
+            "O cronômetro para"
+          ],
+          "correta": 0,
+          "explicacao": "É a penalidade: o robô fica inativo e um material escolar vai para o tapete."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque os materiais escolares na ordem em que o juiz coloca no tapete.",
+          "passos": [
+            "Caderno (amarelo)",
+            "Lápis (vermelho)",
+            "Tesoura (azul)",
+            "Borracha (verde)"
+          ],
+          "explicacao": "1º toque: caderno; 2º: lápis; 3º: tesoura; 4º: borracha."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada material escolar à sua cor.",
+          "pares": [
+            {
+              "esquerda": "Caderno",
+              "direita": "Amarelo"
+            },
+            {
+              "esquerda": "Lápis",
+              "direita": "Vermelho"
+            },
+            {
+              "esquerda": "Tesoura",
+              "direita": "Azul"
+            },
+            {
+              "esquerda": "Borracha",
+              "direita": "Verde"
+            }
+          ],
+          "explicacao": "A ordem dos materiais segue a ordem dos toques."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "No máximo, quantas vezes a penalidade do material escolar pode acontecer numa partida?",
+          "respostas": [
+            "4",
+            "quatro"
+          ],
+          "explicacao": "No máximo 4 vezes, porque são 4 materiais."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Cada material escolar que termina com o ___ ou dentro do ___ vale 10 pontos.",
+          "respostas": [
+            "juiz",
+            "almoxarifado"
+          ],
+          "distratores": [
+            "robô",
+            "Hall da Fama"
+          ],
+          "explicacao": "Por isso vale a pena levar o material de penalidade ao almoxarifado."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Levar o robô para a base depois do Check Point é uma penalidade.",
+          "correta": false,
+          "explicacao": "Esse retorno é obrigatório e não gera penalidade."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "No terceiro toque fora da base, qual material o juiz coloca?",
+          "opcoes": [
+            "Tesoura azul",
+            "Lápis vermelho",
+            "Borracha verde",
+            "Caderno amarelo"
+          ],
+          "correta": 0,
+          "explicacao": "O 3º material é a tesoura azul."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que a equipe faz para evitar penalidades?",
+          "respostas": [
+            "Os posicionadores só tocam no robô dentro da base. Cada saída termina voltando à base, e temos uma programação de apoio para tirar o caderno do caminho se a penalidade 1 acontecer.",
+            "A gente toma cuidado.",
+            "Ninguém toca no robô nunca.",
+            "A gente presta muita atenção durante a partida, fica bem concentrado, não fica nervoso e tenta deixar as mãos longe do tapete o tempo todo, porque penalidade é muito ruim e faz perder pontos, e também deixa o robô inativo, então todo mundo da equipe fica de olho."
+          ],
+          "correta": 0,
+          "explicacao": "A resposta completa mostra a regra e o plano da equipe."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Essa ação é penalidade ou não é?",
+          "caixas": [
+            "É penalidade",
+            "Não é penalidade"
+          ],
+          "itens": [
+            {
+              "texto": "Tocar o robô no meio do tapete",
+              "caixa": 0
+            },
+            {
+              "texto": "Segurar o robô que ia cair do tapete",
+              "caixa": 0
+            },
+            {
+              "texto": "Mexer no robô dentro da base",
+              "caixa": 1
+            },
+            {
+              "texto": "Levar o robô à base após o Check Point",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Fora da base, qualquer toque no robô é penalidade, mesmo para salvá-lo."
+        },
+        {
+          "tipo": "erro",
+          "texto": "No primeiro toque fora da base, o juiz coloca no tapete a [borracha verde].",
+          "correcao": "caderno amarelo",
+          "explicacao": "O primeiro é o caderno amarelo. A borracha verde é o quarto."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-tapete",
+      "titulo": "Cartões: palavras do tapete",
+      "descricao": "Missões, pontos e condições.",
+      "licao": 3,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-missao",
+          "frente": "Missão",
+          "verso": "Tarefa do tapete que vale pontos",
+          "explicacao": "São 9 missões no tapete do Kids 2."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-almoxarifado",
+          "frente": "Almoxarifado",
+          "verso": "Área onde se guardam os materiais de penalidade",
+          "explicacao": "Levar o material ao almoxarifado recupera os pontos."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-bonus",
+          "frente": "Bônus",
+          "verso": "Pontos extras por cumprir uma condição a mais",
+          "explicacao": "Na Alvenaria, todos os blocos pontuando dão 20 de bônus."
+        }
+      ]
+    },
+    {
+      "id": "historia-toque-proibido",
+      "tipo": "historia",
+      "titulo": "História: o toque proibido",
+      "descricao": "Uma penalidade no treino e como resolver.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "arthur",
+          "nome": "Arthur",
+          "emoji": "🎯"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🏁"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "⏱️"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Treino de round no tapete da equipe. Gabriela é a juíza do treino."
+        },
+        {
+          "quem": "arthur",
+          "texto": "Ih, o robô está indo torto! Vai bater no livro!"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Sem pensar, Arthur segura o robô no meio do tapete."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Arthur, o robô estava fora da base. Isso é penalidade!"
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Tocar no robô fora da base é penalidade, mesmo para ajudar.",
+            "correta": true,
+            "explicacao": "Qualquer toque fora da base deixa o robô inativo e gera penalidade."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "O robô fica inativo, e a juíza coloca o primeiro material escolar no tapete."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Qual é o primeiro material escolar da penalidade?",
+            "opcoes": [
+              "Caderno amarelo",
+              "Lápis vermelho",
+              "Tesoura azul",
+              "Borracha verde"
+            ],
+            "correta": 0,
+            "explicacao": "Depois vêm o lápis, a tesoura e a borracha."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "E agora? Perdemos 10 pontos?"
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Só se o caderno ficar no tapete. Se o robô levar até o almoxarifado, os pontos voltam."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "Levando o material ao ___, os 10 pontos ___.",
+            "respostas": [
+              "almoxarifado",
+              "voltam"
+            ],
+            "distratores": [
+              "Hall da Fama",
+              "somem"
+            ],
+            "explicacao": "Material com o juiz ou no almoxarifado vale 10 pontos."
+          }
+        },
+        {
+          "quem": "arthur",
+          "texto": "Temos a programação da penalidade 1, que tira o caderno do caminho!"
+        },
+        {
+          "quem": "manuela",
+          "texto": "E o máximo são 4 materiais, um por toque."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "No máximo, quantos materiais de penalidade podem ir para o tapete?",
+            "respostas": [
+              "4",
+              "quatro"
+            ],
+            "explicacao": "Quatro: caderno, lápis, tesoura e borracha."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "No fim do treino, a equipe combinou: mão no robô só dentro da base."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Houve 1 toque, mas o caderno foi para o almoxarifado. Quantos pontos valem os 4 materiais?",
+            "respostas": [
+              "40",
+              "quarenta"
+            ],
+            "dica": "3 com a juíza e 1 no almoxarifado.",
+            "explicacao": "3 materiais com a juíza (30) e o caderno no almoxarifado (10): 40 pontos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "calcule-os-pontos",
+      "titulo": "Calcule os pontos",
+      "descricao": "Situações de round para fazer a conta.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "digite",
+          "enunciado": "Sem toques fora da base: gangorra certa, livro aberto e robô terminando na universidade. Quantos pontos?",
+          "respostas": [
+            "145"
+          ],
+          "dica": "Não esqueça os 40 dos materiais escolares.",
+          "explicacao": "30 + 45 + 30 + 40 = 145."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Sem toques: carro parcialmente na vaga, peça totalmente dentro e Check Point feito. Quantos pontos?",
+          "respostas": [
+            "118"
+          ],
+          "dica": "Carro parcial vale 23.",
+          "explicacao": "23 + 35 + 20 + 40 = 118."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Só a Alvenaria: 6 blocos, todos na área cinza ou amarela. Quantos pontos?",
+          "respostas": [
+            "128"
+          ],
+          "dica": "Some o bônus.",
+          "explicacao": "6 × 18 = 108, mais 20 de bônus = 128."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Só a Alvenaria: 6 blocos, 4 na cinza e 2 na verde. Quantos pontos?",
+          "respostas": [
+            "116"
+          ],
+          "explicacao": "4 × 18 = 72; 2 × 12 = 24; bônus 20. Total 116."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Só a Alvenaria: 6 blocos, 5 na verde e 1 fora de qualquer área. Quantos pontos?",
+          "respostas": [
+            "60"
+          ],
+          "dica": "Todos os blocos estão pontuando?",
+          "explicacao": "5 × 12 = 60, sem bônus, porque um bloco não está pontuando."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Cancela levantada e Objeto Maker dentro da área, com 2 toques fora da base e os materiais no tapete. Quantos pontos?",
+          "respostas": [
+            "150"
+          ],
+          "dica": "Ainda sobraram 2 materiais com o juiz.",
+          "explicacao": "55 + 75 + 20 (2 materiais com o juiz) = 150."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Sem toques: Objeto Maker dentro da área, mas a barra da cancela caiu. O livro foi aberto. Quantos pontos?",
+          "respostas": [
+            "85"
+          ],
+          "dica": "A Maker depende da cancela.",
+          "explicacao": "Maker 0 e cancela 0. Livro 45 + materiais 40 = 85."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Houve 1 toque fora da base, mas o caderno foi levado ao almoxarifado. Quantos pontos dão os materiais?",
+          "respostas": [
+            "40"
+          ],
+          "explicacao": "Os 3 com o juiz valem 30 e o caderno no almoxarifado vale 10. Total 40."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Um bloco tocando a verde e a cinza, mais 5 blocos na amarela. Quanto vale a Alvenaria?",
+          "opcoes": [
+            "122",
+            "128",
+            "110",
+            "108"
+          ],
+          "correta": 0,
+          "explicacao": "O bloco nas duas áreas vale 12. 12 + 5 × 18 = 102, mais bônus 20 = 122."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Qual é a pontuação máxima de uma partida, com tudo feito e nenhum toque?",
+          "respostas": [
+            "500",
+            "quinhentos"
+          ],
+          "explicacao": "30 + 35 + 128 + 45 + 42 + 20 + 55 + 75 + 30 + 40 = 500."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Sem toques: tudo feito, menos a Missão Maker. Quantos pontos?",
+          "opcoes": [
+            "425",
+            "500",
+            "445",
+            "375"
+          ],
+          "correta": 0,
+          "explicacao": "500 − 75 = 425."
+        }
+      ]
+    },
+    {
+      "id": "historia-um-round-inteiro",
+      "tipo": "historia",
+      "titulo": "História: um round inteiro",
+      "descricao": "As quatro saídas e a pontuação no fim.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "arthur",
+          "nome": "Arthur",
+          "emoji": "🎯"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🏁"
+        },
+        {
+          "id": "nicolas",
+          "nome": "Nicolas",
+          "emoji": "💻"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Round da Nacional. O robô está todo dentro da base, parado. 3, 2, 1, TBR!"
+        },
+        {
+          "quem": "arthur",
+          "texto": "Primeira saída, a mais longa! Quebra-cabeça, gangorra, livro e carro."
+        },
+        {
+          "quem": "manuela",
+          "texto": "E na volta ele ainda traz os blocos de alvenaria para a base."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Quantos pontos vale o livro aberto, com a capa no tapete?",
+            "opcoes": [
+              "45",
+              "30",
+              "55",
+              "75"
+            ],
+            "correta": 0,
+            "explicacao": "Missão 4, Despertar do Conhecimento: 45 pontos."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "O robô volta. Os posicionadores só tocam nele dentro da base."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Segunda saída: só abrir a cancela e voltar."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Enquanto isso, a gente coloca os blocos no caixote."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantos pontos vale a cancela levantada?",
+            "respostas": [
+              "55",
+              "cinquenta e cinco"
+            ],
+            "explicacao": "Missão 7, Inauguração da Universidade: 55 pontos."
+          }
+        },
+        {
+          "quem": "arthur",
+          "texto": "Terceira saída: os blocos vão para a fundação, e o robô para no Hall da Fama."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Ao tocar o Hall da Fama, o robô fica inativo e é levado para a base. Isso não é penalidade."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Levar o robô para a base depois do Hall da Fama é penalidade.",
+            "correta": false,
+            "explicacao": "O retorno depois do Check Point é obrigatório e não gera penalidade."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "Quarta saída: o robô leva o dispositivo do Capi-Aprende até a sala da Missão Maker."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Fim dos 120 segundos. A cancela continua levantada sozinha."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Então a Missão Maker vale! E ninguém tocou no robô fora da base."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Por que a Missão Maker valeu?",
+            "opcoes": [
+              "Porque a cancela estava levantada no fim",
+              "Porque o robô terminou na universidade",
+              "Porque o livro estava aberto",
+              "Porque não houve bônus"
+            ],
+            "correta": 0,
+            "explicacao": "A Missão Maker só vale se a Missão 7 estiver pontuando no final."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Sem nenhum toque fora da base, quantos pontos os materiais escolares garantem?",
+            "respostas": [
+              "40",
+              "quarenta"
+            ],
+            "explicacao": "4 materiais com o juiz, 10 pontos cada."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque as quatro saídas na ordem.",
+            "passos": [
+              "Quebra-cabeça, gangorra, livro e carro",
+              "Abrir a cancela",
+              "Blocos na fundação e Hall da Fama",
+              "Entregar o Objeto Maker"
+            ],
+            "explicacao": "É a estratégia do Robôvara 2.1 para a Nacional."
+          }
+        }
+      ]
+    },
+    {
+      "id": "regras-gerais",
+      "titulo": "Regras gerais do torneio",
+      "descricao": "Tempo, robô, mesa e quesitos.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos segundos dura uma partida do Desafio Prático?",
+          "respostas": [
+            "120",
+            "cento e vinte",
+            "120 segundos"
+          ],
+          "explicacao": "120 segundos, ou seja, 2 minutos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quantas pessoas da equipe podem ficar na mesa durante a partida?",
+          "opcoes": [
+            "2",
+            "1",
+            "3",
+            "Todas"
+          ],
+          "correta": 0,
+          "explicacao": "Duas pessoas na mesa. Na Capibots, os posicionadores Arthur e Manuela."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada limite do robô ao número máximo.",
+          "pares": [
+            {
+              "esquerda": "Motores",
+              "direita": "3"
+            },
+            {
+              "esquerda": "Sensores",
+              "direita": "8"
+            },
+            {
+              "esquerda": "Controladores",
+              "direita": "1"
+            },
+            {
+              "esquerda": "Altura na base (cm)",
+              "direita": "20"
+            }
+          ],
+          "explicacao": "São as regras do robô no Kids 2."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como o robô deve estar na largada?",
+          "opcoes": [
+            "Completamente dentro da base e parado",
+            "Com metade para fora da base",
+            "Em cima do Check Point",
+            "Andando devagar"
+          ],
+          "correta": 0,
+          "explicacao": "Depois do “3, 2, 1, TBR!”, o operador aciona o robô por botão, sensor ou comando."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Se a equipe joga várias partidas, qual nota conta para o Desafio Prático?",
+          "opcoes": [
+            "A melhor partida",
+            "A soma de todas",
+            "A média",
+            "A última"
+          ],
+          "correta": 0,
+          "explicacao": "Vale a melhor nota entre as partidas."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é a faixa de idade do Kids 2?",
+          "opcoes": [
+            "7 a 10 anos",
+            "5 a 7 anos",
+            "10 a 14 anos",
+            "Qualquer idade"
+          ],
+          "correta": 0,
+          "explicacao": "A idade conta em 1º de janeiro do ano do torneio."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quais são os quesitos avaliados no torneio?",
+          "caixas": [
+            "É quesito do TBR",
+            "Não é quesito"
+          ],
+          "itens": [
+            {
+              "texto": "Mérito Científico",
+              "caixa": 0
+            },
+            {
+              "texto": "Organização e Método",
+              "caixa": 0
+            },
+            {
+              "texto": "Tecnologia e Engenharia",
+              "caixa": 0
+            },
+            {
+              "texto": "Desafio Prático",
+              "caixa": 0
+            },
+            {
+              "texto": "Dança da equipe",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Os quatro quesitos valem até 500 pontos cada."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O robô e tudo o que ele leva, inclusive o Objeto Maker, precisam caber juntos na base de 20 cm de altura.",
+          "correta": true,
+          "explicacao": "Por isso o dispositivo da Maker do Robôvara fica abaixo do hub, que tem cerca de 15 cm."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Ao final da partida, os blocos de construção podem estar presos uns aos outros.",
+          "correta": false,
+          "explicacao": "Os blocos precisam estar livres, sem nada que os conecte. Por isso a ideia do elástico foi descartada."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O documento com as normas e regras gerais do TBR se chama ___ ___.",
+          "respostas": [
+            "Vade",
+            "Mecum"
+          ],
+          "distratores": [
+            "Manual",
+            "Regulamento"
+          ],
+          "explicacao": "A equipe consulta o Vade Mecum e as Atualizações Oficiais antes de usar uma ideia nova."
+        },
+        {
+          "tipo": "erro",
+          "texto": "No Kids 2, o robô pode ter até [cinco] motores.",
+          "correcao": "três",
+          "explicacao": "Até 3 motores. O Robôvara usa os três: dois nas rodas e um na alavanca."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês garantem que o robô segue as regras do Kids 2?",
+          "respostas": [
+            "Conferimos o Vade Mecum e o manual: usamos 3 motores, 1 controlador e o robô cabe na base de 20 cm, com o Objeto Maker abaixo do hub. Quando uma ideia não cumpria a regra, como os blocos amarrados, descartamos.",
+            "O robô é de LEGO, então pode.",
+            "A técnica confere para nós.",
+            "O nosso robô é todo feito com o kit LEGO SPIKE Prime, que é um kit muito conhecido e usado por muitas equipes, então com certeza ele está dentro das regras, e além disso a técnica sempre olha o robô antes do torneio para ver se está tudo certo."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra que a equipe conhece as regras e já decidiu com base nelas."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-regras",
+      "titulo": "Cartões: palavras das regras",
+      "descricao": "Partida, mesa e torneio.",
+      "licao": 3,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-penalidade",
+          "frente": "Penalidade",
+          "verso": "Punição por desrespeitar uma regra da partida",
+          "explicacao": "Cada penalidade coloca um material escolar no tapete."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-partida",
+          "frente": "Partida",
+          "verso": "Cada rodada de 120 segundos no tapete",
+          "explicacao": "Vale a melhor partida da equipe."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-operador",
+          "frente": "Operador",
+          "verso": "Integrante que fica na mesa e aciona o robô",
+          "explicacao": "Dois operadores podem ficar na mesa."
+        }
+      ]
+    }
+  ]
+}

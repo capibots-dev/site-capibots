@@ -15,6 +15,15 @@ import CardapioFutsal from "./pages/CardapioFutsal";
 import TeamMember from "./pages/TeamMember";
 import CapiAprende from "./pages/CapiAprende";
 import CadernosTecnicos from "./pages/CadernosTecnicos";
+import CapLingo from "./pages/CapLingo";
+import CapLingoLicao from "./pages/CapLingoLicao";
+import CapLingoBaralho from "./pages/CapLingoBaralho";
+import { RaizApp } from "./components/caplingo/RaizApp";
+import CapLingoMapa from "./pages/CapLingoMapa";
+import CapLingoPerfil from "./pages/CapLingoPerfil";
+import CapLingoPlacar from "./pages/CapLingoPlacar";
+import CapLingoRelampago from "./pages/CapLingoRelampago";
+import CapLingoSimulado from "./pages/CapLingoSimulado";
 import SimuladorTapete from "./pages/SimuladorTapete";
 import Rifa from "./pages/Rifa";
 import RifaPedido from "./pages/RifaPedido";
@@ -50,6 +59,19 @@ const App = () => (
           <Route path="/imprensa" element={<Imprensa />} />
           <Route path="/imprensa/:slug" element={<ImprensaRelease />} />
           <Route path="/simulador-tapete" element={<SimuladorTapete />} />
+          <Route path="/caplingo" element={<RaizApp />}>
+            <Route index element={<CapLingo />} />
+            <Route path="desafio" element={<CapLingoLicao modo="desafio" />} />
+            <Route path="erros" element={<CapLingoLicao modo="erros" />} />
+            <Route path="foco" element={<CapLingoLicao modo="foco" />} />
+            <Route path="mapa" element={<CapLingoMapa />} />
+            <Route path="placar" element={<CapLingoPlacar />} />
+            <Route path="perfil" element={<CapLingoPerfil />} />
+            <Route path="relampago" element={<CapLingoRelampago />} />
+            <Route path="simulado" element={<CapLingoSimulado />} />
+            <Route path=":trilha/:unidade/cartoes" element={<CapLingoBaralho />} />
+            <Route path=":trilha/:unidade" element={<CapLingoLicao />} />
+          </Route>
           <Route path="/rifa" element={<Rifa />} />
           <Route path="/rifa/pedido/:id" element={<RifaPedido />} />
           <Route path="/rifa/admin" element={<RifaAdmin />} />

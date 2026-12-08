@@ -1,0 +1,1478 @@
+{
+  "id": "tecnologia-e-engenharia",
+  "titulo": "Tecnologia e Engenharia",
+  "descricao": "O Robôvara, a estratégia da mesa e a programação.",
+  "emoji": "🤖",
+  "unidades": [
+    {
+      "id": "o-robovara",
+      "titulo": "O Robôvara",
+      "descricao": "As versões do robô e como ele foi pensado.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é o apelido do robô da equipe?",
+          "opcoes": [
+            "Robôvara",
+            "Capibot",
+            "Capivarinha",
+            "VinciBot"
+          ],
+          "correta": 0,
+          "explicacao": "Robôvara é o apelido carinhoso que as crianças deram ao robô do Desafio Prático. Capivarinha é a tutora do Capi-Aprende."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque as versões do Robôvara na ordem.",
+          "passos": [
+            "Robôvara 1.0",
+            "Robôvara 2.0",
+            "Robôvara 2.1"
+          ],
+          "explicacao": "O 1.0 foi do torneio interno, o 2.0 do Regional e o 2.1 tem os ajustes para a Nacional."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada versão do robô à etapa.",
+          "pares": [
+            {
+              "esquerda": "Robôvara 1.0",
+              "direita": "Torneio interno (ExpoTech)"
+            },
+            {
+              "esquerda": "Robôvara 2.0",
+              "direita": "Regional"
+            },
+            {
+              "esquerda": "Robôvara 2.1",
+              "direita": "Nacional"
+            }
+          ],
+          "explicacao": "Cada versão nasceu da análise do que falhava na anterior."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual kit a equipe usa para montar o robô?",
+          "opcoes": [
+            "LEGO SPIKE Prime",
+            "VinciBot",
+            "Arduino",
+            "LEGO EV3"
+          ],
+          "correta": 0,
+          "explicacao": "O kit é da própria equipe, comprado em 2025 com dinheiro das ações empreendedoras. Antes eles usavam o VinciBot."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na categoria Kids 2, o robô pode ter no máximo 3 motores.",
+          "correta": true,
+          "explicacao": "Por isso: dois motores médios nas rodas e um motor grande para a alavanca."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada motor à sua função no Robôvara.",
+          "pares": [
+            {
+              "esquerda": "Motor médio esquerdo",
+              "direita": "Roda esquerda"
+            },
+            {
+              "esquerda": "Motor médio direito",
+              "direita": "Roda direita"
+            },
+            {
+              "esquerda": "Motor grande",
+              "direita": "Alavanca das missões"
+            }
+          ],
+          "explicacao": "As rodas ficam nas portas A e B do hub, e o motor da alavanca na porta D."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Na traseira do robô fica o suporte com a ___, que deixa o robô se mover em ___ graus.",
+          "respostas": [
+            "esfera",
+            "360"
+          ],
+          "distratores": [
+            "roda",
+            "90"
+          ],
+          "explicacao": "A esfera permite andar em qualquer direção."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A equipe construiu o robô simétrico, com o peso bem distribuído entre os lados.",
+          "correta": true,
+          "explicacao": "A simetria ajuda o robô a andar reto. O motor da alavanca fica no centro, na frente, e o hub atrás."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Por que o hub fica na traseira do Robôvara?",
+          "opcoes": [
+            "Para os botões ficarem fáceis de alcançar pelos posicionadores",
+            "Para o robô ficar mais alto",
+            "Para esconder a bateria",
+            "Por causa da cor"
+          ],
+          "correta": 0,
+          "explicacao": "Assim os posicionadores acionam as saídas com facilidade, sem mexer no resto do robô."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Cada característica é do Robôvara 1.0 ou do 2.0?",
+          "caixas": [
+            "Robôvara 1.0",
+            "Robôvara 2.0"
+          ],
+          "itens": [
+            {
+              "texto": "Hub inclinado a 45 graus",
+              "caixa": 0
+            },
+            {
+              "texto": "Duas alavancas trocadas no round",
+              "caixa": 0
+            },
+            {
+              "texto": "Hub em pé, na vertical",
+              "caixa": 1
+            },
+            {
+              "texto": "Uma alavanca única",
+              "caixa": 1
+            },
+            {
+              "texto": "Para-choques na frente e atrás",
+              "caixa": 1
+            },
+            {
+              "texto": "Giros com o giroscópio",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "O 2.0 foi reconstruído por completo para ficar mais estável e evitar a troca de peças."
+        },
+        {
+          "tipo": "erro",
+          "texto": "No Robôvara 2.0, as rodas foram encaixadas direto no motor, e o robô ficou cerca de [5 cm] mais estreito.",
+          "correcao": "2 cm",
+          "explicacao": "Tirar a viga entre motor e roda reduziu uns 2 cm, e o robô passa melhor nos trechos estreitos do tapete."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que vocês reconstruíram o robô depois do torneio interno?",
+          "respostas": [
+            "No torneio interno ganhamos o Desafio Prático, mas não fazíamos todas as missões e trocávamos de alavanca duas vezes. No 2.0 colocamos o hub na vertical, aumentamos a base para ficar mais estável e criamos uma alavanca única para não trocar peças.",
+            "Porque o robô estava feio.",
+            "Porque quebrou.",
+            "A gente quis fazer um robô novo porque o primeiro já tinha cumprido a missão dele no torneio interno, e para o Regional a gente queria um robô mais bonito, mais moderno e mais forte, então os engenheiros desmontaram tudo e montaram de novo do zero."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta liga o problema encontrado com cada mudança feita."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Qual é a altura máxima do robô na base, em centímetros, no Kids 2?",
+          "respostas": [
+            "20",
+            "vinte",
+            "20 cm",
+            "20cm"
+          ],
+          "explicacao": "20 cm. O ponto mais alto do Robôvara é o hub, com cerca de 15 cm."
+        }
+      ]
+    },
+    {
+      "id": "pecas-e-alavanca",
+      "titulo": "Peças e acessórios",
+      "descricao": "A alavanca única, os para-choques e o caixote.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "No Robôvara 1.0, quantas vezes a equipe trocava de alavanca por round?",
+          "opcoes": [
+            "2",
+            "0",
+            "1",
+            "4"
+          ],
+          "correta": 0,
+          "explicacao": "Duas trocas. No 2.0, uma alavanca só faz quase tudo, e o round ficou mais rápido."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Para que a alavanca única é usada em cada missão?",
+          "caixas": [
+            "Guiar no chão",
+            "Subir ou descer"
+          ],
+          "itens": [
+            {
+              "texto": "Carro (Acesso Seguro)",
+              "caixa": 0
+            },
+            {
+              "texto": "Quebra-cabeça (Conexão do Conhecimento)",
+              "caixa": 0
+            },
+            {
+              "texto": "Blocos (Alvenaria Educacional)",
+              "caixa": 0
+            },
+            {
+              "texto": "Gangorra (Balanço Controlado)",
+              "caixa": 1
+            },
+            {
+              "texto": "Livro (Despertar do Conhecimento)",
+              "caixa": 1
+            },
+            {
+              "texto": "Cancela (Inauguração da Universidade)",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "As contenções laterais guiam objetos; ao subir e descer, ela inclina, abre e levanta."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O caixote que leva os blocos de alvenaria encaixa na mesma alavanca.",
+          "correta": true,
+          "explicacao": "Usar a mesma peça em várias funções economiza tempo de troca no round."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Os para-choques têm duas funções: ___ objetos no tapete e servir de ___ para o posicionamento.",
+          "respostas": [
+            "empurrar",
+            "referência"
+          ],
+          "distratores": [
+            "pintar",
+            "enfeite"
+          ],
+          "explicacao": "O robô encaixa certinho no retângulo da base, sem precisar de régua ou gabarito."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Por que o para-choque traseiro foi refeito na impressora 3D?",
+          "opcoes": [
+            "A peça de LEGO raspava no tapete e atrapalhava o robô",
+            "Para ficar mais bonito",
+            "Porque perderam a peça",
+            "Para pesar mais"
+          ],
+          "correta": 0,
+          "explicacao": "A peça impressa ficou 1,5 cm mais baixa e parou de tocar o tapete."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem as ideias testadas para entregar os blocos.",
+          "passos": [
+            "Estante móvel",
+            "Blocos amarrados",
+            "Rampa com contenção",
+            "Caixote com queda gradual"
+          ],
+          "explicacao": "A quarta ideia, o caixote, teve o melhor desempenho e foi a escolhida."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada ideia ao motivo de não ter sido usada.",
+          "pares": [
+            {
+              "esquerda": "Estante móvel",
+              "direita": "Passou de 20 cm de altura"
+            },
+            {
+              "esquerda": "Blocos amarrados",
+              "direita": "Contra o Vade Mecum"
+            },
+            {
+              "esquerda": "Rampa com contenção",
+              "direita": "Blocos caíam do tapete"
+            }
+          ],
+          "explicacao": "Testar várias ideias e descartar as que não funcionam faz parte da engenharia."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que a ideia dos blocos amarrados com elástico foi descartada?",
+          "respostas": [
+            "Ela funcionou nos testes, mas ao consultar o Vade Mecum vimos que no fim da partida os blocos precisam estar livres, sem nada que os ligue. Como não cumpria a regra, descartamos.",
+            "Porque o elástico arrebentou.",
+            "Porque não funcionou.",
+            "Porque os blocos amarrados ficavam pesados demais para o robô e às vezes o elástico escorregava, os blocos caíam fora do tapete e a missão não dava certo, então depois de muitos testes a equipe resolveu tentar outra ideia."
+          ],
+          "correta": 0,
+          "explicacao": "A resposta certa mostra que a equipe conferiu as regras antes de usar a ideia."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "No caixote, duas vigas nas laterais seguram os blocos para não caírem do tapete.",
+          "correta": true,
+          "explicacao": "Elas ajudam a aumentar a altura do caixot para giar os blocos de alvenaria durante a queda gradual dos blocos."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A ideia de prender os blocos com elástico foi do programador [Nicolas].",
+          "correcao": "Lucca",
+          "explicacao": "Foi do Lucca. Depois Gabriela, Arthur e Manuela tiveram a ideia da rampa com contenção."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Durante os testes para o Regional, o para-choque passou a ser preso também embaixo, porque balançava nas missões de empurrar.",
+          "correta": true,
+          "explicacao": "O suporte da esfera também ganhou fixação embaixo, porque a esfera ficava solta."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual missão a equipe achou que poderia fazer mais diferença entre as equipes?",
+          "opcoes": [
+            "Alvenaria Educacional",
+            "Check Point",
+            "Balanço Controlado",
+            "Ingresso à Universidade"
+          ],
+          "correta": 0,
+          "explicacao": "Na temporada anterior, quem separava mais sementes ia melhor. Por isso a equipe apostou em levar mais blocos às áreas cinza e amarela."
+        }
+      ]
+    },
+    {
+      "id": "historia-caca-aos-blocos",
+      "tipo": "historia",
+      "titulo": "História: a caça aos blocos",
+      "descricao": "As quatro ideias para entregar os blocos.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "⚙️"
+        },
+        {
+          "id": "lucca",
+          "nome": "Lucca",
+          "emoji": "💻"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "🖥️"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "A equipe acha que a Alvenaria Educacional pode fazer a diferença no Desafio Prático."
+        },
+        {
+          "quem": "joao",
+          "texto": "Quem levar mais blocos para as áreas cinza e amarela ganha mais pontos."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Primeira ideia: uma estante móvel, que solta os blocos em dois grupos."
+        },
+        {
+          "quem": "joao",
+          "texto": "Não deu. Os blocos caíam de muito alto, e o robô passou dos 20 centímetros."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Com a estante móvel, o robô passou da altura permitida.",
+            "correta": true,
+            "explicacao": "O limite é 20 cm. Além disso, os blocos caíam fora ou uns sobre os outros."
+          }
+        },
+        {
+          "quem": "lucca",
+          "texto": "E se a gente prender os blocos com um elástico e entregar todos juntos?"
+        },
+        {
+          "quem": "narrador",
+          "texto": "Funcionou nos testes. Mas a equipe foi conferir o Vade Mecum."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Aqui diz que, no fim da partida, os blocos precisam estar livres, sem nada ligando um no outro."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Por que a ideia do elástico foi descartada?",
+            "opcoes": [
+              "Não cumpria as regras do Vade Mecum",
+              "O elástico arrebentou",
+              "Os blocos eram pesados",
+              "Ficou feio"
+            ],
+            "correta": 0,
+            "explicacao": "Funcionava, mas não atendia às regras. Conferir as regras faz parte da engenharia."
+          }
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Então eu, o Arthur e a Manuela pensamos numa rampa, para os blocos escorregarem um de cada vez."
+        },
+        {
+          "quem": "joao",
+          "texto": "Melhorou, mas ainda tinha bloco caindo para fora do tapete."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Quarta ideia: um caixote preso na alavanca, que solta os blocos aos poucos pela lateral."
+        },
+        {
+          "quem": "joao",
+          "texto": "Nas laterais do caixote, duas vigas seguram os blocos dentro da área."
+        },
+        {
+          "quem": "lucca",
+          "texto": "Esse foi o melhor nos treinos. Virou a nossa solução!"
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque as ideias na ordem em que foram testadas.",
+            "passos": [
+              "Estante móvel",
+              "Blocos amarrados",
+              "Rampa com contenção",
+              "Caixote com queda gradual"
+            ],
+            "explicacao": "Testar várias ideias e descartar as que não funcionam é o ciclo de engenharia."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "O caixote tem duas vigas nas ___ para os blocos não caírem do ___.",
+            "respostas": [
+              "laterais",
+              "tapete"
+            ],
+            "distratores": [
+              "rodas",
+              "hub"
+            ],
+            "explicacao": "As vigas ficam soltas na ponta para se mexer durante a queda dos blocos."
+          }
+        }
+      ]
+    },
+    {
+      "id": "estrategia-da-mesa",
+      "titulo": "A estratégia da mesa",
+      "descricao": "As saídas da base e a ordem das missões.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas saídas da base o Robôvara 2.1 faz na estratégia da Nacional?",
+          "respostas": [
+            "4",
+            "quatro",
+            "4 saídas",
+            "quatro saídas"
+          ],
+          "explicacao": "Quatro saídas. A primeira é a mais longa."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Em qual saída da Nacional cada coisa acontece?",
+          "caixas": [
+            "1ª saída",
+            "2ª saída",
+            "3ª ou 4ª saída"
+          ],
+          "itens": [
+            {
+              "texto": "Encaixar o quebra-cabeça",
+              "caixa": 0
+            },
+            {
+              "texto": "Inclinar a gangorra e abrir o livro",
+              "caixa": 0
+            },
+            {
+              "texto": "Estacionar o carro",
+              "caixa": 0
+            },
+            {
+              "texto": "Só abrir a cancela e voltar",
+              "caixa": 1
+            },
+            {
+              "texto": "Blocos na fundação e Hall da Fama",
+              "caixa": 2
+            },
+            {
+              "texto": "Entregar o objeto da Missão Maker",
+              "caixa": 2
+            }
+          ],
+          "explicacao": "A 3ª saída leva os blocos e para no Hall da Fama (Check Point). A 4ª entrega o Objeto Maker."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque as saídas da Nacional na ordem.",
+          "passos": [
+            "Quebra-cabeça, gangorra, livro, carro e blocos para a base",
+            "Abrir a cancela e voltar",
+            "Blocos na fundação e parar no Hall da Fama",
+            "Entregar o Objeto Maker"
+          ],
+          "explicacao": "Enquanto o robô faz a 2ª saída, os programadores montam os blocos no caixote."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Enquanto o robô faz a 2ª saída, os programadores colocam os blocos no caixote.",
+          "correta": true,
+          "explicacao": "Assim o tempo do round é aproveitado e a 3ª saída já sai pronta."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "No torneio interno, quantas saídas da base o Robôvara 1.0 fazia?",
+          "opcoes": [
+            "3",
+            "4",
+            "5",
+            "1"
+          ],
+          "correta": 0,
+          "explicacao": "Três saídas, com duas trocas de alavanca. Era mais rápido e seguro que uma troca só."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual era a pontuação máxima planejada para o torneio interno?",
+          "opcoes": [
+            "389 pontos",
+            "500 pontos",
+            "361 pontos",
+            "476 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "Sem a Missão Maker e com os blocos só na área verde, o máximo planejado era 389."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quais decisões foram tomadas no torneio interno por falta de tempo?",
+          "caixas": [
+            "Decidido no interno",
+            "Não foi decidido"
+          ],
+          "itens": [
+            {
+              "texto": "Blocos só até a área verde",
+              "caixa": 0
+            },
+            {
+              "texto": "Não fazer a Missão Maker",
+              "caixa": 0
+            },
+            {
+              "texto": "Não programar a retirada de penalidades",
+              "caixa": 0
+            },
+            {
+              "texto": "Não fazer o Check Point",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Houve só um mês e meio de treinos antes do torneio interno."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Para começar cada saída, os posicionadores escolhem o número no painel do hub.",
+          "correta": true,
+          "explicacao": "Cada número do hub aciona a rota de uma saída."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como os posicionadores alinham o Robôvara 2.0 na base?",
+          "opcoes": [
+            "Encaixando o robô no retângulo branco da base",
+            "Com uma régua comprida",
+            "No olho, sem referência",
+            "Com o celular"
+          ],
+          "correta": 0,
+          "explicacao": "Os para-choques deixaram o robô do tamanho certo para encaixar no retângulo, sem gabarito."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Expliquem a abordagem de vocês na mesa.",
+          "respostas": [
+            "São quatro saídas. A primeira, mais longa, faz o quebra-cabeça, a gangorra, o livro e o carro e traz os blocos para a base. A segunda só abre a cancela. A terceira leva os blocos no caixote e para no Hall da Fama. A quarta entrega o Objeto Maker.",
+            "O robô faz todas as missões.",
+            "A gente programa e o robô vai.",
+            "O nosso robô faz quase todas as missões do tapete, a gente programou bastante, testou muitas vezes e treinou muito o posicionamento, então ele vai muito bem nos rounds e consegue fazer muitos pontos."
+          ],
+          "correta": 0,
+          "explicacao": "A banca quer ouvir as saídas, a ordem e o porquê."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Depois do Regional, a 1ª saída passou a estacionar o carro, e a 2ª ficou só com a abertura do [livro] e o retorno.",
+          "correcao": "cancela",
+          "explicacao": "A 2ª saída ficou só com a cancela. O livro é aberto na 1ª saída."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Voltar para a base depois de tocar o Hall da Fama (Check Point) gera penalidade.",
+          "correta": false,
+          "explicacao": "O retorno obrigatório depois do Check Point não gera penalidade."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-robo",
+      "titulo": "Cartões: palavras do robô",
+      "descricao": "Estrutura, peças e estratégia.",
+      "licao": 7,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-hub",
+          "frente": "Hub",
+          "verso": "O cérebro do robô SPIKE, onde fica o programa",
+          "explicacao": "O hub fica na traseira, com os botões fáceis de alcançar."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-chassi",
+          "frente": "Chassi",
+          "verso": "A estrutura de base que segura o robô",
+          "explicacao": "O chassi do 2.0 usa um quadro Technic 11x15."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-simetria",
+          "frente": "Simetria",
+          "verso": "Os dois lados iguais e com o peso equilibrado",
+          "explicacao": "A simetria ajuda o Robôvara a andar reto."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-contencao",
+          "frente": "Contenção",
+          "verso": "Peça lateral que guia e segura um objeto",
+          "explicacao": "A alavanca tem contenções que guiam o carro e os blocos."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-impressao-3d",
+          "frente": "Impressão 3D",
+          "verso": "Fabricar uma peça camada por camada numa impressora",
+          "explicacao": "O para-choque traseiro foi refeito em impressão 3D."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-saida-da-base",
+          "frente": "Saída da base",
+          "verso": "Cada vez que o robô sai da base para fazer missões",
+          "explicacao": "Na Nacional, o Robôvara faz quatro saídas da base."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-gabarito",
+          "frente": "Gabarito",
+          "verso": "Peça usada como guia para posicionar igual sempre",
+          "explicacao": "Com os para-choques, não precisamos mais de gabarito."
+        }
+      ]
+    },
+    {
+      "id": "programacao",
+      "titulo": "Programação",
+      "descricao": "Funções, giroscópio e precisão.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Como o Robôvara é programado?",
+          "opcoes": [
+            "Com blocos no aplicativo SPIKE",
+            "Em Python escrito à mão",
+            "Por controle remoto",
+            "Pelo celular com voz"
+          ],
+          "correta": 0,
+          "explicacao": "A programação é em blocos, no aplicativo da LEGO SPIKE."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada função ao que ela faz.",
+          "pares": [
+            {
+              "esquerda": "Mover Reto",
+              "direita": "Andar para frente ou para trás"
+            },
+            {
+              "esquerda": "Virar Para",
+              "direita": "Mudar de direção"
+            },
+            {
+              "esquerda": "Descer Alavanca",
+              "direita": "Abaixar a alavanca"
+            },
+            {
+              "esquerda": "Subir Alavanca",
+              "direita": "Levantar a alavanca"
+            }
+          ],
+          "explicacao": "Cada saída da base é uma sequência dessas funções."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O robô faz três ações básicas: andar em linha ___, mudar de ___ e mexer a alavanca.",
+          "respostas": [
+            "reta",
+            "direção"
+          ],
+          "distratores": [
+            "curva",
+            "cor"
+          ],
+          "explicacao": "Transformar cada ação em uma função deixa o programa compacto e fácil de entender."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Guinada é o ___ que o ___ do hub mede quando o robô vira.",
+          "respostas": [
+            "ângulo",
+            "giroscópio"
+          ],
+          "distratores": [
+            "peso",
+            "motor"
+          ],
+          "explicacao": "Usar a guinada faz o giro depender do que o robô realmente girou."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem a evolução dos giros do Robôvara.",
+          "passos": [
+            "Bloco de giro do aplicativo SPIKE",
+            "Guinada zerada a cada giro",
+            "Guinada zerada só na saída da base"
+          ],
+          "explicacao": "Zerando só na saída, o erro de 2 ou 3 graus de cada giro não se acumula."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual era o problema de zerar a guinada a cada giro?",
+          "opcoes": [
+            "Desvios de 2 ou 3 graus pelo embalo do robô se acumulavam",
+            "O robô ficava sem bateria",
+            "O hub desligava",
+            "O robô andava devagar demais"
+          ],
+          "correta": 0,
+          "explicacao": "Agora a guinada é zerada só na saída da base, e cada giro mira um ângulo absoluto."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Para pensar nos giros, a equipe imagina um transferidor sobre o tapete.",
+          "correta": true,
+          "explicacao": "Cada direção vira um ângulo fixo, medido a partir da saída da base."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na função de giro, o robô gira devagar o tempo todo.",
+          "correta": false,
+          "explicacao": "Ele gira rápido quando está longe do ângulo e vai desacelerando perto, para parar no ponto certo."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que faz a função criada depois do Regional para as retas?",
+          "opcoes": [
+            "Recebe a distância em centímetros e calcula as rotações pelo diâmetro da roda",
+            "Mede a cor do tapete",
+            "Liga a luz do hub",
+            "Faz o robô andar sozinho sem programa"
+          ],
+          "correta": 0,
+          "explicacao": "Para as crianças, é como programar direto em centímetros."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Para que serve a programação zero, rodada no início do round?",
+          "opcoes": [
+            "Alinhar as rodas na mesma posição antes de sair",
+            "Desligar o robô",
+            "Fazer a Missão Maker",
+            "Medir a bateria"
+          ],
+          "correta": 0,
+          "explicacao": "Os posicionadores notaram que uma roda adiantada fazia o robô sair torto. A ideia veio deles."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Todas as programações foram reunidas em um único projeto, numeradas e com nome.",
+          "correta": true,
+          "explicacao": "Assim as funções de giro são reaproveitadas e ninguém precisa recriar blocos."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A guinada foi usada em todas as missões, menos na Alvenaria Educacional, porque o giroscópio não funciona bem com o robô [desligado].",
+          "correcao": "carregando peso",
+          "explicacao": "Com peso, o giroscópio perde precisão. Por isso, nessa missão, a guinada não foi usada."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês deixaram os giros mais precisos?",
+          "respostas": [
+            "Trocamos o bloco de giro pela guinada do giroscópio. Agora zeramos a guinada só na saída da base e imaginamos um transferidor no tapete. O robô gira rápido longe do ângulo e desacelera perto, para parar no ponto certo.",
+            "Treinamos mais.",
+            "Colocamos o robô mais devagar.",
+            "Treinamos muitas vezes, testamos várias velocidades diferentes, pedimos ajuda para a técnica e fomos mudando os números da programação até o robô parar no lugar certo, e agora os giros ficaram bem melhores do que eram no começo da temporada."
+          ],
+          "correta": 0,
+          "explicacao": "É a fala do Lucca: a evolução dos giros, passo a passo."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Para que foi criada a programação da penalidade 1?",
+          "opcoes": [
+            "Para tirar o caderno do caminho, se a penalidade acontecer",
+            "Para ganhar mais pontos na Maker",
+            "Para abrir o livro",
+            "Para zerar a guinada"
+          ],
+          "correta": 0,
+          "explicacao": "É uma programação de apoio, usada só se precisar no round."
+        }
+      ]
+    },
+    {
+      "id": "historia-transferidor-no-tapete",
+      "tipo": "historia",
+      "titulo": "História: o transferidor no tapete",
+      "descricao": "Como os giros ficaram precisos.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "lucca",
+          "nome": "Lucca",
+          "emoji": "💻"
+        },
+        {
+          "id": "nicolas",
+          "nome": "Nicolas",
+          "emoji": "🖥️"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🎯"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Torneio interno. O Robôvara usa o bloco de giro do aplicativo SPIKE."
+        },
+        {
+          "quem": "lucca",
+          "texto": "Qualquer escorregão vira erro, e o robô não chega no lugar certo."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Para o Regional, vamos usar a guinada: o ângulo que o giroscópio mede quando o robô vira."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "Guinada é o ___ que o ___ mede quando o robô vira.",
+            "respostas": [
+              "ângulo",
+              "giroscópio"
+            ],
+            "distratores": [
+              "peso",
+              "motor"
+            ],
+            "explicacao": "Com a guinada, o giro depende do que o robô girou de verdade."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Melhorou bastante. Mas ainda aparecia um desvio de 2 ou 3 graus em cada giro."
+        },
+        {
+          "quem": "lucca",
+          "texto": "É o embalo do robô. E como a gente zerava a guinada a cada giro, o erro ia somando."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Zerar a guinada a cada giro fazia os pequenos erros se somarem.",
+            "correta": true,
+            "explicacao": "Cada giro trazia 2 ou 3 graus de erro, que se acumulavam no percurso."
+          }
+        },
+        {
+          "quem": "nicolas",
+          "texto": "A solução: zerar a guinada só uma vez, na saída da base."
+        },
+        {
+          "quem": "lucca",
+          "texto": "Aí cada direção vira um ângulo fixo. É como imaginar um transferidor em cima do tapete."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Quando a guinada é zerada agora?",
+            "opcoes": [
+              "Só na saída da base",
+              "A cada giro",
+              "No fim da partida",
+              "Nunca"
+            ],
+            "correta": 0,
+            "explicacao": "Zerando só na saída, cada giro mira um ângulo absoluto."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "Eu reparei outra coisa: às vezes uma roda começava adiantada, e o robô saía torto."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Por isso criamos a programação zero, que alinha as rodas antes de sair."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que faz a programação zero?",
+            "opcoes": [
+              "Alinha as rodas antes de sair",
+              "Desliga o robô",
+              "Abre a cancela",
+              "Mede a bateria"
+            ],
+            "correta": 0,
+            "explicacao": "A ideia veio de uma observação dos posicionadores."
+          }
+        },
+        {
+          "quem": "lucca",
+          "texto": "E agora o robô gira rápido longe do ângulo e vai desacelerando perto, para parar no ponto certo."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque a evolução dos giros na ordem.",
+            "passos": [
+              "Bloco de giro do SPIKE",
+              "Guinada zerada a cada giro",
+              "Guinada zerada só na saída da base"
+            ],
+            "explicacao": "Cada passo resolveu um problema do passo anterior."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missao-maker",
+      "titulo": "A Missão Maker",
+      "descricao": "A sala sem conexão e o Objeto Maker.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "O que o regulamento pede para a Missão Maker?",
+          "opcoes": [
+            "Um ambiente escolar com tecnologia e um Objeto Maker",
+            "Uma ponte de papel",
+            "Um robô extra",
+            "Um cartaz da equipe"
+          ],
+          "correta": 0,
+          "explicacao": "A equipe escolheu uma sala que conta a mesma história do Mérito Científico."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "O que tem na sala da Missão Maker da Capibots?",
+          "caixas": [
+            "Tem na sala",
+            "Não tem"
+          ],
+          "itens": [
+            {
+              "texto": "Placa de sem conexão",
+              "caixa": 0
+            },
+            {
+              "texto": "Quadro com a logo da Capibots",
+              "caixa": 0
+            },
+            {
+              "texto": "Biblioteca de sala",
+              "caixa": 0
+            },
+            {
+              "texto": "Boneco LEGO de professor",
+              "caixa": 1
+            },
+            {
+              "texto": "Roteador de internet",
+              "caixa": 1
+            },
+            {
+              "texto": "Carteiras e cadeiras",
+              "caixa": 0
+            }
+          ],
+          "explicacao": "A sala também tem um quadrinho com QR Code para o protótipo."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual é o Objeto Maker que o Robôvara leva até a sala?",
+          "opcoes": [
+            "Um dispositivo com o Capi-Aprende na tela",
+            "Um livro",
+            "Um bloco de construção",
+            "Uma bandeira"
+          ],
+          "correta": 0,
+          "explicacao": "O robô leva o apoio ao estudo até onde a internet não chega."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que a sala da Missão Maker tem uma placa de sem conexão?",
+          "respostas": [
+            "Porque ela conta a história da nossa pesquisa: a internet chegou às escolas, mas muitos alunos continuam sem conexão para estudar. Por isso o robô entrega na sala um dispositivo com o Capi-Aprende, que tem um tutor de IA que funciona sem internet.",
+            "Porque ficou bonito.",
+            "Porque a escola não tem internet.",
+            "A placa de sem conexão faz parte da decoração da sala impressa em 3D, junto com as carteiras, as cadeiras, a biblioteca e o quadro com a logo da equipe, e ela ajuda a deixar a sala mais parecida com uma sala de aula de verdade."
+          ],
+          "correta": 0,
+          "explicacao": "A Missão Maker conecta o Desafio Prático com o Mérito Científico."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A sala final foi feita com peças impressas em 3D.",
+          "correta": true,
+          "explicacao": "A primeira versão era de LEGO; a impressa levou cerca de 7 horas de impressão."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas horas, mais ou menos, levou a impressão 3D da sala?",
+          "respostas": [
+            "7",
+            "sete",
+            "7 horas",
+            "sete horas"
+          ],
+          "explicacao": "Cerca de 7 horas. As crianças gostaram de planejar cada peça e ver a impressora dar forma ao desenho."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Pode usar fita adesiva para prender o ambiente da Missão Maker no tapete.",
+          "correta": false,
+          "explicacao": "Não pode usar cola, fita ou similares. O ambiente fica solto, totalmente dentro da área."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "A Missão Maker só vale se a Missão 7, a ___, estiver pontuando no ___ da partida.",
+          "respostas": [
+            "cancela",
+            "final"
+          ],
+          "distratores": [
+            "gangorra",
+            "começo"
+          ],
+          "explicacao": "Sem a cancela levantada no fim, a Missão Maker vale 0."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A base que leva o dispositivo da Maker fica presa em cima do [hub] do Robôvara.",
+          "correcao": "motor frontal",
+          "explicacao": "Ela fica sobre o motor frontal, abaixo do hub, então o robô não fica mais alto."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Este é o primeiro ano da equipe com a Missão Maker.",
+          "correta": true,
+          "explicacao": "Isso animou a equipe a testar materiais além do kit LEGO, como a impressora 3D."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quanto vale a Missão Maker?",
+          "opcoes": [
+            "75 pontos",
+            "55 pontos",
+            "45 pontos",
+            "30 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "É a missão que mais vale sozinha. Depois vem a cancela, com 55."
+        }
+      ]
+    },
+    {
+      "id": "testes-e-melhorias",
+      "titulo": "Treinos, testes e melhorias",
+      "descricao": "Diário de bordo e o ciclo de engenharia.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Onde a equipe registra o que deu certo e o que deu errado em cada treino?",
+          "opcoes": [
+            "No diário de bordo",
+            "No Instagram",
+            "No quadro da sala",
+            "Em lugar nenhum"
+          ],
+          "correta": 0,
+          "explicacao": "Com o diário, qualquer integrante consegue continuar o trabalho do colega."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem as etapas dos treinos do torneio interno.",
+          "passos": [
+            "Conhecer o tapete",
+            "Montar o Robôvara",
+            "Programar as missões",
+            "Refinar o posicionamento e as trocas"
+          ],
+          "explicacao": "Foram dez encontros, de 7 de maio a 19 de junho, com 60 a 90 minutos cada."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A programação só começou depois que a montagem do robô terminou.",
+          "correta": true,
+          "explicacao": "Um dos aprendizados do diário foi: é preciso terminar de montar o robô antes de programar."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada problema à solução encontrada.",
+          "pares": [
+            {
+              "esquerda": "Roda adiantada na saída",
+              "direita": "Programação zero"
+            },
+            {
+              "esquerda": "Giro com hub em pé",
+              "direita": "Informar hub na vertical"
+            },
+            {
+              "esquerda": "Alavanca pegando no livro",
+              "direita": "Micro trava na descida"
+            },
+            {
+              "esquerda": "Trechos estreitos",
+              "direita": "Robô mais estreito"
+            }
+          ],
+          "explicacao": "Cada problema dos treinos virou uma melhoria no robô ou na programação."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem o ciclo de engenharia da equipe.",
+          "passos": [
+            "Testar no tapete",
+            "Registrar no diário de bordo",
+            "Analisar o que falhou",
+            "Ajustar o robô ou o programa",
+            "Testar de novo"
+          ],
+          "explicacao": "É a melhoria contínua: cada round vira ponto de partida para a melhoria seguinte."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que a equipe fez depois do Regional para melhorar o robô?",
+          "opcoes": [
+            "Analisou cada round, missão por missão",
+            "Comprou um robô novo",
+            "Parou de treinar",
+            "Trocou de kit"
+          ],
+          "correta": 0,
+          "explicacao": "Com a orientação da técnica, a equipe fez os ajustes que viraram o Robôvara 2.1."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas vezes por semana a equipe passou a treinar depois do Regional?",
+          "respostas": [
+            "2",
+            "duas",
+            "duas vezes"
+          ],
+          "explicacao": "Duas vezes por semana, para chegar mais preparada à Nacional."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "A equipe simulou mais de ___ rounds no site do TBR, com média de ___ pontos.",
+          "respostas": [
+            "40",
+            "476"
+          ],
+          "distratores": [
+            "10",
+            "361"
+          ],
+          "explicacao": "Também fez um torneio de duplas para todos sentirem o clima de um round."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A Missão Maker pontuou nos três rounds do Regional.",
+          "correta": false,
+          "explicacao": "Não pontuou em nenhum. No último, a peça ficou a milímetros de cair na área. Por isso a equipe ajustou para a Nacional."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual foi a melhor pontuação da equipe no Desafio Prático do Regional?",
+          "opcoes": [
+            "361 pontos",
+            "476 pontos",
+            "389 pontos",
+            "500 pontos"
+          ],
+          "correta": 0,
+          "explicacao": "361 pontos. A média de 476 foi nas simulações depois do Regional."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês se prepararam para os rounds sem ficar nervosos?",
+          "respostas": [
+            "Depois do Regional passamos a treinar duas vezes por semana, fizemos um torneio de duplas para sentir o clima de um round e simulamos mais de 40 rounds no site do TBR, com média de 476 pontos. Também ensaiamos a banca com nossos pais.",
+            "A gente respira fundo.",
+            "Não ficamos nervosos.",
+            "A gente fica calmo porque já treinou muito, conhece bem o robô e sabe tudo sobre as missões, e a equipe é muito unida, então um ajuda o outro e todo mundo fica tranquilo e confiante na hora de apresentar e de jogar."
+          ],
+          "correta": 0,
+          "explicacao": "É a fala da Manuela: preparação concreta com números."
+        },
+        {
+          "tipo": "erro",
+          "texto": "No pré-regional, o robô girou sem parar porque o SPIKE calcula os giros com o hub [em pé].",
+          "correcao": "deitado",
+          "explicacao": "O SPIKE considera o hub deitado. Com o hub em pé no 2.0, foi preciso informar a posição na programação."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Quando a estrutura do robô muda, é preciso testar de novo todas as saídas, mesmo as que parecem não ter mudado.",
+          "correta": true,
+          "explicacao": "Foi o aprendizado do pré-regional: a equipe rodou todas as saídas uma por uma."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-programacao-e-testes",
+      "titulo": "Cartões: programação e testes",
+      "descricao": "Giros, Missão Maker e melhorias.",
+      "licao": 7,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-rota",
+          "frente": "Rota",
+          "verso": "O caminho que o robô faz no tapete",
+          "explicacao": "Cada número do hub aciona a rota de uma saída."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-giroscopio",
+          "frente": "Giroscópio",
+          "verso": "Sensor que mede quanto o robô girou",
+          "explicacao": "O giroscópio do hub deixou os giros mais precisos."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-guinada",
+          "frente": "Guinada",
+          "verso": "O ângulo do giro medido pelo giroscópio",
+          "explicacao": "Zeramos a guinada só na saída da base."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-funcao",
+          "frente": "Função",
+          "verso": "Bloco de programa com nome, usado várias vezes",
+          "explicacao": "Mover Reto e Virar Para são funções do nosso programa."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-objeto-maker",
+          "frente": "Objeto Maker",
+          "verso": "Objeto criado pela equipe que o robô leva à área Maker",
+          "explicacao": "Nosso Objeto Maker é um dispositivo com o Capi-Aprende."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-prototipo",
+          "frente": "Protótipo",
+          "verso": "Primeira versão para testar uma ideia",
+          "explicacao": "A sala da Maker teve um protótipo de LEGO antes da versão 3D."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-diario-de-bordo",
+          "frente": "Diário de bordo",
+          "verso": "Registro do que deu certo e errado em cada treino",
+          "explicacao": "Pelo diário de bordo, qualquer um continua o trabalho do colega."
+        }
+      ]
+    },
+    {
+      "id": "historia-do-1-ao-2-1",
+      "tipo": "historia",
+      "titulo": "História: do 1.0 ao 2.1",
+      "descricao": "A evolução do Robôvara.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "augusto",
+          "nome": "Augusto",
+          "emoji": "🔧"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "⚙️"
+        },
+        {
+          "id": "arthur",
+          "nome": "Arthur",
+          "emoji": "🎯"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Junho. Na ExpoTech, o Robôvara 1.0 vence o Desafio Prático do torneio interno."
+        },
+        {
+          "quem": "augusto",
+          "texto": "Ganhamos, mas o robô ainda não fazia todas as missões do tapete."
+        },
+        {
+          "quem": "joao",
+          "texto": "E a gente trocava de alavanca duas vezes em cada round. Perdia muito tempo."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantas vezes por round a equipe trocava de alavanca no Robôvara 1.0?",
+            "respostas": [
+              "2",
+              "duas"
+            ],
+            "explicacao": "Duas trocas. Isso levou à alavanca única do 2.0."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Depois das férias, os engenheiros reconstruíram o robô do zero. Nasceu o Robôvara 2.0."
+        },
+        {
+          "quem": "augusto",
+          "texto": "Colocamos o hub em pé e aumentamos a base, para ele ficar mais estável."
+        },
+        {
+          "quem": "joao",
+          "texto": "E criamos uma alavanca única com contenções. Ela guia o carro, o quebra-cabeça e os blocos."
+        },
+        {
+          "quem": "arthur",
+          "texto": "E os para-choques viraram minha referência: o robô encaixa certinho no retângulo da base."
+        },
+        {
+          "pergunta": {
+            "tipo": "caixas",
+            "enunciado": "Isso era do Robôvara 1.0 ou do 2.0?",
+            "caixas": [
+              "Robôvara 1.0",
+              "Robôvara 2.0"
+            ],
+            "itens": [
+              {
+                "texto": "Venceu a ExpoTech",
+                "caixa": 0
+              },
+              {
+                "texto": "Duas trocas de alavanca",
+                "caixa": 0
+              },
+              {
+                "texto": "Hub em pé",
+                "caixa": 1
+              },
+              {
+                "texto": "Alavanca única",
+                "caixa": 1
+              },
+              {
+                "texto": "Para-choques de referência",
+                "caixa": 1
+              }
+            ],
+            "explicacao": "O 2.0 foi reconstruído para ser mais estável e não precisar trocar peças."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "No Regional, a equipe ficou em 3º lugar geral. Depois, analisou cada round, missão por missão."
+        },
+        {
+          "quem": "augusto",
+          "texto": "O para-choque balançava nas missões de empurrar. Agora ele é preso também embaixo."
+        },
+        {
+          "quem": "joao",
+          "texto": "E o suporte da esfera ganhou fixação embaixo, porque a esfera ficava solta."
+        },
+        {
+          "pergunta": {
+            "tipo": "erro",
+            "texto": "Depois do Regional, o para-choque passou a ser preso também [em cima].",
+            "correcao": "embaixo",
+            "explicacao": "Ele ganhou fixação embaixo, porque balançava nas missões de empurrar."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Assim nasceu o Robôvara 2.1, o robô da Nacional."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque a evolução na ordem.",
+            "passos": [
+              "O 1.0 vence a ExpoTech",
+              "Reconstrução: nasce o 2.0",
+              "3º lugar no Regional",
+              "Análise de cada round",
+              "Nasce o 2.1"
+            ],
+            "explicacao": "Cada versão nasceu da análise do que falhava na anterior."
+          }
+        }
+      ]
+    }
+  ]
+}

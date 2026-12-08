@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "validate": "node scripts/validar-blog.mjs",
-    "prebuild": "node scripts/validar-blog.mjs",
+    "validate": "node scripts/validar-blog.mjs && node scripts/validar-caplingo.mjs",
+    "validate:caplingo": "node scripts/validar-caplingo.mjs",
+    "prebuild": "node scripts/validar-blog.mjs && node scripts/validar-caplingo.mjs",
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",

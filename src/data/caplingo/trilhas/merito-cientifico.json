@@ -1,0 +1,2411 @@
+{
+  "id": "merito-cientifico",
+  "titulo": "Mérito Científico",
+  "descricao": "A pesquisa da temporada, do tema ao Capi-Aprende.",
+  "emoji": "🔬",
+  "unidades": [
+    {
+      "id": "tema-e-escolha",
+      "titulo": "O tema e como escolhemos",
+      "descricao": "Da Missão Capi Investigadores à conectividade.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual ODS da ONU está ligado ao tema da temporada 2026?",
+          "opcoes": [
+            "ODS 4: educação de qualidade",
+            "ODS 15: vida terrestre",
+            "ODS 7: energia limpa",
+            "ODS 3: saúde e bem-estar"
+          ],
+          "correta": 0,
+          "explicacao": "O tema da temporada é Educação, Trabalho e Sustentabilidade, ligado ao ODS 4, que fala de educação de qualidade para todos."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Assim que descobriu que o tema seria Educação, equipe listou vários assuntos relacionados para iniciar a pesquisa. Quantos foram estes assuntos?",
+          "respostas": [
+            "11",
+            "onze",
+            "onze problemas",
+            "11 problemas"
+          ],
+          "dica": "É um número entre 10 e 12.",
+          "explicacao": "Cada um pesquisou sozinho e, juntos, listamos 11 frentes, como evasão escolar, falta de materiais e conectividade."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Depois das 11 frentes, a equipe escolheu ___ temas e se dividiu em ___ grupos.",
+          "respostas": [
+            "quatro",
+            "quatro"
+          ],
+          "distratores": [
+            "dois",
+            "seis"
+          ],
+          "explicacao": "Foram 4 temas e 4 grupos: acesso físico, ensino de tecnologia, conectividade e metacognição."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada grupo ao tema que ele pesquisou.",
+          "pares": [
+            {
+              "esquerda": "Arthur e Nicolas",
+              "direita": "Acesso físico às escolas"
+            },
+            {
+              "esquerda": "Lucca e Augusto",
+              "direita": "Ensino de tecnologia"
+            },
+            {
+              "esquerda": "João, Gabriela e Manuela",
+              "direita": "Conectividade das escolas"
+            },
+            {
+              "esquerda": "Sophia e Luísa",
+              "direita": "Metacognição"
+            }
+          ],
+          "explicacao": "Cada grupo aprofundou um tema com a ficha Missão Capi Investigadores e apresentou para os outros."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual era o nome da ficha usada pelos grupos para aprofundar os temas?",
+          "opcoes": [
+            "Missão Capi Investigadores",
+            "Ficha Capi Detetives",
+            "Diário de Bordo",
+            "Missão Capi Cientistas"
+          ],
+          "correta": 0,
+          "explicacao": "A ficha Missão Capi Investigadores guiou a pesquisa de cada grupo."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quais perguntas foram critérios da votação do tema?",
+          "caixas": [
+            "Critério da votação",
+            "Não foi critério"
+          ],
+          "itens": [
+            {
+              "texto": "É um problema relevante?",
+              "caixa": 0
+            },
+            {
+              "texto": "Dá para investigar com entrevista?",
+              "caixa": 0
+            },
+            {
+              "texto": "Dá para criar algo novo?",
+              "caixa": 0
+            },
+            {
+              "texto": "Temos proximidade com o tema?",
+              "caixa": 0
+            },
+            {
+              "texto": "É o tema mais fácil?",
+              "caixa": 1
+            },
+            {
+              "texto": "Algum adulto escolheu?",
+              "caixa": 1
+            },
+            {
+              "texto": "Usa robô?",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Votamos com 4 critérios combinados antes, um de cada vez, para os quatro temas."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A votação do tema foi feita separadamente para cada critério.",
+          "correta": true,
+          "explicacao": "Cada critério teve sua votação, para que os quatro temas fossem avaliados de jeitos diferentes."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como a equipe escolheu o tema.",
+          "passos": [
+            "Pesquisa individual de cada integrante",
+            "Lista com 11 possíveis frentes",
+            "Escolha de 4 temas e divisão em grupos",
+            "Apresentação de cada grupo para os outros",
+            "Votação com 4 critérios",
+            "Conectividade escolhida como tema"
+          ],
+          "explicacao": "O tema não foi escolhido por um adulto: teve pesquisa, grupos, apresentação e votação com critérios."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês escolheram o tema?",
+          "respostas": [
+            "Cada um pesquisou sozinho e listamos 11 problemas. Escolhemos 4, nos dividimos em grupos e cada grupo apresentou. Depois votamos com 4 critérios, como relevância e se dava para criar algo novo, e a conectividade ganhou.",
+            "A gente achou a conectividade o tema mais legal e escolheu.",
+            "Votamos e a conectividade ganhou.",
+            "A conectividade é um tema muito importante para o Brasil, porque hoje em dia tudo passa pela internet e as crianças precisam dela para estudar, pesquisar, fazer trabalhos e assistir vídeos, então a gente achou que era o melhor tema de todos para a temporada."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra o método: pesquisa, grupos, apresentação e votação com critérios combinados antes."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Na ficha de CapiInvestigadores, as duplas e trios imaginaram possíveis soluções. Ligue cada ideia inicial ao grupo que a imaginou.",
+          "pares": [
+            {
+              "esquerda": "Sala digital itinerante",
+              "direita": "Ensino de tecnologia"
+            },
+            {
+              "esquerda": "Biblioteca offline",
+              "direita": "Conectividade"
+            },
+            {
+              "esquerda": "Robô tutor",
+              "direita": "Metacognição"
+            }
+          ],
+          "explicacao": "Essas ideias foram juntadas na solução: a biblioteca offline foi para o celular e o robô tutor virou a Capivarinha."
+        }
+      ]
+    },
+    {
+      "id": "historia-votacao-do-tema",
+      "tipo": "historia",
+      "titulo": "História: a votação do tema",
+      "descricao": "Como a conectividade virou o nosso tema.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "lucca",
+          "nome": "Lucca",
+          "emoji": "💻"
+        },
+        {
+          "id": "sophia",
+          "nome": "Sophia",
+          "emoji": "📋"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "🔬"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Começo da temporada. Cada integrante fez uma pesquisa sozinho sobre o tema Educação, Trabalho e Sustentabilidade."
+        },
+        {
+          "quem": "lucca",
+          "texto": "Juntando tudo, a gente chegou a 11 problemas da educação. É muita coisa!"
+        },
+        {
+          "quem": "sophia",
+          "texto": "Então vamos escolher 4 e nos dividir em grupos para pesquisar melhor."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantos problemas da educação a equipe listou no começo?",
+            "respostas": [
+              "11",
+              "onze"
+            ],
+            "explicacao": "Foram 11 frentes, como evasão escolar, falta de materiais e conectividade."
+          }
+        },
+        {
+          "quem": "joao",
+          "texto": "Eu fico com a Gabriela e a Manuela no grupo da conectividade das escolas."
+        },
+        {
+          "quem": "sophia",
+          "texto": "Eu e a Luísa pesquisamos metacognição, o jeito que cada criança aprende."
+        },
+        {
+          "quem": "lucca",
+          "texto": "Eu e o Augusto vamos de ensino de tecnologia. O Arthur e o Nicolas ficam com o caminho até a escola."
+        },
+        {
+          "pergunta": {
+            "tipo": "pares",
+            "enunciado": "Ligue cada dupla ou trio ao tema do grupo.",
+            "pares": [
+              {
+                "esquerda": "João, Gabriela e Manuela",
+                "direita": "Conectividade das escolas"
+              },
+              {
+                "esquerda": "Sophia e Luísa",
+                "direita": "Metacognição"
+              },
+              {
+                "esquerda": "Lucca e Augusto",
+                "direita": "Ensino de tecnologia"
+              },
+              {
+                "esquerda": "Arthur e Nicolas",
+                "direita": "Acesso físico às escolas"
+              }
+            ],
+            "explicacao": "Cada grupo aprofundou um tema e apresentou para os outros."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Cada grupo preencheu a ficha Missão Capi Investigadores e apresentou o que descobriu."
+        },
+        {
+          "quem": "joao",
+          "texto": "Agora é votar. Mas não vale votar só no tema de que a gente gosta mais."
+        },
+        {
+          "quem": "sophia",
+          "texto": "Combinamos 4 perguntas antes: é relevante, dá para investigar com entrevista, dá para criar algo novo e temos proximidade?"
+        },
+        {
+          "pergunta": {
+            "tipo": "caixas",
+            "enunciado": "Quais perguntas foram critérios da votação?",
+            "caixas": [
+              "Critério",
+              "Não foi critério"
+            ],
+            "itens": [
+              {
+                "texto": "É um problema relevante?",
+                "caixa": 0
+              },
+              {
+                "texto": "Dá para criar algo novo?",
+                "caixa": 0
+              },
+              {
+                "texto": "Temos proximidade com o tema?",
+                "caixa": 0
+              },
+              {
+                "texto": "É o tema mais fácil?",
+                "caixa": 1
+              },
+              {
+                "texto": "Um adulto já escolheu?",
+                "caixa": 1
+              }
+            ],
+            "explicacao": "Os critérios foram combinados antes da votação. O quarto é: dá para investigar com entrevista?"
+          }
+        },
+        {
+          "quem": "lucca",
+          "texto": "E a votação foi separada, um critério de cada vez."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Na votação, a equipe votou uma vez só, somando todos os critérios.",
+            "correta": false,
+            "explicacao": "Cada critério teve sua própria votação, para avaliar os temas por ângulos diferentes."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "No fim da votação, a conectividade venceu."
+        },
+        {
+          "quem": "joao",
+          "texto": "E as ideias dos outros grupos não foram jogadas fora. Elas viraram partes da nossa solução."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque na ordem como a equipe escolheu o tema.",
+            "passos": [
+              "Pesquisa individual",
+              "Lista com 11 problemas",
+              "Divisão em 4 grupos",
+              "Apresentação dos grupos",
+              "Votação com critérios"
+            ],
+            "explicacao": "O tema veio de um método: pesquisa, grupos, apresentação e votação com critérios."
+          }
+        }
+      ]
+    },
+    {
+      "id": "o-problema",
+      "tipo": "historia",
+      "titulo": "História: o problema que encontramos",
+      "descricao": "Conectado não é o mesmo que conectado para estudar.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "🔬"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "💻"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🎯"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "A equipe vai apresentar o problema que escolheu investigar. Tudo começa com uma pergunta: quem usa internet no Brasil?"
+        },
+        {
+          "quem": "joao",
+          "texto": "Quase todas as crianças e adolescentes de 9 a 17 anos usam internet. Parece que o problema já foi resolvido, né?"
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Só que usar internet é uma coisa. Ter uma conexão boa para estudar é outra. Quando a gente olha isso, o quadro muda."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Para a gente, conexão boa tem três coisas ao mesmo tempo: velocidade, estabilidade e um aparelho adequado. Faltou uma, não serve."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Para a equipe, o que faz uma conexão ser boa para estudar?",
+            "opcoes": [
+              "Velocidade, estabilidade e equipamento adequado, tudo ao mesmo tempo",
+              "Só ter internet no celular",
+              "Só ter um computador em casa",
+              "Só ter Wi-Fi na escola"
+            ],
+            "correta": 0,
+            "explicacao": "Faltou uma das três, a conexão não serve para estudar. Os pesquisadores chamam isso de conectividade significativa."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "O Cetic.br mede isso com o indicador de conectividade significativa. O resultado é bem diferente do número de quem só usa internet."
+        },
+        {
+          "quem": "joao",
+          "texto": "92% das crianças usam internet, mas só 22% dos brasileiros têm conectividade significativa. Nas classes D e E, só 3%."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "E a escola? Quase todas as escolas têm internet, mas menos da metade deixa os alunos usarem."
+        },
+        {
+          "pergunta": {
+            "tipo": "caixas",
+            "enunciado": "Cada frase fala de acesso ou da qualidade da conexão?",
+            "caixas": [
+              "Acesso",
+              "Qualidade"
+            ],
+            "itens": [
+              {
+                "texto": "Quase todas as crianças usam internet",
+                "caixa": 0
+              },
+              {
+                "texto": "Quase toda escola tem internet",
+                "caixa": 0
+              },
+              {
+                "texto": "A conexão é boa o bastante para estudar",
+                "caixa": 1
+              },
+              {
+                "texto": "A escola libera a internet para o aluno",
+                "caixa": 1
+              }
+            ],
+            "explicacao": "Quase todos estão conectados, mas poucos estão conectados o suficiente para estudar."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Cada grupo da equipe pesquisou um tema. Na hora de conferir os números nas fontes, apareceu uma surpresa."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Um número que a gente tinha achado, 4,8 milhões de crianças sem internet, era de 2019, antes da pandemia."
+        },
+        {
+          "quem": "joao",
+          "texto": "Em 2024, as crianças sem acesso eram cerca de 2 milhões. A desigualdade não sumiu: saiu do acesso e foi para a qualidade do acesso."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que a equipe percebeu ao conferir as fontes?",
+            "opcoes": [
+              "A desigualdade passou do acesso para a qualidade do acesso",
+              "O problema da internet já estava resolvido",
+              "Faltavam escolas no Brasil",
+              "As crianças preferem não usar internet"
+            ],
+            "correta": 0,
+            "explicacao": "Quase todos acessam, mas poucos têm conexão boa. Por isso o problema virou internet de qualidade."
+          }
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Por isso a gente define o problema assim: a falta de conexão utilizável na hora de estudar. Pode ser em casa, no caminho ou na escola."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Para a equipe, o problema existe só em casa.",
+            "correta": false,
+            "explicacao": "O critério é não ter conexão utilizável na hora de estudar, em casa, no caminho ou na própria escola."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "Os quatro grupos da equipe chegaram ao mesmo ponto: a criança que não consegue estudar fora da sala de aula."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Dali saiu a pergunta que a equipe formulou:"
+        },
+        {
+          "quem": "joao",
+          "texto": "Como ajudar as crianças a continuar estudando quando estão em casa e não têm internet?"
+        },
+        {
+          "pergunta": {
+            "tipo": "melhor",
+            "enunciado": "Qual é o problema que vocês investigaram?",
+            "respostas": [
+              "Crianças que não têm internet de qualidade na hora de estudar. Quase todas usam internet, mas poucas têm uma conexão boa de verdade, com velocidade, estabilidade e equipamento.",
+              "A falta de internet nas escolas do Brasil.",
+              "Muitas crianças não têm internet e isso é ruim para a educação.",
+              "A internet é muito importante na educação e hoje quase tudo depende dela, as escolas usam, os professores usam e as crianças também usam para fazer lição, então quando ela falta fica muito difícil estudar, e isso acontece em vários lugares do Brasil."
+            ],
+            "correta": 0,
+            "explicacao": "O problema não é só ter internet: é ter conexão que sirva para estudar. A melhor resposta mostra a diferença entre acesso e qualidade."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dados-e-referencias",
+      "tipo": "historia",
+      "titulo": "História: quem mede o quê",
+      "descricao": "As pesquisas que usamos e o que cada uma olha.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🎯"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "💻"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "🔬"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Para falar do problema, a equipe precisou de números confiáveis. Eles vieram de pesquisas oficiais, conferidas na publicação original."
+        },
+        {
+          "quem": "manuela",
+          "texto": "A primeira sigla que a gente encontra é TIC: Tecnologias de Informação e Comunicação. É tudo que envolve internet, computador e celular."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que quer dizer a sigla TIC?",
+            "opcoes": [
+              "Tecnologias de Informação e Comunicação",
+              "Teste de Inteligência e Conhecimento",
+              "Tutor Inteligente de Computador",
+              "Trabalho de Investigação Científica"
+            ],
+            "correta": 0,
+            "explicacao": "TIC é a sigla das tecnologias de informação e comunicação. Várias pesquisas que a equipe usou têm TIC no nome."
+          }
+        },
+        {
+          "quem": "gabriela",
+          "texto": "As pesquisas TIC são feitas pelo Cetic.br, ligado ao Comitê Gestor da Internet no Brasil."
+        },
+        {
+          "quem": "joao",
+          "texto": "A TIC Domicílios olha para as casas: quem tem internet, que aparelhos usa e se a conexão é boa. Dela vem a conectividade significativa."
+        },
+        {
+          "quem": "manuela",
+          "texto": "A TIC Kids Online Brasil olha para as crianças e adolescentes de 9 a 17 anos: quantos usam internet e como usam."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "E a TIC Educação olha para as escolas e para o jeito que elas usam a tecnologia no ensino."
+        },
+        {
+          "pergunta": {
+            "tipo": "pares",
+            "enunciado": "Ligue cada pesquisa ao que ela olha.",
+            "pares": [
+              {
+                "esquerda": "TIC Domicílios",
+                "direita": "A internet nas casas"
+              },
+              {
+                "esquerda": "TIC Kids Online",
+                "direita": "As crianças e a internet"
+              },
+              {
+                "esquerda": "TIC Educação",
+                "direita": "A tecnologia nas escolas"
+              }
+            ],
+            "explicacao": "Cada pesquisa olha para um lugar diferente. Juntas, mostram a casa, a criança e a escola."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Outra fonte é o Censo Escolar, do INEP. Todo ano ele reúne informações das escolas do país, inclusive sobre internet."
+        },
+        {
+          "quem": "joao",
+          "texto": "No Censo Escolar, a equipe viu que quase toda escola tem internet, mas menos da metade deixa o aluno usar."
+        },
+        {
+          "quem": "narrador",
+          "texto": "E o PISA? É uma prova internacional que compara o que estudantes de vários países sabem. Ela é organizada pela OCDE."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "No PISA 2022, a maioria dos estudantes brasileiros ficou abaixo do nível mínimo em matemática. Mostra que o desafio de aprender já é grande."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Para que serve o PISA?",
+            "opcoes": [
+              "Comparar o que estudantes de vários países sabem",
+              "Contar quantas escolas têm internet",
+              "Medir a internet que existe nas casas",
+              "Escolher o tema da temporada"
+            ],
+            "correta": 0,
+            "explicacao": "O PISA é uma prova internacional da OCDE. A equipe o usou para entender como está a aprendizagem dos estudantes brasileiros."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "Cada número da pesquisa foi conferido na publicação original. Alguns se confirmaram, outros a gente corrigiu."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Antes de usar um número no trabalho, a equipe conferiu na publicação original.",
+            "correta": true,
+            "explicacao": "Conferir na fonte evita erro. Foi assim que a equipe percebeu que um número de 2019 já estava desatualizado."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "melhor",
+            "enunciado": "De onde vieram os números do trabalho de vocês?",
+            "respostas": [
+              "De pesquisas oficiais, como a TIC Domicílios, a TIC Kids Online, a TIC Educação, o Censo Escolar e o PISA. A gente conferiu cada número na publicação original.",
+              "Da internet.",
+              "A gente estimou, porque os números oficiais são difíceis de achar.",
+              "Os números vieram de várias fontes que a gente encontrou durante a pesquisa, algumas de sites, outras de notícias, e a gente foi juntando tudo para montar o trabalho."
+            ],
+            "correta": 0,
+            "explicacao": "A melhor resposta cita as fontes oficiais e diz que os números foram conferidos. É isso que dá confiança ao trabalho."
+          }
+        }
+      ]
+    },
+    {
+      "id": "historia-as-oito-alternativas",
+      "tipo": "historia",
+      "titulo": "História: as 8 alternativas que estudamos",
+      "descricao": "Uma visita guiada às soluções que já existiam, até chegar ao Capi-Aprende.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "🔬"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "💻"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🎯"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "Antes de criar a própria solução, a equipe estudou oito alternativas. Vamos fazer uma visita guiada, estande por estande."
+        },
+        {
+          "quem": "joao",
+          "texto": "Para comparar, a gente fez quatro perguntas: chega à criança sem internet? Ensina? Dá para a equipe fazer? Tem prova de que funciona?"
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Qual destas perguntas a equipe usou para comparar as alternativas?",
+            "opcoes": [
+              "Ela ensina, e não só dá acesso?",
+              "Ela é a mais famosa do mundo?",
+              "Ela é a mais cara?",
+              "Ela é de uma empresa grande?"
+            ],
+            "correta": 0,
+            "explicacao": "Os quatro critérios foram: chegar à criança sem conexão, ensinar, ser viável para a equipe e ter evidência de efeito."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Estande 1: ampliar a conexão da escola. A ENEC quer levar Wi-Fi a mais de 138 mil escolas públicas. Mas conecta o prédio, e não a criança em casa."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Estande 2: distribuir equipamentos. O One Laptop per Child deu um laptop a cada criança, mas as notas não subiram. Aparelho sem ensino não basta."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Estande 3: plataformas em servidor local, como Kolibri e RACHEL. Levam conteúdo a escolas sem internet, mas precisam de um servidor e de Wi-Fi local."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que a equipe aprendeu com os três primeiros estandes?",
+            "opcoes": [
+              "Só levar aparelho ou Wi-Fi para a escola não garante que a criança aprenda",
+              "Basta dar um laptop a cada criança",
+              "Quanto mais Wi-Fi, mais as notas sobem",
+              "Um servidor local resolve tudo"
+            ],
+            "correta": 0,
+            "explicacao": "Conectar a escola ou entregar equipamento ajuda, mas sozinho não ensina. É a lição \"acesso não basta\"."
+          }
+        },
+        {
+          "quem": "joao",
+          "texto": "Estande 4: o Mindspark. Ele ajusta os exercícios ao nível de cada aluno e ajudou mais quem estava mais atrasado. Mas depende de conexão."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Estande 5: o Arapai. É um tutor de IA que roda em computadores simples. Ainda não há estudo mostrando se as crianças aprendem mais com ele."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Estande 6: o AIED Unplugged. Já é usado em mais de 8 mil escolas brasileiras para ajudar o professor a avaliar redações. Quem usa é o professor."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "O que as soluções dos estandes 4, 5 e 6 têm em comum?",
+            "opcoes": [
+              "Ensinam, mas precisam de computador, servidor ou professor",
+              "Funcionam em qualquer celular sem internet",
+              "Só entregam aparelhos",
+              "Não ensinam nada"
+            ],
+            "correta": 0,
+            "explicacao": "As alternativas que ensinam dependem de computador, servidor ou professor. As que chegam ao aluno, na época, não ensinavam."
+          }
+        },
+        {
+          "quem": "joao",
+          "texto": "Estande 7: um app offline só com conteúdo. Chega ao celular sem internet. Mas, sem alguém que oriente o raciocínio, só dar conteúdo não melhora a aprendizagem."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Estande 8: um app offline com tutor embarcado. Chega ao celular sem internet, ensina e a equipe consegue fazer. É o Capi-Aprende, a alternativa adotada."
+        },
+        {
+          "quem": "narrador",
+          "texto": "As que ensinam precisam de computador, servidor ou professor. As que chegam ao aluno não ensinam. Sobraram as duas que funcionam no celular."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque na ordem como a equipe decidiu a solução.",
+            "passos": [
+              "Estudar oito alternativas",
+              "Comparar com quatro critérios",
+              "Ver que quem ensina precisa de computador, servidor ou professor",
+              "Ficar com as duas que funcionam no celular",
+              "Escolher a que ensina: o tutor embarcado"
+            ],
+            "explicacao": "O critério de ensinar decidiu entre as duas alternativas que funcionam no celular."
+          }
+        },
+        {
+          "quem": "gabriela",
+          "texto": "O que pesou na escolha: estudos mostram que tutores inteligentes ensinam quase tão bem quanto um professor particular."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "A lição dos estudos é: acesso não ___. Tecnologia sem ___ não ensina.",
+            "respostas": [
+              "basta",
+              "pedagogia"
+            ],
+            "distratores": [
+              "funciona",
+              "bateria"
+            ],
+            "explicacao": "Por isso a equipe construiu um tutor, e não só um depósito de conteúdo."
+          }
+        },
+        {
+          "quem": "manuela",
+          "texto": "E o Capi-Aprende não substitui a infraestrutura. As duas frentes se completam: conectar as escolas e ajudar quem está sem conexão."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "O Capi-Aprende veio para substituir o trabalho de conectar as escolas.",
+            "correta": false,
+            "explicacao": "A solução não substitui a infraestrutura: as duas frentes são complementares."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "melhor",
+            "enunciado": "Por que vocês não decidiram simplesmente dar internet ou celular para as crianças?",
+            "respostas": [
+              "Porque os estudos mostram que acesso não basta. O One Laptop per Child entregou laptops e as notas não melhoraram. O que funciona é um tutor que orienta o raciocínio, por isso fizemos um.",
+              "Porque seria muito caro.",
+              "Porque a gente preferiu fazer um aplicativo.",
+              "Porque dar internet ou celular para todas as crianças do Brasil é uma tarefa do governo, e uma equipe de crianças não tem dinheiro para comprar aparelhos nem para levar internet, então a gente preferiu fazer algo que estava ao nosso alcance, que foi o aplicativo."
+            ],
+            "correta": 0,
+            "explicacao": "A resposta completa cita a evidência dos estudos e liga com a decisão de construir um tutor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cartoes-pesquisa",
+      "titulo": "Cartões: palavras da pesquisa",
+      "descricao": "O tema, o problema e as referências.",
+      "licao": 4,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-ods-4",
+          "frente": "ODS 4",
+          "verso": "Objetivo da ONU de educação de qualidade para todos",
+          "explicacao": "Nosso trabalho está ligado ao ODS 4, que fala de educação de qualidade."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-criterio",
+          "frente": "Critério",
+          "verso": "Regra usada para comparar e decidir",
+          "explicacao": "Votamos o tema com 4 critérios combinados antes."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-conectividade-significativa",
+          "frente": "Conectividade significativa",
+          "verso": "Internet boa de verdade: rápida, estável e com aparelho",
+          "explicacao": "Só 22% dos brasileiros têm conectividade significativa."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-desigualdade-digital",
+          "frente": "Desigualdade digital",
+          "verso": "Diferença entre quem tem e quem não tem acesso de qualidade",
+          "explicacao": "A desigualdade digital passou do acesso para a qualidade do acesso."
+        }
+      ]
+    },
+    {
+      "id": "hipoteses-objetivos",
+      "titulo": "Hipóteses, objetivos e PDCA",
+      "descricao": "O que a pesquisa queria provar e como se organizou.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "O que diz a hipótese principal?",
+          "opcoes": [
+            "Com uma ferramenta offline no celular, a criança consegue estudar sem conexão e melhora o desempenho",
+            "Toda criança precisa de um computador",
+            "Internet na escola resolve tudo",
+            "Crianças aprendem mais sem tecnologia"
+          ],
+          "correta": 0,
+          "explicacao": "A hipótese principal fala da ferramenta offline em dispositivo móvel ajudando quem não tem internet de qualidade."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que diz a hipótese secundária?",
+          "opcoes": [
+            "Com orientação pedagógica, o ganho é maior do que só disponibilizar o material",
+            "O tablet ensina melhor que o celular",
+            "Apostila é sempre melhor",
+            "Quanto mais tempo de tela, melhor"
+          ],
+          "correta": 0,
+          "explicacao": "Acesso sem pedagogia não melhora resultados; uso com propósito melhora."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada letra do PDCA ao seu significado.",
+          "pares": [
+            {
+              "esquerda": "P (Plan)",
+              "direita": "Planejar"
+            },
+            {
+              "esquerda": "D (Do)",
+              "direita": "Fazer"
+            },
+            {
+              "esquerda": "C (Check)",
+              "direita": "Verificar"
+            },
+            {
+              "esquerda": "A (Act)",
+              "direita": "Agir"
+            }
+          ],
+          "explicacao": "A equipe organizou os objetivos nas quatro fases do ciclo PDCA, de Deming."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque as fases do ciclo PDCA na ordem.",
+          "passos": [
+            "Planejar",
+            "Fazer",
+            "Verificar",
+            "Agir"
+          ],
+          "explicacao": "Planejar: diagnóstico. Fazer: construir o Capi-Aprende. Verificar: experimentos. Agir: melhoria contínua."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Em qual fase do PDCA está cada parte do trabalho?",
+          "caixas": [
+            "Planejar",
+            "Fazer",
+            "Verificar"
+          ],
+          "itens": [
+            {
+              "texto": "Visita à escola e questionário",
+              "caixa": 0
+            },
+            {
+              "texto": "Comparar soluções existentes",
+              "caixa": 0
+            },
+            {
+              "texto": "Construir o protótipo e o app",
+              "caixa": 1
+            },
+            {
+              "texto": "Criar a plataforma do professor",
+              "caixa": 1
+            },
+            {
+              "texto": "Pré-teste e pós-teste nas escolas",
+              "caixa": 2
+            },
+            {
+              "texto": "Relacionar resultados e hipóteses",
+              "caixa": 2
+            }
+          ],
+          "explicacao": "O Agir, a melhoria contínua com o retorno de alunos e professores, é a continuidade do projeto."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O Agir do PDCA é a melhoria contínua do sistema e a ampliação para novas escolas, prevista como continuidade.",
+          "correta": true,
+          "explicacao": "É o objetivo g: melhorar com o retorno de alunos, professores e parceiros."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O objetivo geral é analisar como a falta de internet de ___ afeta a aprendizagem e avaliar uma ferramenta ___.",
+          "respostas": [
+            "qualidade",
+            "offline"
+          ],
+          "distratores": [
+            "graça",
+            "cara"
+          ],
+          "explicacao": "O objetivo geral junta o diagnóstico do problema com a avaliação da solução."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O trabalho também se alinha às metas 4.5, 4.a e 4.4 do ODS 4.",
+          "correta": true,
+          "explicacao": "4.5 fala de diminuir desigualdades, 4.a de ambientes de aprendizagem adequados e 4.4 de habilidades tecnológicas."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que a solução não resolve a falta de internet?",
+          "respostas": [
+            "Porque levar internet depende de infraestrutura e de políticas públicas. Nosso objetivo é reduzir a desvantagem de quem estuda sem conexão enquanto essa internet não chega. As duas coisas se completam.",
+            "Porque não dá para resolver.",
+            "Porque o aplicativo não precisa de internet.",
+            "Porque o Capi-Aprende funciona totalmente sem internet, então ele não precisa de conexão nenhuma para funcionar, e por isso a gente não se preocupou com a internet, já que o aplicativo resolve o problema do aluno de qualquer jeito, em qualquer lugar."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta é honesta sobre o limite e mostra que a solução complementa as políticas públicas."
+        },
+        {
+          "tipo": "erro",
+          "texto": "A hipótese principal se apoia em estudos que mostram ganhos de software estruturado, muitas vezes maiores entre os alunos [mais adiantados].",
+          "correcao": "mais defasados",
+          "explicacao": "Os ganhos costumam ser maiores entre os alunos mais defasados, como no Mindspark."
+        }
+      ]
+    },
+    {
+      "id": "como-pesquisamos",
+      "titulo": "Como pesquisamos",
+      "descricao": "Visita, questionário e o que descobrimos.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "caixas",
+          "enunciado": "Cada tipo de pesquisa usou dados primários ou secundários?",
+          "caixas": [
+            "Dados secundários",
+            "Dados primários"
+          ],
+          "itens": [
+            {
+              "texto": "Pesquisa bibliográfica",
+              "caixa": 0
+            },
+            {
+              "texto": "Pesquisa documental",
+              "caixa": 0
+            },
+            {
+              "texto": "Pesquisa de campo",
+              "caixa": 1
+            },
+            {
+              "texto": "Pesquisa experimental",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Secundários vêm de fontes oficiais. Primários foram coletados pela própria equipe."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual escola a equipe usou para o diagnóstico na zona rural de Uberlândia?",
+          "opcoes": [
+            "Escola Municipal Dom Bosco",
+            "ESEBA/UFU",
+            "Colégio Batista Mineiro",
+            "Escola Neuza Rezende"
+          ],
+          "correta": 0,
+          "explicacao": "A Dom Bosco é a escola rural onde o problema apareceu no diagnóstico."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A primeira visita à Dom Bosco foi feita pelas crianças da equipe.",
+          "correta": false,
+          "explicacao": "Foi feita pela mentora e por dois pais, em 20 de agosto, porque a ida das crianças dependia dessa conversa com a escola."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O roteiro da entrevista da visita tinha ___ perguntas divididas em ___ blocos.",
+          "respostas": [
+            "24",
+            "cinco"
+          ],
+          "distratores": [
+            "10",
+            "três"
+          ],
+          "explicacao": "Era uma entrevista semiestruturada, pensada para confirmar ou contestar as premissas da equipe."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "O que a visita à Dom Bosco mostrou?",
+          "caixas": [
+            "Encontrado na visita",
+            "Não foi encontrado"
+          ],
+          "itens": [
+            {
+              "texto": "Internet só para professores e administração",
+              "caixa": 0
+            },
+            {
+              "texto": "Quedas de energia de um turno inteiro",
+              "caixa": 0
+            },
+            {
+              "texto": "Tablets da pandemia defasados ou quebrados",
+              "caixa": 0
+            },
+            {
+              "texto": "Crianças do 5º ano ainda não alfabetizadas",
+              "caixa": 0
+            },
+            {
+              "texto": "Wi-Fi liberado para todos os alunos",
+              "caixa": 1
+            },
+            {
+              "texto": "Aplicativo de reforço da rede municipal",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "A escola está conectada, mas não libera a internet ao aluno. Esse achado mudou o problema."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que vocês mudaram a definição do problema depois da visita?",
+          "respostas": [
+            "Porque na Dom Bosco a internet é só dos professores e a energia cai por um turno inteiro. Então a criança fica offline até dentro da escola. O problema passou a ser não ter conexão na hora de estudar, em qualquer lugar.",
+            "Porque a mentora mandou.",
+            "Porque a escola não tinha internet.",
+            "Porque quando a gente conversa com as pessoas sempre aparece alguma coisa nova, e na visita a escola contou várias coisas interessantes sobre os alunos, sobre a robótica e sobre os tablets, então a gente achou melhor mudar um pouco o problema para ficar mais completo."
+          ],
+          "correta": 0,
+          "explicacao": "Atenção: a escola tem internet, mas o aluno não usa. A melhor resposta explica isso."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos estudantes responderam ao questionário do diagnóstico?",
+          "respostas": [
+            "46",
+            "quarenta e seis"
+          ],
+          "explicacao": "46 estudantes: 26 na Dom Bosco, no papel, e 20 pelo formulário online."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Na Dom Bosco, [20] estudantes responderam ao questionário impresso, e outros 20 responderam online.",
+          "correcao": "26",
+          "explicacao": "Foram 26 na Dom Bosco e 20 online, somando 46."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada bloco do questionário ao que ele pergunta.",
+          "pares": [
+            {
+              "esquerda": "Aparelho",
+              "direita": "Tem celular próprio?"
+            },
+            {
+              "esquerda": "Internet",
+              "direita": "A conexão funciona?"
+            },
+            {
+              "esquerda": "Estudo",
+              "direita": "Onde faz a lição?"
+            },
+            {
+              "esquerda": "Ideias",
+              "direita": "Que ajuda gostaria de ter?"
+            }
+          ],
+          "explicacao": "O questionário ilustrado tem 4 blocos e leva cerca de 7 minutos por criança."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O questionário pedia nome, endereço e renda das crianças.",
+          "correta": false,
+          "explicacao": "Ninguém perguntou dados pessoais. Cada questionário tinha só um código, e ninguém foi identificado nas fotos."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Todos os 9 que deixam de fazer lição várias vezes por falta de internet ou aparelho estudam na Dom Bosco.",
+          "correta": true,
+          "explicacao": "Esse foi o achado decisivo. Mas o cruzamento mostrou que 8 deles têm celular e 6 dizem que a internet sempre funciona."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual matéria foi apontada como a mais difícil por metade dos participantes?",
+          "opcoes": [
+            "Matemática",
+            "Português",
+            "Ciências",
+            "Inglês"
+          ],
+          "correta": 0,
+          "explicacao": "50% disseram matemática, o que confirmou o relato da escola."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual função as crianças mais queriam no professor de bolso?",
+          "opcoes": [
+            "Tirar dúvidas de lição",
+            "Jogos",
+            "Vídeos",
+            "Música"
+          ],
+          "correta": 0,
+          "explicacao": "71,7% escolheram tirar dúvidas e 52,2% explicar a matemática. Isso reforçou a escolha de um tutor."
+        }
+      ]
+    },
+    {
+      "id": "historia-dia-na-dom-bosco",
+      "tipo": "historia",
+      "titulo": "História: um dia na Dom Bosco",
+      "descricao": "A visita, o questionário e o que ele mostrou.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "joao",
+          "nome": "João Gomes",
+          "emoji": "🔬"
+        },
+        {
+          "id": "nicolas",
+          "nome": "Nicolas",
+          "emoji": "💻"
+        },
+        {
+          "id": "manuela",
+          "nome": "Manuela",
+          "emoji": "🎯"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "20 de agosto. A mentora e dois pais visitam a Escola Municipal Dom Bosco, na zona rural de Uberlândia."
+        },
+        {
+          "quem": "narrador",
+          "texto": "A escola pediu que essa primeira conversa fosse só com adultos, para conhecer a equipe antes de receber as crianças."
+        },
+        {
+          "quem": "joao",
+          "texto": "Foi nessa conversa que a gente descobriu: a internet da escola é só para professores e administração."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "Os alunos da Dom Bosco usam a internet da escola para estudar.",
+            "correta": false,
+            "explicacao": "A rede é exclusiva de professores e administração. O aluno fica offline até dentro da escola."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "7 de outubro. Agora é a equipe inteira que vai até a escola."
+        },
+        {
+          "quem": "nicolas",
+          "texto": "Primeiro apresentamos o projeto. Depois aplicamos o questionário em papel."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Ninguém escreveu o nome. Cada folha tinha só um código."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Por que cada questionário tinha só um código, sem nome?",
+            "opcoes": [
+              "Para proteger a identidade das crianças",
+              "Para economizar papel",
+              "Porque as crianças esqueceram",
+              "Para a escola corrigir"
+            ],
+            "correta": 0,
+            "explicacao": "Ninguém perguntou nome, endereço ou renda. É um cuidado ético com quem participa."
+          }
+        },
+        {
+          "quem": "nicolas",
+          "texto": "A gente leu cada pergunta em voz alta, sempre na mesma ordem e com as mesmas palavras."
+        },
+        {
+          "quem": "narrador",
+          "texto": "No fim do dia, 26 questionários estavam preenchidos."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantos alunos da Dom Bosco responderam ao questionário?",
+            "respostas": [
+              "26",
+              "vinte e seis"
+            ],
+            "explicacao": "26 na Dom Bosco e 20 no formulário online: 46 ao todo."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "Semanas depois, a equipe juntou essas respostas com as 20 do formulário online."
+        },
+        {
+          "quem": "joao",
+          "texto": "Quase todo mundo tem Wi-Fi em casa. A diferença apareceu no aparelho."
+        },
+        {
+          "quem": "manuela",
+          "texto": "Dos 16 que não têm computador nem tablet, 15 são da Dom Bosco."
+        },
+        {
+          "pergunta": {
+            "tipo": "lacunas",
+            "texto": "A barreira estava no ___ e não no acesso à ___.",
+            "respostas": [
+              "aparelho",
+              "internet"
+            ],
+            "distratores": [
+              "professor",
+              "escola"
+            ],
+            "explicacao": "Separar a Dom Bosco dos demais mostrou onde estava a diferença."
+          }
+        },
+        {
+          "quem": "nicolas",
+          "texto": "E as 9 crianças que deixam de fazer lição várias vezes estudam todas lá."
+        },
+        {
+          "pergunta": {
+            "tipo": "erro",
+            "texto": "Todas as [15] crianças que deixam de fazer lição várias vezes estudam na Dom Bosco.",
+            "correcao": "9",
+            "explicacao": "São 9 crianças. O 15 é de quem não tem computador nem tablet em casa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "a-solucao",
+      "titulo": "A solução: o Capi-Aprende",
+      "descricao": "O aplicativo, a Capivarinha e a plataforma do professor.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "lacunas",
+          "texto": "O Capi-Aprende tem duas partes: a ___ do professor, usada com internet, e o ___ do aluno, que funciona offline.",
+          "respostas": [
+            "plataforma",
+            "aplicativo"
+          ],
+          "distratores": [
+            "impressora",
+            "caderno"
+          ],
+          "explicacao": "O professor prepara o conteúdo com internet; o aluno estuda sem conexão."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como se chama a tutora de IA do Capi-Aprende?",
+          "opcoes": [
+            "Capivarinha",
+            "Capi-Bot",
+            "Robôvara",
+            "Capitutora"
+          ],
+          "correta": 0,
+          "explicacao": "A Capivarinha conversa com a criança sem entregar a resposta pronta."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A Capivarinha entrega a resposta certa logo na primeira pergunta.",
+          "correta": false,
+          "explicacao": "Ela pergunta o que a criança já sabe, dá dicas graduais e, no simulado, pergunta como a criança pensou."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Na jornada guiada, o que o aluno recebe a cada erro?",
+          "passos": [
+            "1º erro: uma dica",
+            "2º erro: um exemplo parecido",
+            "3º erro: o caminho da resolução"
+          ],
+          "explicacao": "A resposta é conferida pelo próprio aplicativo, sem usar IA."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada caminho do aplicativo ao que ele faz.",
+          "pares": [
+            {
+              "esquerda": "Jornada guiada",
+              "direita": "Aula em passos curtos"
+            },
+            {
+              "esquerda": "Simulado",
+              "direita": "Dez questões sorteadas"
+            },
+            {
+              "esquerda": "Chat de dúvidas",
+              "direita": "Pergunta livre para a IA"
+            }
+          ],
+          "explicacao": "Em cada conteúdo, o aluno encontra esses três caminhos."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que o Capi-Aprende tem de novo?",
+          "respostas": [
+            "Ele junta três coisas num sistema só: o conteúdo fica no aparelho, o tutor de IA roda nesse mesmo aparelho, e as aulas são montadas pelo professor da turma. Sem internet e sem servidor por perto.",
+            "Ele é um aplicativo de estudar.",
+            "Ele tem inteligência artificial, que é uma coisa moderna.",
+            "Ele é um aplicativo muito moderno, com inteligência artificial, uma tutora chamada Capivarinha, várias telas coloridas, jornada, simulado e chat, e as crianças que testaram gostaram muito e deram notas altas, então ele é diferente de tudo o que já existe."
+          ],
+          "correta": 0,
+          "explicacao": "Nenhum dos três elementos é inédito sozinho. O novo é reunir os três, que foi o que a pesquisa mostrou ser necessário."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quantas alternativas de solução a equipe comparou antes de escolher a sua?",
+          "opcoes": [
+            "8",
+            "3",
+            "11",
+            "2"
+          ],
+          "correta": 0,
+          "explicacao": "Foram 8 alternativas, com 4 critérios. Só a última alcança a criança sem conexão e ensina."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Quais foram os critérios para comparar as soluções?",
+          "caixas": [
+            "Critério usado",
+            "Não foi critério"
+          ],
+          "itens": [
+            {
+              "texto": "Alcança a criança sem conexão",
+              "caixa": 0
+            },
+            {
+              "texto": "Ensina, não só dá acesso",
+              "caixa": 0
+            },
+            {
+              "texto": "Viável para a equipe",
+              "caixa": 0
+            },
+            {
+              "texto": "Tem evidência na literatura",
+              "caixa": 0
+            },
+            {
+              "texto": "Tem a cor da equipe",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Esses quatro critérios estão no Quadro 2 do caderno."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O aplicativo foi feito primeiro para Android porque a maioria dos aparelhos usa esse sistema.",
+          "correta": true,
+          "explicacao": "Também porque o Android permite instalar pelo APK, sem passar pela loja. O iOS fica para depois."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual modelo de IA roda hoje dentro do aplicativo?",
+          "opcoes": [
+            "Gemma 4 E2B",
+            "Gemma 3 1B",
+            "ChatGPT",
+            "Claude"
+          ],
+          "correta": 0,
+          "explicacao": "A primeira versão usou o Gemma 3 1B, que respondia mal em português. A equipe trocou pelo Gemma 4 E2B."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Onde fica cada parte do sistema?",
+          "caixas": [
+            "Na Internet",
+            "No aparelho do aluno"
+          ],
+          "itens": [
+            {
+              "texto": "Plataforma do professor",
+              "caixa": 0
+            },
+            {
+              "texto": "Hotsite",
+              "caixa": 0
+            },
+            {
+              "texto": "IA que gera rascunhos",
+              "caixa": 0
+            },
+            {
+              "texto": "IA da Capivarinha",
+              "caixa": 1
+            },
+            {
+              "texto": "Banco local com o conteúdo",
+              "caixa": 1
+            },
+            {
+              "texto": "Aplicativo Android",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "O aluno só precisa de internet para baixar o conteúdo e enviar o andamento."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Para ajudar quem ainda não lê bem, a Capivarinha aceita pergunta por ___ e tem botão para ___ cada fala.",
+          "respostas": [
+            "voz",
+            "ouvir"
+          ],
+          "distratores": [
+            "carta",
+            "apagar"
+          ],
+          "explicacao": "Isso veio da visita: há crianças do 5º ano ainda não plenamente alfabetizadas."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O progresso é guardado por aluno, e não por aparelho, porque muitas crianças usam o celular da família.",
+          "correta": true,
+          "explicacao": "17 dos 46 não têm celular próprio. O login é só usuário e senha da escola, sem e-mail."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como o professor cria um conteúdo na plataforma.",
+          "passos": [
+            "Escreve o tema, a série e o que quer ensinar",
+            "Envia os seus materiais",
+            "A IA gera um rascunho em três etapas",
+            "O professor revisa e testa na prévia",
+            "Publica para as turmas"
+          ],
+          "explicacao": "Nada chega ao aluno antes de o professor revisar e publicar."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada parte do projeto ao sistema usado.",
+          "pares": [
+            {
+              "esquerda": "Hotsite e protótipo",
+              "direita": "GitHub Pages"
+            },
+            {
+              "esquerda": "IA no aparelho",
+              "direita": "Gemma 4"
+            },
+            {
+              "esquerda": "Escrita do código",
+              "direita": "Claude Code"
+            }
+          ],
+          "explicacao": "Assim a hospedagem sai barata, e o serviço pago só é usado onde precisa."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem as etapas da solução em 2026.",
+          "passos": [
+            "Protótipo navegável",
+            "Aplicativo Android",
+            "Plataforma do professor",
+            "Hotsite",
+            "Validação com estudantes"
+          ],
+          "explicacao": "Cada etapa existiu porque a anterior deixou uma pergunta sem resposta."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Por que a resposta da IA é gerada escondida antes de aparecer?",
+          "opcoes": [
+            "Para ser conferida e nada errado sumir da tela",
+            "Para economizar bateria",
+            "Para a professora ler antes",
+            "Para ficar mais bonita"
+          ],
+          "correta": 0,
+          "explicacao": "A conferência checa repetição, tamanho, frase cortada e palavras que não estão no material."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Nas contas com frações e porcentagens, o próprio aplicativo calcula o resultado e reprova a IA se ela errar.",
+          "correta": true,
+          "explicacao": "Modelos pequenos costumam errar cálculos, então o aplicativo confere."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Para que serve o botão “resposta estranha” do Laboratório da Capivarinha?",
+          "opcoes": [
+            "Guardar respostas ruins da IA para a professora revisar",
+            "Apagar o aplicativo",
+            "Chamar a mentora",
+            "Trocar de matéria"
+          ],
+          "correta": 0,
+          "explicacao": "Serve para medir o quanto a IA ainda erra. Um modelo pequeno não garante controle total."
+        }
+      ]
+    },
+    {
+      "id": "como-testamos",
+      "titulo": "Como testamos a solução",
+      "descricao": "Os experimentos na ESEBA/UFU e na Dom Bosco.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem a sessão do experimento na ESEBA/UFU e no Colégio Dom Bosco.",
+          "passos": [
+            "Pré-teste (Forma A)",
+            "Divisão em dois grupos",
+            "15 minutos de estudo",
+            "Pós-teste (Forma B)",
+            "Grupo da apostila conhece o app",
+            "Formulário de percepção"
+          ],
+          "explicacao": "O grupo da apostila só tocou no app depois do pós-teste, para proteger a comparação."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos minutos as crianças estudaram em cada experimento?",
+          "respostas": [
+            "15",
+            "quinze",
+            "15 minutos"
+          ],
+          "explicacao": "15 minutos, cada criança sozinha e em silêncio, na mesma sala."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual conteúdo foi usado nos experimentos?",
+          "opcoes": [
+            "Sentido figurado em Língua Portuguesa",
+            "Frações em Matemática",
+            "Sistema solar em Ciências",
+            "Mapas em Geografia"
+          ],
+          "correta": 0,
+          "explicacao": "Denotativo e conotativo, metáfora, comparação, hipérbole, ironia e onomatopeia, escolhidos com a professora."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "As crianças podiam usar o aplicativo durante o pré-teste e o pós-teste.",
+          "correta": false,
+          "explicacao": "As provas foram feitas sem nenhum apoio, para medir o que a criança faz sozinha."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Cada prova tinha 10 questões. A primeira prova foi o ____ e a segunda prova foi o ____.",
+          "respostas": [
+            "pré-teste",
+            "pós-teste"
+          ],
+          "distratores": [
+            "teste inicial",
+            "teste final"
+          ],
+          "explicacao": "Os testes cobriam as mesmas habilidades e conteúdo, com frases diferentes."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Todas as questões tinham a opção “não sei responder”, para reduzir o acerto por acaso.",
+          "correta": true,
+          "explicacao": "Assim a criança não chuta tanto, e a prova mede melhor."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Como as crianças da ESEBA/UFU foram divididas nos grupos?",
+          "opcoes": [
+            "Por fichas numeradas entregues sem ordem",
+            "Pela nota do pré-teste",
+            "Cada criança escolheu o grupo",
+            "Pela ordem da chamada"
+          ],
+          "correta": 0,
+          "explicacao": "Ninguém escolheu o código, e a turma só soube do sorteio depois do pré-teste."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas crianças participaram do experimento na ESEBA/UFU?",
+          "respostas": [
+            "16",
+            "dezesseis"
+          ],
+          "explicacao": "Eram 20 na turma, mas 16 compareceram: 8 com apostila e 8 com o Capi-Aprende."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual foi o ganho médio dos dois grupos na ESEBA/UFU?",
+          "opcoes": [
+            "+0,75 nos dois",
+            "+1,40 nos dois",
+            "Só o app ganhou",
+            "Os dois pioraram"
+          ],
+          "correta": 0,
+          "explicacao": "Empate: os dois ganharam 0,75 acerto. Em 15 minutos, o app igualou uma apostila feita sob medida."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Na Dom Bosco, o grupo do Capi-Aprende ganhou [0,75] acerto e o da apostila perdeu 0,80.",
+          "correcao": "1,40",
+          "explicacao": "O app ganhou 1,40 e a apostila perdeu 0,80. O 0,75 é o resultado da ESEBA/UFU."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na Dom Bosco, nenhuma criança do grupo do aplicativo piorou.",
+          "correta": true,
+          "explicacao": "Quatro melhoraram e uma manteve. No grupo da apostila, quatro pioraram."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Na Dom Bosco, nas questões de denotativo e conotativo, o grupo do app foi de ___ para sete acertos.",
+          "respostas": [
+            "zero"
+          ],
+          "distratores": [
+            "cinco",
+            "dez"
+          ],
+          "explicacao": "Foi a mudança mais nítida do experimento na escola rural."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Esse resultado é da ESEBA/UFU ou da Dom Bosco?",
+          "caixas": [
+            "ESEBA/UFU",
+            "Dom Bosco"
+          ],
+          "itens": [
+            {
+              "texto": "16 crianças, 8 em cada grupo",
+              "caixa": 0
+            },
+            {
+              "texto": "Empate em +0,75",
+              "caixa": 0
+            },
+            {
+              "texto": "10 crianças, 5 em cada grupo",
+              "caixa": 1
+            },
+            {
+              "texto": "App +1,40 e apostila −0,80",
+              "caixa": 1
+            },
+            {
+              "texto": "Pré-teste aplicado pelas professoras",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Os dois experimentos não apontaram na mesma direção, e por isso a equipe é cuidadosa nas conclusões."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Os tablets ficaram sem Wi-Fi e sem dados móveis, e o aplicativo funcionou a sessão toda.",
+          "correta": true,
+          "explicacao": "Nas duas escolas o app rodou offline do começo ao fim, sem nenhuma falha."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "No formulário de percepção da ESEBA/UFU, quantas avaliações tiveram a nota máxima?",
+          "opcoes": [
+            "65,63%",
+            "100%",
+            "22%",
+            "40%"
+          ],
+          "correta": 0,
+          "explicacao": "42 das 64 avaliações tiveram nota 5, e nenhuma teve nota 1. Na Dom Bosco foram 65%."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada pergunta do formulário de carinhas ao que ela mede.",
+          "pares": [
+            {
+              "esquerda": "Foi fácil usar?",
+              "direita": "Facilidade de uso"
+            },
+            {
+              "esquerda": "As explicações ficaram claras?",
+              "direita": "Clareza"
+            },
+            {
+              "esquerda": "Ajudaria a estudar em casa?",
+              "direita": "Utilidade"
+            },
+            {
+              "esquerda": "Usaria de novo?",
+              "direita": "Intenção de uso"
+            }
+          ],
+          "explicacao": "Foram 4 perguntas com escala de carinhas, de 1 a 5."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Por que o grupo do app quis mais usar de novo do que o grupo da apostila?",
+          "respostas": [
+            "Porque o grupo do app usou por 15 minutos e o da apostila só conheceu o app depois do pós-teste, por poucos minutos. A diferença acompanha o tempo de uso e não mede qualidade.",
+            "Porque o app é muito melhor que a apostila.",
+            "Porque as crianças gostam mais de tablet.",
+            "Porque as crianças que usaram o aplicativo gostaram muito mais dele, já que ele é mais divertido, tem a Capivarinha e é no tablet, e criança gosta mais de tablet do que de papel, então é normal que elas tenham dado uma nota maior para usar de novo."
+          ],
+          "correta": 0,
+          "explicacao": "A resposta honesta explica a diferença pelo tempo de contato, sem exagerar."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Os 15 tablets usados nos experimentos foram emprestados pelo Colégio Batista Mineiro.",
+          "correta": true,
+          "explicacao": "Foram 10 levados à ESEBA/UFU e 5 à Dom Bosco."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-metodo",
+      "titulo": "Cartões: palavras do método",
+      "descricao": "Hipóteses, dados e experimentos.",
+      "licao": 6,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-hipotese",
+          "frente": "Hipótese",
+          "verso": "Uma resposta provável que a pesquisa vai testar",
+          "explicacao": "Nossa hipótese principal é que a ferramenta offline ajuda a estudar."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-pdca",
+          "frente": "PDCA",
+          "verso": "Ciclo de Planejar, Fazer, Verificar e Agir",
+          "explicacao": "Usamos o PDCA do diagnóstico até a melhoria contínua."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-dados-primarios",
+          "frente": "Dados primários",
+          "verso": "Dados que a própria equipe coletou",
+          "explicacao": "O questionário com 46 estudantes gerou dados primários."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-dados-secundarios",
+          "frente": "Dados secundários",
+          "verso": "Dados que vêm de fontes oficiais",
+          "explicacao": "Censo Escolar e TIC Kids Online são dados secundários."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-pre-teste",
+          "frente": "Pré-teste",
+          "verso": "Prova feita antes de estudar",
+          "explicacao": "O pré-teste foi a Forma A, com dez questões."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-grupo-de-comparacao",
+          "frente": "Grupo de comparação",
+          "verso": "Grupo que estuda de outro jeito para comparar",
+          "explicacao": "O grupo de comparação estudou com a apostila impressa."
+        }
+      ]
+    },
+    {
+      "id": "historia-15-minutos-na-eseba",
+      "tipo": "historia",
+      "titulo": "História: 15 minutos na ESEBA",
+      "descricao": "O passo a passo do experimento.",
+      "personagens": [
+        {
+          "id": "narrador",
+          "nome": "Narrador",
+          "emoji": "📖"
+        },
+        {
+          "id": "gabriela",
+          "nome": "Gabriela",
+          "emoji": "💻"
+        },
+        {
+          "id": "luisa",
+          "nome": "Luísa",
+          "emoji": "📋"
+        },
+        {
+          "id": "augusto",
+          "nome": "Augusto",
+          "emoji": "🔧"
+        }
+      ],
+      "cenas": [
+        {
+          "quem": "narrador",
+          "texto": "10 de novembro. A equipe chega a uma turma de 5º ano da ESEBA/UFU com tablets emprestados pelo colégio."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Vieram 16 crianças. Primeiro, todo mundo faz o pré-teste, a Forma A."
+        },
+        {
+          "quem": "luisa",
+          "texto": "E ninguém sabe em qual grupo vai ficar. O número da ficha decide, mas só contamos depois."
+        },
+        {
+          "pergunta": {
+            "tipo": "vf",
+            "enunciado": "As crianças sabiam em qual grupo iam ficar antes do pré-teste.",
+            "correta": false,
+            "explicacao": "A turma só soube depois do pré-teste, para ninguém responder sabendo o grupo."
+          }
+        },
+        {
+          "quem": "augusto",
+          "texto": "Fichas de 1 a 10 estudam com a apostila. De 11 a 20, com o Capi-Aprende."
+        },
+        {
+          "quem": "narrador",
+          "texto": "Os tablets estão sem Wi-Fi e sem dados móveis. O aplicativo funciona sozinho, offline."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Agora são 15 minutos de estudo, cada um sozinho e em silêncio."
+        },
+        {
+          "pergunta": {
+            "tipo": "digite",
+            "enunciado": "Quantos minutos as crianças estudaram?",
+            "respostas": [
+              "15",
+              "quinze",
+              "15 minutos"
+            ],
+            "explicacao": "15 minutos, com o mesmo conteúdo para os dois grupos."
+          }
+        },
+        {
+          "quem": "luisa",
+          "texto": "Depois vem o pós-teste, a Forma B: as mesmas habilidades, com frases diferentes."
+        },
+        {
+          "quem": "augusto",
+          "texto": "Só então o grupo da apostila pega os tablets para conhecer o app."
+        },
+        {
+          "pergunta": {
+            "tipo": "escolha",
+            "enunciado": "Por que o grupo da apostila só usou o app depois do pós-teste?",
+            "opcoes": [
+              "Para os dois grupos não virarem um só",
+              "Porque faltavam tablets",
+              "Porque a professora pediu",
+              "Para economizar bateria"
+            ],
+            "correta": 0,
+            "explicacao": "Se tocassem no app antes do pós-teste, não daria mais para comparar os grupos."
+          }
+        },
+        {
+          "quem": "narrador",
+          "texto": "No fim, todas as crianças respondem o formulário de carinhas sobre o Capi-Aprende."
+        },
+        {
+          "quem": "gabriela",
+          "texto": "Resultado: os dois grupos ganharam 0,75 acerto. Empate!"
+        },
+        {
+          "quem": "luisa",
+          "texto": "Em 15 minutos, o app igualou uma apostila feita sob medida para aquele conteúdo."
+        },
+        {
+          "pergunta": {
+            "tipo": "ordem",
+            "enunciado": "Coloque a sessão na ordem.",
+            "passos": [
+              "Pré-teste",
+              "15 minutos de estudo",
+              "Pós-teste",
+              "Grupo da apostila conhece o app",
+              "Formulário de carinhas"
+            ],
+            "explicacao": "A ordem protege a comparação entre os grupos."
+          }
+        },
+        {
+          "pergunta": {
+            "tipo": "melhor",
+            "enunciado": "Então o app ensinou mais que a apostila na ESEBA?",
+            "respostas": [
+              "Não. Os dois grupos ganharam 0,75 acerto. O app empatou com uma apostila feita sob medida, em 15 minutos e sem internet.",
+              "Sim, porque as crianças gostaram mais do app.",
+              "Não, a apostila foi melhor, porque o grupo dela começou com nota maior e terminou com nota maior também, então ela ensina mais."
+            ],
+            "correta": 0,
+            "explicacao": "Empate nos ganhos. Começar com nota maior não quer dizer que aprendeu mais."
+          }
+        }
+      ]
+    },
+    {
+      "id": "conclusoes-e-divulgacao",
+      "titulo": "Conclusões, limites e divulgação",
+      "descricao": "O que os dados permitem dizer e onde mostramos o trabalho.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "melhor",
+          "enunciado": "Então o Capi-Aprende ensina mais que a apostila?",
+          "respostas": [
+            "Não dá para afirmar isso. Ele empatou com uma apostila feita sob medida na ESEBA/UFU e foi melhor na escola rural, mas com poucas crianças e uma sessão de 15 minutos. Tratamos como indício consistente, não como prova.",
+            "Sim, os números provam que ele é melhor.",
+            "Não, a apostila foi melhor.",
+            "Sim, porque na escola rural o grupo do aplicativo ganhou 1,40 acerto e o grupo da apostila perdeu 0,80, uma diferença de 2,20 pontos, e nenhuma criança do aplicativo piorou, então os números mostram que o aplicativo ensina mais do que a apostila."
+          ],
+          "correta": 0,
+          "explicacao": "Honestidade científica: mostrar o resultado e o limite dele."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "O que os dados permitem ou não permitem dizer?",
+          "caixas": [
+            "Podemos dizer",
+            "Não podemos dizer"
+          ],
+          "itens": [
+            {
+              "texto": "O app funcionou sem conexão",
+              "caixa": 0
+            },
+            {
+              "texto": "Empatou com a apostila na ESEBA/UFU",
+              "caixa": 0
+            },
+            {
+              "texto": "Foi melhor na escola rural",
+              "caixa": 0
+            },
+            {
+              "texto": "O app ensina mais que a apostila",
+              "caixa": 1
+            },
+            {
+              "texto": "Funciona para todo o Brasil",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "Com poucas crianças, um caso extremo muda a média. Por isso a equipe não fala em superioridade."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada limitação ao motivo.",
+          "pares": [
+            {
+              "esquerda": "Poucas crianças",
+              "direita": "Um caso muda a média"
+            },
+            {
+              "esquerda": "Sessão de 15 minutos",
+              "direita": "Sem acompanhamento depois"
+            },
+            {
+              "esquerda": "Sem grupo digital sem tutor",
+              "direita": "Não separa o efeito da tutoria"
+            },
+            {
+              "esquerda": "Pré-teste aplicado diferente",
+              "direita": "Aplicador e momento mudaram"
+            }
+          ],
+          "explicacao": "Mostrar as limitações faz parte do método científico."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A hipótese principal encontrou apoio: quem usou o app melhorou nas duas escolas, sem conexão.",
+          "correta": true,
+          "explicacao": "+0,75 na ESEBA/UFU e +1,40 na Dom Bosco. Mas é tratado como indício, não como confirmação."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A hipótese secundária foi totalmente confirmada.",
+          "correta": false,
+          "explicacao": "O respaldo é parcial: a apostila também ensinava, então o teste comparou duas formas de ensinar."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Que colocação o trabalho conquistou na 31ª Feira Ciência Viva?",
+          "opcoes": [
+            "2º lugar no Ensino Fundamental 1",
+            "1º lugar geral",
+            "3º lugar",
+            "Menção honrosa"
+          ],
+          "correta": 0,
+          "explicacao": "2º lugar na categoria Ensino Fundamental 1, em 19 de novembro de 2026, na UFU."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O trabalho foi publicado no repositório ___, com um identificador digital chamado ___.",
+          "respostas": [
+            "Zenodo",
+            "DOI"
+          ],
+          "distratores": [
+            "Instagram",
+            "CPF"
+          ],
+          "explicacao": "Publicado em 27 de novembro de 2026, com registro público e permanente."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque estas divulgações na ordem em que aconteceram.",
+          "passos": [
+            "Artigo sobre a escolha do tema no site",
+            "Protótipo aberto ao público",
+            "Entrevista na Rádio Líder FM",
+            "Apresentação na Prefeitura",
+            "2º lugar na Ciência Viva",
+            "Publicação no Zenodo"
+          ],
+          "explicacao": "A equipe divulgou cada marco antes de o estudo terminar. A divulgação fez parte do método."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Onde cada divulgação aconteceu?",
+          "caixas": [
+            "Canais da equipe",
+            "Fora da equipe"
+          ],
+          "itens": [
+            {
+              "texto": "Blog do site capibots.com.br",
+              "caixa": 0
+            },
+            {
+              "texto": "Instagram @equipecapibots",
+              "caixa": 0
+            },
+            {
+              "texto": "Reportagem na Revista Soberana",
+              "caixa": 1
+            },
+            {
+              "texto": "Rádio Líder FM",
+              "caixa": 1
+            },
+            {
+              "texto": "Feira Ciência Viva da UFU",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "A pesquisa foi mostrada em canais próprios e em meios confiáveis de fora."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "As apresentações na Prefeitura e na Câmara já viraram parceria formal.",
+          "correta": false,
+          "explicacao": "Abriram conversas sobre usar o app na rede pública, mas nenhuma parceria foi formalizada até o fim do trabalho."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quanto custou a IA de apoio (Claude Code e créditos da API) no projeto?",
+          "opcoes": [
+            "R$ 173,78",
+            "R$ 80,00",
+            "R$ 40,00 por ano",
+            "Sem custo"
+          ],
+          "correta": 0,
+          "explicacao": "R$ 80 foi o material e R$ 40 por ano o domínio e a hospedagem. A mentoria foi voluntária."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Na Ciência Viva, cujo tema era Ciência Delas, a equipe foi representada por [Lucca, Arthur e Nicolas].",
+          "correcao": "Gabriela, Luísa e Sophia",
+          "explicacao": "Por causa do tema Ciência Delas, foram as três meninas: Gabriela, Luísa e Sophia."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O lema da apresentação é: A internet pode ___. O aprendizado, ___!",
+          "respostas": [
+            "cair",
+            "não"
+          ],
+          "distratores": [
+            "voar",
+            "sim"
+          ],
+          "explicacao": "É a frase dita por todos juntos no fim da apresentação de Mérito Científico."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que vocês fariam para confirmar os resultados?",
+          "respostas": [
+            "Um estudo com mais crianças, por mais tempo de uso e com turmas que enfrentam a falta de conexão, como a escola rural. Também incluir um grupo com o conteúdo digital sem o tutor.",
+            "Repetir igualzinho.",
+            "Nada, já está provado.",
+            "A gente acha que os resultados já estão bons, porque o aplicativo funcionou nas duas escolas e as crianças gostaram muito, deram nota alta e escreveram comentários bonitos, então o próximo passo é divulgar mais e levar para outras cidades do Brasil."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta mostra que a equipe sabe o que falta e qual seria o próximo passo científico."
+        }
+      ]
+    },
+    {
+      "id": "cartoes-solucao-e-resultados",
+      "titulo": "Cartões: solução e resultados",
+      "descricao": "O Capi-Aprende e o que os dados mostram.",
+      "licao": 4,
+      "perguntas": [
+        {
+          "tipo": "cartao",
+          "id": "cartao-ia-embarcada",
+          "frente": "IA embarcada",
+          "verso": "Inteligência artificial que roda dentro do aparelho",
+          "explicacao": "A Capivarinha é uma IA embarcada: funciona sem internet."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-modelo-de-linguagem",
+          "frente": "Modelo de linguagem",
+          "verso": "Programa de IA que entende e escreve textos",
+          "explicacao": "Usamos um modelo de linguagem pequeno, o Gemma 4 E2B."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-sincronizacao",
+          "frente": "Sincronização",
+          "verso": "Troca de dados entre o aplicativo e a plataforma",
+          "explicacao": "A sincronização acontece só quando há internet."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-doi",
+          "frente": "DOI",
+          "verso": "Código permanente que identifica um trabalho publicado",
+          "explicacao": "Nosso trabalho tem DOI no repositório Zenodo."
+        }
+      ]
+    },
+    {
+      "id": "palavras-da-ciencia",
+      "titulo": "Palavras da ciência",
+      "descricao": "O vocabulário que a banca espera ouvir.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada palavra ao seu significado.",
+          "pares": [
+            {
+              "esquerda": "Hipótese",
+              "direita": "O que queremos testar"
+            },
+            {
+              "esquerda": "Amostra",
+              "direita": "Quem participou"
+            },
+            {
+              "esquerda": "Pré-teste",
+              "direita": "Prova antes de estudar"
+            },
+            {
+              "esquerda": "Pós-teste",
+              "direita": "Prova depois de estudar"
+            }
+          ],
+          "explicacao": "Usar essas palavras certas mostra que a equipe entende o método."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada termo ao significado.",
+          "pares": [
+            {
+              "esquerda": "Offline",
+              "direita": "Sem internet"
+            },
+            {
+              "esquerda": "IA embarcada",
+              "direita": "IA dentro do aparelho"
+            },
+            {
+              "esquerda": "Protótipo",
+              "direita": "Primeira versão para testar"
+            },
+            {
+              "esquerda": "APK",
+              "direita": "Arquivo para instalar no Android"
+            }
+          ],
+          "explicacao": "Esses termos aparecem nas falas da solução."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada termo ao significado.",
+          "pares": [
+            {
+              "esquerda": "Dados primários",
+              "direita": "Coletados pela equipe"
+            },
+            {
+              "esquerda": "Dados secundários",
+              "direita": "De fontes oficiais"
+            },
+            {
+              "esquerda": "Amostra por conveniência",
+              "direita": "Participantes a que tivemos acesso"
+            }
+          ],
+          "explicacao": "A equipe usou os dois tipos de dados, e a amostra foi por conveniência."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada termo ao significado.",
+          "pares": [
+            {
+              "esquerda": "Desigualdade digital",
+              "direita": "Diferença de acesso de qualidade"
+            },
+            {
+              "esquerda": "Conectividade significativa",
+              "direita": "Conexão boa para estudar"
+            },
+            {
+              "esquerda": "Metacognição",
+              "direita": "Pensar sobre como aprende"
+            },
+            {
+              "esquerda": "Tutor inteligente",
+              "direita": "Programa que orienta o aluno"
+            }
+          ],
+          "explicacao": "São os conceitos centrais do referencial teórico."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que são os parâmetros de um modelo de IA, como o “1B” de um bilhão?",
+          "opcoes": [
+            "Os números que o modelo ajusta no treino e onde guarda o que aprendeu",
+            "A quantidade de perguntas que ele responde",
+            "O preço do modelo",
+            "A quantidade de alunos que usam"
+          ],
+          "correta": 0,
+          "explicacao": "Mais parâmetros costumam dar mais capacidade, mas o arquivo fica maior e pede mais memória."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Regressão à média é quando grupos que começam com médias diferentes tendem a se aproximar no segundo teste.",
+          "correta": true,
+          "explicacao": "Por isso a equipe não lê toda a diferença da Dom Bosco como efeito do aplicativo."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O desvio ___ mostra o quanto os resultados de cada criança variaram em torno da ___.",
+          "respostas": [
+            "padrão",
+            "média"
+          ],
+          "distratores": [
+            "normal",
+            "nota"
+          ],
+          "explicacao": "Desvios altos mostram que é preciso olhar os resultados individuais, não só a média."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual tipo de pesquisa é a do trabalho?",
+          "opcoes": [
+            "Aplicada, exploratória e comparativa",
+            "Só teórica",
+            "Só uma opinião",
+            "Pesquisa eleitoral"
+          ],
+          "correta": 0,
+          "explicacao": "Aplicada porque nasceu de um problema real; exploratória e comparativa pelo diagnóstico e pelos experimentos."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada sigla ao nome.",
+          "pares": [
+            {
+              "esquerda": "ODS",
+              "direita": "Objetivo de Desenvolvimento Sustentável"
+            },
+            {
+              "esquerda": "ENEC",
+              "direita": "Estratégia Nacional de Escolas Conectadas"
+            },
+            {
+              "esquerda": "ESEBA",
+              "direita": "Escola de Educação Básica da UFU"
+            },
+            {
+              "esquerda": "DOI",
+              "direita": "Identificador digital de objeto"
+            }
+          ],
+          "explicacao": "Saber o nome completo das siglas ajuda quando o jurado pergunta."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Qual sigla de quatro letras indica o ciclo Planejar, Fazer, Verificar e Agir?",
+          "respostas": [
+            "PDCA"
+          ],
+          "explicacao": "PDCA, do inglês Plan, Do, Check, Act, organizou os objetivos do trabalho."
+        }
+      ]
+    }
+  ]
+}
