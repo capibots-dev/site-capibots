@@ -61,8 +61,12 @@ export type Trilha = {
 
 const modulos = import.meta.glob<Trilha>('../data/caplingo/trilhas/*.json', { eager: true, import: 'default' });
 
+// Ordem das trilhas: alfabética pelo nome do arquivo, mas o Desafio Prático vem por último
+const ULTIMA = 'desafio-pratico';
+const pesoDaTrilha = (arquivo: string) => (arquivo.includes(`/${ULTIMA}.json`) ? 1 : 0);
+
 export const TRILHAS: Trilha[] = Object.entries(modulos)
-  .sort(([a], [b]) => a.localeCompare(b))
+  .sort(([a], [b]) => pesoDaTrilha(a) - pesoDaTrilha(b) || a.localeCompare(b))
   .map(([, trilha]) => trilha)
   .filter((t) => t.unidades?.length);
 

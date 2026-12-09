@@ -15,7 +15,8 @@
           "enunciado": "Quantas missões tem o tapete do Kids 2 em 2026, sem contar as penalidades?",
           "respostas": [
             "9",
-            "nove"
+            "nove",
+            "9 missões"
           ],
           "explicacao": "São 9 missões, da Missão 1 (Balanço Controlado) à Missão 9 (Ingresso à Universidade)."
         },
@@ -83,14 +84,14 @@
         },
         {
           "tipo": "lacunas",
-          "texto": "As três áreas de fundação da Alvenaria Educacional são a ___, a cinza e a ___.",
+          "texto": "As três áreas de fundação da Alvenaria ____ são a verde, a cinza e a ___.",
           "respostas": [
-            "verde",
+            "Educacional",
             "amarela"
           ],
           "distratores": [
-            "azul",
-            "vermelha"
+            "do Conhecimento",
+            "azul"
           ],
           "explicacao": "A verde vale menos; a cinza e a amarela valem mais por bloco."
         },
