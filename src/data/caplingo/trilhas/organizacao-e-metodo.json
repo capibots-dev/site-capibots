@@ -722,13 +722,13 @@
         },
         {
           "tipo": "vf",
-          "enunciado": "O stand é obrigatório na categoria Kids 2.",
+          "enunciado": "O estande é avaliado pelos jurados na categoria Kids 2.",
           "correta": false,
           "explicacao": "É opcional, mas a equipe decidiu investir nele para mostrar sua identidade."
         },
         {
           "tipo": "escolha",
-          "enunciado": "O que a maquete do stand representa?",
+          "enunciado": "O que a maquete do estande representa?",
           "opcoes": [
             "A conectividade na cidade e nas escolas rurais",
             "O tapete do Desafio Prático",
@@ -861,14 +861,14 @@
         },
         {
           "tipo": "lacunas",
-          "texto": "Em 7 de outubro, a equipe apresentou o trabalho e aplicou um questionário com ___ blocos de perguntas aos alunos do 4º e ___ ano.",
+          "texto": "Em 7 de outubro, a equipe visitou a escola ___, apresentou o trabalho e aplicou um questionário com blocos de perguntas aos alunos do 4º e ___ ano.",
           "respostas": [
-            "4",
+            "Dom Bosco",
             "5º"
           ],
           "distratores": [
-            "10",
-            "9º"
+            "ESEBA",
+            "3º"
           ],
           "explicacao": "O questionário mostrou que o desafio estava também no aparelho, e não só na conexão."
         },

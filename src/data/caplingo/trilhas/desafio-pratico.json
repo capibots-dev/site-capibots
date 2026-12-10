@@ -133,10 +133,10 @@
         },
         {
           "tipo": "caixas",
-          "enunciado": "Essa missão é sobre levar algo ou sobre mexer em algo no lugar?",
+          "enunciado": "Essa missão permite pontuação parcial ou não?",
           "caixas": [
-            "Levar um objeto",
-            "Mexer no lugar"
+            "COM Pontuação Parcial",
+            "SEM Pontuação Parcial"
           ],
           "itens": [
             {
@@ -318,34 +318,34 @@
         },
         {
           "tipo": "caixas",
-          "enunciado": "Essa missão vale 40 pontos ou mais, ou menos de 40?",
+          "enunciado": "Separe as missões que valem mais ou menos de 40 pontos.",
           "caixas": [
             "40 ou mais",
             "Menos de 40"
           ],
           "itens": [
             {
-              "texto": "Livro (45)",
+              "texto": "Despertar do Conhecimento",
               "caixa": 0
             },
             {
-              "texto": "Carro na vaga (42)",
+              "texto": "Acesso Seguro",
               "caixa": 0
             },
             {
-              "texto": "Cancela (55)",
+              "texto": "Inauguração da Universidade",
               "caixa": 0
             },
             {
-              "texto": "Gangorra (30)",
+              "texto": "Balanço Controlado",
               "caixa": 1
             },
             {
-              "texto": "Quebra-cabeça (35)",
+              "texto": "Conexão do Conhecimento)",
               "caixa": 1
             },
             {
-              "texto": "Check Point (20)",
+              "texto": "Check Point",
               "caixa": 1
             }
           ],
@@ -457,8 +457,8 @@
               "caixa": 1
             },
             {
-              "texto": "Check Point sem voltar à base",
-              "caixa": 1
+              "texto": "Check Point só tocando a roda de trás",
+              "caixa": 0
             }
           ],
           "explicacao": "O juiz confere as condições no final da partida."
@@ -877,7 +877,7 @@
         },
         {
           "tipo": "escolha",
-          "enunciado": "Um bloco tocando a verde e a cinza, mais 5 blocos na amarela. Quanto vale a Alvenaria?",
+          "enunciado": "Um bloco tocando a verde e a cinza, mais 5 blocos na amarela. Quanto vale a Alvenaria Educacional?",
           "opcoes": [
             "122",
             "128",
@@ -1129,18 +1129,6 @@
           ],
           "correta": 0,
           "explicacao": "Vale a melhor nota entre as partidas."
-        },
-        {
-          "tipo": "escolha",
-          "enunciado": "Qual é a faixa de idade do Kids 2?",
-          "opcoes": [
-            "7 a 10 anos",
-            "5 a 7 anos",
-            "10 a 14 anos",
-            "Qualquer idade"
-          ],
-          "correta": 0,
-          "explicacao": "A idade conta em 1º de janeiro do ano do torneio."
         },
         {
           "tipo": "caixas",
