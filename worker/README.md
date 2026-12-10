@@ -100,6 +100,10 @@ curl -X POST https://<endereço do Worker>/caplingo/admin/senha \
   -H "Content-Type: application/json" -d '{"apelido":"Fulano","senha":"nova1234"}'
 ```
 
+### Painel de administração
+
+A equipe abre `https://capibots.com.br/caplingo/admin` (sem link em nenhum lugar, `noindex`) e entra com o `RIFA_ADMIN_TOKEN`. O painel lista as contas (XP, missões concluídas, erros, último dia), troca a senha de uma conta e mostra as perguntas mais erradas somando o registro de todas as contas. Rotas: `GET /caplingo/admin/jogadores`, `GET /caplingo/admin/erros` e `POST /caplingo/admin/senha`. Só contas entram no relatório; o treino sem conta fica no aparelho.
+
 ### Tirar um apelido do placar (ou zerar tudo no fim do torneio)
 
 ```bash

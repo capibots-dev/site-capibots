@@ -16,6 +16,8 @@
 //   POST /caplingo/pontos     { id, token, avatar, dia, xp, licoes }     -> { ok }   (versão antiga do app; ainda aceita)
 //   GET  /caplingo/placar                                                -> { hoje, total, dia }  (cada linha: apelido, avatar, xp, licoes, dias)
 //   POST /caplingo/admin/senha { apelido, senha }  (Authorization: Bearer <RIFA_ADMIN_TOKEN>) -> { ok }   (criança esqueceu a senha)
+//   GET  /caplingo/admin/jogadores  (idem)  -> { jogadores: [{ apelido, avatar, temSenha, xp, licoes, ultimoDia, ... }] }
+//   GET  /caplingo/admin/erros      (idem)  -> { jogadores, perguntas: [{ chave, jogadores, erraram, erros }] }
 
 const MAX_ENTRADAS_POR_HORA = 40; // a escola costuma sair do mesmo IP
 const MAX_LOGINS_POR_HORA = 120;
@@ -269,14 +271,36 @@ async function sair(request, env, { cors, json }) {
   return json({ ok: true }, 200, headers);
 }
 
-// Criança esqueceu a senha: a equipe define outra e as sessões antigas deixam de valer
-async function adminSenha(request, env, { cors, json }) {
-  const headers = cors(request, env);
+// ---- Administração (Authorization: Bearer <RIFA_ADMIN_TOKEN>, o mesmo segredo da rifa) ----
+
+// Devolve null se a senha de administração confere; senão, a resposta de erro pronta
+async function negarSeNaoAdmin(request, env, { cors, json, dentroDoLimite }) {
+  const headers = { ...cors(request, env), 'Cache-Control': 'no-store' };
   if (!env.RIFA_ADMIN_TOKEN) return json({ erro: 'Administração não configurada.' }, 503, headers);
   const enviado = (request.headers.get('Authorization') ?? '').replace(/^Bearer /, '');
-  if (!enviado || !iguais(enviado, env.RIFA_ADMIN_TOKEN)) return json({ erro: 'Não autorizado.' }, 401, headers);
+  if (enviado && iguais(enviado, env.RIFA_ADMIN_TOKEN)) return null;
+  // senha errada conta no limite por IP
+  if (!(await dentroDoLimite(request, env, 'limite-rifa-admin', 10))) return json({ erro: 'Muitas tentativas. Tente de novo mais tarde.' }, 429, headers);
+  return json({ erro: 'Senha incorreta.' }, 401, headers);
+}
+
+const lerProgressoSalvo = (texto) => {
+  try {
+    const p = JSON.parse(texto ?? '');
+    return p && typeof p === 'object' ? p : {};
+  } catch {
+    return {};
+  }
+};
+
+// Criança esqueceu a senha: a equipe define outra e as sessões antigas deixam de valer
+async function adminSenha(request, env, ajudantes) {
+  const negado = await negarSeNaoAdmin(request, env, ajudantes);
+  if (negado) return negado;
+  const { cors, json } = ajudantes;
+  const headers = cors(request, env);
   const corpo = await lerCorpo(request);
-  if (!corpo || !senhaValida(corpo.senha)) return json({ erro: 'Pedido inválido.' }, 400, headers);
+  if (!corpo || !senhaValida(corpo.senha)) return json({ erro: 'Pedido inválido. A senha precisa ter de 4 a 64 caracteres.' }, 400, headers);
   const jogador = await env.RIFA.prepare('SELECT id FROM caplingo_jogadores WHERE apelido = ?').bind(apelidoLimpo(corpo.apelido)).first();
   if (!jogador) return json({ erro: 'Apelido não encontrado.' }, 404, headers);
   const sal = aleatorio(16);
@@ -285,6 +309,67 @@ async function adminSenha(request, env, { cors, json }) {
     env.RIFA.prepare('DELETE FROM caplingo_sessoes WHERE jogador_id = ?').bind(jogador.id),
   ]);
   return json({ ok: true }, 200, headers);
+}
+
+// Lista de jogadores com o resumo de cada um (nunca devolve senha, hash nem token)
+async function adminJogadores(request, env, ajudantes) {
+  const negado = await negarSeNaoAdmin(request, env, ajudantes);
+  if (negado) return negado;
+  const { cors, json } = ajudantes;
+  const headers = { ...cors(request, env), 'Cache-Control': 'no-store' };
+  const [jogadores, pontos, sessoes] = await Promise.all([
+    env.RIFA.prepare('SELECT id, apelido, avatar, criado_em, atualizado_em, progresso, (senha_hash IS NOT NULL AND senha_hash <> \'\') AS tem_senha FROM caplingo_jogadores').all(),
+    env.RIFA.prepare('SELECT jogador_id, SUM(xp) AS xp, SUM(licoes) AS licoes, COUNT(*) AS dias, MAX(dia) AS ultimo_dia FROM caplingo_pontos GROUP BY jogador_id').all(),
+    env.RIFA.prepare('SELECT jogador_id, COUNT(*) AS aparelhos FROM caplingo_sessoes GROUP BY jogador_id').all(),
+  ]);
+  const porPontos = new Map(pontos.results.map((r) => [r.jogador_id, r]));
+  const porSessao = new Map(sessoes.results.map((r) => [r.jogador_id, r.aparelhos]));
+  const lista = jogadores.results.map((j) => {
+    const p = lerProgressoSalvo(j.progresso);
+    const registros = Object.values(p.perguntas ?? {});
+    const pt = porPontos.get(j.id);
+    return {
+      apelido: j.apelido,
+      avatar: j.avatar,
+      temSenha: !!j.tem_senha,
+      criadoEm: j.criado_em,
+      atualizadoEm: j.atualizado_em,
+      xp: Number(pt?.xp ?? 0),
+      licoes: Number(pt?.licoes ?? 0),
+      diasJogados: Number(pt?.dias ?? 0),
+      ultimoDia: pt?.ultimo_dia ?? null,
+      aparelhos: Number(porSessao.get(j.id) ?? 0),
+      unidadesConcluidas: Object.values(p.unidades ?? {}).filter((u) => u && u.vezes > 0).length,
+      perguntasRespondidas: registros.length,
+      erros: registros.reduce((soma, r) => soma + (Number(r?.erros) || 0), 0),
+      sequencia: Number(p.sequencia?.atual ?? 0),
+    };
+  });
+  lista.sort((a, b) => b.xp - a.xp || a.apelido.localeCompare(b.apelido));
+  return json({ jogadores: lista }, 200, headers);
+}
+
+// Relatório de erros: soma o registro por pergunta (chave "trilha/unidade/código") de todas as contas.
+// Cada conta só guarda quantos erros teve em cada pergunta, então a taxa é "jogadores que já erraram ÷ jogadores que já responderam".
+async function adminErros(request, env, ajudantes) {
+  const negado = await negarSeNaoAdmin(request, env, ajudantes);
+  if (negado) return negado;
+  const { cors, json } = ajudantes;
+  const headers = { ...cors(request, env), 'Cache-Control': 'no-store' };
+  const { results } = await env.RIFA.prepare('SELECT progresso FROM caplingo_jogadores').all();
+  const porPergunta = new Map();
+  for (const linha of results) {
+    for (const [chave, r] of Object.entries(lerProgressoSalvo(linha.progresso).perguntas ?? {})) {
+      if (!r || typeof r !== 'object') continue;
+      const item = porPergunta.get(chave) ?? { chave, jogadores: 0, erraram: 0, erros: 0 };
+      const erros = Number(r.erros) || 0;
+      item.jogadores += 1;
+      if (erros > 0) item.erraram += 1;
+      item.erros += erros;
+      porPergunta.set(chave, item);
+    }
+  }
+  return json({ jogadores: results.length, perguntas: [...porPergunta.values()].sort((a, b) => b.erros - a.erros || b.erraram - a.erraram) }, 200, headers);
 }
 
 async function trocarAvatar(request, env, { cors, json, dentroDoLimite }) {
@@ -367,6 +452,8 @@ export async function caplingo(request, env, ajudantes) {
     'POST /caplingo/pontos': pontos,
     'GET /caplingo/placar': placar,
     'POST /caplingo/admin/senha': adminSenha,
+    'GET /caplingo/admin/jogadores': adminJogadores,
+    'GET /caplingo/admin/erros': adminErros,
   }[rota];
   if (!tratar) return null;
   // Qualquer falha vira uma resposta JSON com os cabeçalhos de CORS (um erro solto do Worker some atrás de "Sem conexão" no navegador)
