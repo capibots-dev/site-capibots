@@ -23,6 +23,9 @@ import CapLingoMapa from "./pages/CapLingoMapa";
 import CapLingoJogos from "./pages/CapLingoJogos";
 import CapLingoMemoria from "./pages/CapLingoMemoria";
 import CapLingoForca from "./pages/CapLingoForca";
+import CapLingoEmbaralhada from "./pages/CapLingoEmbaralhada";
+import CapLingoCaca from "./pages/CapLingoCaca";
+import CapLingoCruzadas from "./pages/CapLingoCruzadas";
 import CapLingoPerfil from "./pages/CapLingoPerfil";
 import CapLingoPlacar from "./pages/CapLingoPlacar";
 import CapLingoRelampago from "./pages/CapLingoRelampago";
@@ -73,6 +76,9 @@ const App = () => (
             <Route path="jogos/:trilha" element={<CapLingoJogos />} />
             <Route path="jogos/:trilha/memoria" element={<CapLingoMemoria />} />
             <Route path="jogos/:trilha/forca" element={<CapLingoForca />} />
+            <Route path="jogos/:trilha/embaralhada" element={<CapLingoEmbaralhada />} />
+            <Route path="jogos/:trilha/caca" element={<CapLingoCaca />} />
+            <Route path="jogos/:trilha/cruzadas" element={<CapLingoCruzadas />} />
             <Route path="placar" element={<CapLingoPlacar />} />
             <Route path="perfil" element={<CapLingoPerfil />} />
             <Route path="relampago" element={<CapLingoRelampago />} />

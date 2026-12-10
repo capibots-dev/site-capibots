@@ -652,7 +652,7 @@ export const mesclar = (a: Progresso, b: Progresso): Progresso => {
     if (!x || !y) jogos[k] = { ...(x ?? y) };
     else
       jogos[k] = {
-        recorde: x.recorde && y.recorde ? (k.startsWith('memoria') ? Math.min(x.recorde, y.recorde) : Math.max(x.recorde, y.recorde)) : x.recorde || y.recorde,
+        recorde: x.recorde && y.recorde ? (/^(memoria|caca|cruzadas)/.test(k) ? Math.min(x.recorde, y.recorde) : Math.max(x.recorde, y.recorde)) : x.recorde || y.recorde,
         xpDia: depois(x.xpDia, y.xpDia),
         partidasHoje: x.xpDia === y.xpDia ? maiorN(x.partidasHoje, y.partidasHoje) : x.xpDia > y.xpDia ? x.partidasHoje : y.partidasHoje,
       };
@@ -958,14 +958,14 @@ export const recordeDoJogo = (jogo: string, trilhaId: string): number => lerProg
  * Fecha uma partida: dá 5 XP nas 3 primeiras do dia (de cada jogo), guarda o recorde e não mexe em estrelas,
  * sequência, vidas nem no registro de desempenho. `chave` é "jogo/trilha" ("memoria-4/..." guarda o menor número de jogadas).
  */
-export const registrarJogo = (chave: string, resultado: number, menorEhMelhor = false) => {
+export const registrarJogo = (chave: string, resultado: number, menorEhMelhor = false, valeRecorde = true) => {
   const p = lerProgresso();
   const hoje = dia();
   const antes = p.jogos[chave] ?? { recorde: 0, xpDia: '', partidasHoje: 0 };
   const j = antes.xpDia === hoje ? { ...antes } : { ...antes, xpDia: hoje, partidasHoje: 0 };
   const xp = j.partidasHoje < PARTIDAS_COM_XP_JOGO ? XP_PARTIDA_JOGO : 0;
   j.partidasHoje += 1;
-  const novoRecorde = menorEhMelhor ? !j.recorde || resultado < j.recorde : resultado > j.recorde;
+  const novoRecorde = valeRecorde && (menorEhMelhor ? !j.recorde || resultado < j.recorde : resultado > j.recorde);
   if (novoRecorde) j.recorde = resultado;
   p.jogos[chave] = j;
   somarXp(p, xp);

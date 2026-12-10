@@ -3,7 +3,7 @@ import { ArrowLeft, Lock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Tela } from '@/components/caplingo/Comum';
 import { usePageMeta } from '@/hooks/usePageMeta';
-import { CARTOES_PARA_BARALHO, MINIMO_MEMORIA, TRILHAS, cartoesDestravados, cartoesParaMemoria, lerProgresso, palavrasDeJogo, recordeDoJogo } from '@/lib/caplingo';
+import { CARTOES_PARA_BARALHO, MINIMO_MEMORIA, TRILHAS, formatarTempo, cartoesDestravados, cartoesParaMemoria, lerProgresso, palavrasDeJogo, recordeDoJogo } from '@/lib/caplingo';
 import { cn } from '@/lib/utils';
 
 const meta = { title: 'Jogos | CapLingo', description: 'Joguinhos com os cartões da trilha.', noindex: true };
@@ -54,9 +54,33 @@ const CapLingoJogos = () => {
       motivo: semBaralho ? 'Destrave um baralho de cartões para jogar.' : palavras < 1 ? 'Precisa de 1 palavra; esta trilha tem 0.' : undefined,
       recorde: recordeDoJogo('forca', trilha.id) ? `Recorde: ${recordeDoJogo('forca', trilha.id)} de 5 palavras` : undefined,
     },
-    { id: 'embaralhada', nome: 'Palavra embaralhada', emoji: '🔀', descricao: '', motivo: 'Em breve.' },
-    { id: 'caca', nome: 'Caça-palavras', emoji: '🔎', descricao: '', motivo: 'Em breve.' },
-    { id: 'cruzadas', nome: 'Palavras cruzadas', emoji: '✏️', descricao: '', motivo: 'Em breve.' },
+    {
+      id: 'embaralhada',
+      nome: 'Palavra embaralhada',
+      emoji: '🔀',
+      descricao: 'Forme as palavras em 90 segundos.',
+      para: `/caplingo/jogos/${trilha.id}/embaralhada${sufixo}`,
+      motivo: semBaralho ? 'Destrave um baralho de cartões para jogar.' : palavras < 1 ? 'Precisa de 1 palavra; esta trilha tem 0.' : undefined,
+      recorde: recordeDoJogo('embaralhada', trilha.id) ? `Recorde: ${recordeDoJogo('embaralhada', trilha.id)} palavras` : undefined,
+    },
+    {
+      id: 'caca',
+      nome: 'Caça-palavras',
+      emoji: '🔎',
+      descricao: 'Ache as palavras escondidas na grade.',
+      para: `/caplingo/jogos/${trilha.id}/caca${sufixo}`,
+      motivo: semBaralho ? 'Destrave um baralho de cartões para jogar.' : palavras < 4 ? `Precisa de 4 palavras; esta trilha tem ${palavras}.` : undefined,
+      recorde: recordeDoJogo('caca', trilha.id) ? `Recorde: ${formatarTempo(recordeDoJogo('caca', trilha.id))}` : undefined,
+    },
+    {
+      id: 'cruzadas',
+      nome: 'Palavras cruzadas',
+      emoji: '✏️',
+      descricao: 'Complete a cruzadinha com as dicas.',
+      para: `/caplingo/jogos/${trilha.id}/cruzadas${sufixo}`,
+      motivo: semBaralho ? 'Destrave um baralho de cartões para jogar.' : palavras < 4 ? `Precisa de 4 palavras; esta trilha tem ${palavras}.` : undefined,
+      recorde: recordeDoJogo('cruzadas', trilha.id) ? `Recorde sem dicas: ${formatarTempo(recordeDoJogo('cruzadas', trilha.id))}` : undefined,
+    },
   ];
 
   return (

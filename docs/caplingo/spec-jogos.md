@@ -9,9 +9,9 @@ Especificação de 10 dez. 2026 (Carlos Henrique). Os joguinhos usam os cartões
 | Base comum (botão Jogos, lista, palavra de jogo, XP, recordes) | feito | `src/lib/caplingo.ts` (seção "Joguinhos com os cartões"), `CapLingoJogos.tsx`, botão em `CapLingo.tsx` |
 | 1. Jogo da memória | feito | `CapLingoMemoria.tsx` |
 | 2. Forca | feito | `CapLingoForca.tsx`, `CapivaraForca.tsx` |
-| 3. Palavra embaralhada | **a fazer** | entrada "Em breve" já está na lista de `CapLingoJogos.tsx` |
-| 4. Caça-palavras | **a fazer** (pode ficar para depois da Nacional) | idem |
-| 5. Palavras cruzadas | **a fazer** (pode ficar para depois da Nacional) | idem |
+| 3. Palavra embaralhada | feito | `CapLingoEmbaralhada.tsx` |
+| 4. Caça-palavras | feito | `CapLingoCaca.tsx`, gerador `gerarCacaPalavras` em `src/lib/caplingoGrades.ts` |
+| 5. Palavras cruzadas | feito | `CapLingoCruzadas.tsx`, gerador `gerarCruzada` em `src/lib/caplingoGrades.ts`; teclado `TecladoLetras.tsx` (compartilhado com a forca) |
 | Validador (`palavra`, palavras repetidas, aviso de < 4 palavras) | feito | `scripts/validar-caplingo.mjs` |
 | GUIA.md (campo `palavra` e jogos) | feito | `src/data/caplingo/GUIA.md`, seção 4.10 |
 
@@ -50,7 +50,7 @@ Metade das cartas mostra a frente de um cartão e metade o verso; a criança vir
 
 A criança vê o verso como dica e descobre a palavra de jogo letra por letra. No lugar do boneco, uma capivara robô perde peças (6: antena, cabeça, corpo, braços, rodas, hub). Partida = 5 palavras seguidas (ou todas, se houver menos), teclado A–Z na tela; letra tocada fica cinza. Acertou: mostra a palavra com acento e a `explicacao` do cartão. 6 erros: mostra a palavra e segue. Tocar A revela A, Á, Â, Ã, À; C revela C e Ç. Siglas entram (PDCA, DOI, Hub). Pontuação: palavras descobertas (0 a 5), recorde por trilha. Fim: quantas descobriu e lista das 5 palavras com a dica; botões Jogar de novo e Voltar aos jogos.
 
-## 3. Palavra embaralhada (a fazer)
+## 3. Palavra embaralhada (feito)
 
 Mostra a dica (verso) e as letras da palavra misturadas; a criança toca nas letras na ordem certa. Contra o relógio.
 
@@ -64,7 +64,7 @@ Mostra a dica (verso) e as letras da palavra misturadas; a criança toca nas let
 
 Regras: o embaralhamento nunca sai igual à palavra certa. Letras repetidas são intercambiáveis (os dois O de Cronograma valem igual). Botões sem acento; a palavra certa aparece com acento no fim. Palavras sorteadas sem repetir; se acabarem, reembaralha. Pontuação: palavras formadas em 90 s, recorde por trilha. Fim: quantas formou e quais pulou, com a dica de cada uma.
 
-## 4. Caça-palavras (a fazer)
+## 4. Caça-palavras (feito)
 
 Grade de letras esconde de 4 a 6 palavras de jogo. As dicas (versos) ficam numa lista embaixo, sem a palavra; a criança liga dica e palavra arrastando o dedo sobre as letras.
 
@@ -77,7 +77,7 @@ Grade: 10×10 no celular; se a palavra mais longa tiver 11 ou 12 letras, cresce 
 
 Pontuação: cronômetro até achar todas; recorde = menor tempo por trilha, só em partidas completas sem desistir. Tela: cada palavra achada ganha uma cor, e a dica da lista fica riscada com a mesma cor. Em 360 px cada letra precisa de pelo menos 30 px de toque.
 
-## 5. Palavras cruzadas (a fazer)
+## 5. Palavras cruzadas (feito)
 
 Cruzadinha pequena de 4 a 6 palavras, montada na hora. Dicas = versos dos cartões, separadas em Horizontais e Verticais. É o jogo mais difícil, porque a grade é gerada automaticamente.
 
@@ -100,6 +100,14 @@ Montagem da grade:
 
 Casas sem acento; na tela de fim as palavras aparecem com acento. Pontuação: tempo e número de dicas. Recorde: menor tempo **sem nenhuma dica**, por trilha. Em 360 px casas de pelo menos 26 px; se a grade passar de 12 colunas, descarta e monta outra. Fim: tempo, dicas usadas e lista das palavras com dica e `explicacao` de cada cartão.
 
+## Decisões de implementação dos jogos 4 e 5
+
+- **Desistir** (caça-palavras e cruzadas) mostra a solução e **não dá XP nem recorde** (a spec só dá XP por partida concluída).
+- **Cruzadas:** completar a partida com dicas dá os 5 XP, mas o recorde (menor tempo) só vale sem nenhuma dica (`registrarJogo(..., valeRecorde=false)`). Casas de palavras já travadas (verdes) são puladas pelo cursor; quem digita só as letras que faltam.
+- **Caça-palavras:** aceita a seleção nos dois sentidos (a palavra fica só da esquerda para a direita e de cima para baixo na grade). Em 12×12 a grade rola dentro da própria caixa em telas de 360 px (casa mínima de 30 px).
+- Recordes de tempo/jogadas usam o menor valor na mesclagem entre aparelhos (prefixos `memoria`, `caca`, `cruzadas` em `mesclar`).
+- Os geradores foram testados com 300 gerações por trilha e por jogo (palavras achadas uma vez só, sem palavras encostadas, tudo ligado, ≤ 12×12).
+
 ## Conteúdo: palavras disponíveis
 
 Na especificação (50 cartões, nenhum `palavra` preenchido, todos os baralhos destravados): Mérito Científico 6 palavras (Critério, Hipótese, PDCA, DOI, Sincronização, Pré-teste); Organização e Método 8; Tecnologia e Engenharia 10; Desafio Prático 6. Todas alcançam o mínimo de 4, mas Mérito e Desafio repetem palavras com frequência. Para variar: cartões novos de uma palavra só nos baralhos dessas trilhas, ou preencher `palavra`. Hoje há mais cartões; `npm run validate:caplingo` avisa trilhas com menos de 4 palavras.
@@ -111,9 +119,9 @@ Na especificação (50 cartões, nenhum `palavra` preenchido, todos os baralhos 
 - [ ] Jogos de letras: acento e cedilha valem como letra simples; a palavra aparece com acento no fim.
 - [ ] Memória: cores diferentes, pares certos abertos, recorde de jogadas por tamanho. (feito)
 - [ ] Forca: 6 erros por palavra, 5 palavras, tocar A revela Á, Â, Ã, À. (feito)
-- [ ] Embaralhada: nunca sai igual; confere sozinha; 90 s por partida.
-- [ ] Caça-palavras: só horizontal e vertical; arrastar ou tocar primeira e última; grade nova a cada partida.
-- [ ] Cruzadas: todas as palavras numa grade só, sem encostar formando outras; confere cada palavra ao completar.
+- [x] Embaralhada: nunca sai igual; confere sozinha; 90 s por partida.
+- [x] Caça-palavras: só horizontal e vertical; arrastar ou tocar primeira e última; grade nova a cada partida.
+- [x] Cruzadas: todas as palavras numa grade só, sem encostar formando outras; confere cada palavra ao completar.
 - [ ] 5 XP só nas 3 primeiras partidas do dia, sem estrela, sem alterar o Treino dos erros.
 - [ ] Todos funcionam em 360 px, toque confortável, sem rolagem lateral.
 - [ ] Validador bloqueia `palavra` inválida e palavras de jogo repetidas na trilha. (feito)

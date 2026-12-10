@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Placar, Tela } from '@/components/caplingo/Comum';
+import { TecladoLetras } from '@/components/caplingo/TecladoLetras';
 import { CapivaraForca } from '@/components/caplingo/CapivaraForca';
 import { IconeAnim, Mascote } from '@/components/caplingo/Mascote';
 import { usePageMeta } from '@/hooks/usePageMeta';
@@ -13,7 +14,6 @@ const meta = { title: 'Forca | CapLingo', description: 'Descubra a palavra pela 
 
 const PALAVRAS_POR_PARTIDA = 5;
 const PECAS = 6;
-const TECLADO = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];
 
 const CapLingoForca = () => {
   usePageMeta(meta);
@@ -169,26 +169,7 @@ const Partida = ({ trilhaId, palavras, voltar, outra }: { trilhaId: string; pala
             </Button>
           </div>
         ) : (
-          <div className="flex w-full flex-col items-center gap-1.5" role="group" aria-label="Teclado">
-            {TECLADO.map((linha) => (
-              <div key={linha} className="flex w-full justify-center gap-1">
-                {[...linha].map((l) => (
-                  <button
-                    key={l}
-                    type="button"
-                    disabled={tocadas.has(l)}
-                    onClick={() => tocar(l)}
-                    className={cn(
-                      'h-11 min-w-0 flex-1 rounded-lg border-2 border-b-4 text-base font-extrabold',
-                      tocadas.has(l) ? 'border-muted bg-muted text-muted-foreground' : 'border-orange-300 bg-orange-50 text-orange-950 active:translate-y-0.5',
-                    )}
-                  >
-                    {l}
-                  </button>
-                ))}
-              </div>
-            ))}
-          </div>
+          <TecladoLetras aoTocar={tocar} desabilitadas={tocadas} />
         )}
         <p className="text-xs text-muted-foreground">Peças restantes: {PECAS - erros} de {PECAS}</p>
       </main>
