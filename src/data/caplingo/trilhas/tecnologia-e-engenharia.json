@@ -220,8 +220,12 @@
               "caixa": 0
             },
             {
-              "texto": "Blocos (Alvenaria Educacional)",
+              "texto": "Blocos de Alvenaria na 1ª saída",
               "caixa": 0
+            },
+            {
+              "texto": "Blocos de Alvenaria na 3ª saída",
+              "caixa": 1
             },
             {
               "texto": "Gangorra (Balanço Controlado)",
@@ -560,7 +564,7 @@
             "389 pontos",
             "500 pontos",
             "361 pontos",
-            "476 pontos"
+            "468 pontos"
           ],
           "correta": 0,
           "explicacao": "Sem a Missão Maker e com os blocos só na área verde, o máximo planejado era 389."
@@ -990,6 +994,194 @@
       ]
     },
     {
+      "id": "programacao-2-1",
+      "titulo": "Programação 2.1: giros e retas",
+      "descricao": "Controle proporcional, centímetros e o projeto único do Robôvara 2.1.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Como se chama a técnica de girar rápido longe do ângulo e devagar perto dele?",
+          "opcoes": [
+            "Controle proporcional",
+            "Programação zero",
+            "Guinada fixa",
+            "Giro livre"
+          ],
+          "correta": 0,
+          "explicacao": "No controle proporcional, quanto maior o erro, maior a velocidade; chegando perto, o robô desacelera."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como a equipe chegou ao controle proporcional.",
+          "passos": [
+            "Um programador conversou com equipes de outras categorias",
+            "Pegou duas ideias simples: zerar só no começo e desacelerar perto do ângulo",
+            "Pesquisou, inclusive com IA, e descobriu que isso se chama controle proporcional",
+            "Com a técnica, ensinou os outros programadores"
+          ],
+          "explicacao": "O Lucca pesquisou e ensinou os outros programadores, com a técnica."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada número ao que ele controla no giro e na reta.",
+          "pares": [
+            {
+              "esquerda": "8%",
+              "direita": "Velocidade mínima, para vencer o atrito"
+            },
+            {
+              "esquerda": "60%",
+              "direita": "Velocidade máxima, para não derrapar"
+            },
+            {
+              "esquerda": "0,4 a 0,6",
+              "direita": "Acelerador do giro em cada saída"
+            },
+            {
+              "esquerda": "17,6 cm",
+              "direita": "Uma volta completa da roda"
+            }
+          ],
+          "explicacao": "O giro nunca é tão lento que trave, nem tão rápido que derrape."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Em uma volta completa de 360°, quantos centímetros a roda do Robôvara percorre?",
+          "respostas": [
+            "17,6",
+            "17.6",
+            "17,6 cm",
+            "17,6cm"
+          ],
+          "explicacao": "17,6 cm por volta, ou cerca de 20,5° de rotação para cada centímetro percorrido."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Para andar 1 cm, a roda gira cerca de ___ graus. Uma volta completa percorre ___ cm.",
+          "respostas": [
+            "20,5",
+            "17,6"
+          ],
+          "distratores": [
+            "12,5",
+            "30"
+          ],
+          "explicacao": "A função Mover Reto recebe a distância em centímetros e calcula a rotação."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "A guinada é zerada uma única vez, na saída da base, e a direção de saída vira 0°.",
+          "correta": true,
+          "explicacao": "Depois disso, 90° é à direita, 180° volta para a base e 270° fica à esquerda."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada ângulo do transferidor à direção no tapete.",
+          "pares": [
+            {
+              "esquerda": "0°",
+              "direita": "Direção de saída da base"
+            },
+            {
+              "esquerda": "90°",
+              "direita": "Direita"
+            },
+            {
+              "esquerda": "180°",
+              "direita": "Volta para a base"
+            },
+            {
+              "esquerda": "270°",
+              "direita": "Esquerda"
+            }
+          ],
+          "explicacao": "Cada giro mira o mesmo transferidor, então o erro de um giro não passa para o próximo."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na 1ª saída, o robô encosta no quebra-cabeça do centro e zera a guinada de novo.",
+          "correta": true,
+          "explicacao": "É a única exceção: nessa saída ele encosta no quebra-cabeça e zera de novo."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Quando o robô termina um giro, o que acontece com as rodas?",
+          "opcoes": [
+            "Elas travam, como um freio de mão, e o robô fica apontando para o ângulo",
+            "Elas continuam girando devagar",
+            "Elas soltam, para o robô deslizar até parar",
+            "Elas giram para trás"
+          ],
+          "correta": 0,
+          "explicacao": "Travar as rodas garante que o robô fica apontando para o ângulo desejado."
+        },
+        {
+          "tipo": "erro",
+          "texto": "Se uma roda patina, a função Mover Reto corrige a direção com um limite entre [−5 e 5].",
+          "correcao": "−10 e 10",
+          "explicacao": "A correção usa a diferença entre o rumo atual e a guinada, limitada entre −10 e 10."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como o robô aprendeu a andar em linha reta.",
+          "passos": [
+            "Contando rotações das rodas",
+            "Em centímetros, com o bloco do SPIKE",
+            "Mover Reto, com correção pela guinada"
+          ],
+          "explicacao": "Cada versão deixou a reta mais fácil de programar e mais precisa."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "As quatro funções do projeto único são Mover Reto, Virar Para, Descer ___ e Subir ___.",
+          "respostas": [
+            "Alavanca",
+            "Alavanca"
+          ],
+          "distratores": [
+            "Hub",
+            "Motor"
+          ],
+          "explicacao": "Elas existem uma vez só, e cada saída é uma função salva num número do hub."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Na 1ª saída, que tem partes de 1.1 a 1.5, qual parte é o Acesso Seguro?",
+          "opcoes": [
+            "1.4",
+            "1.1",
+            "1.2",
+            "1.5"
+          ],
+          "correta": 0,
+          "explicacao": "A 1ª saída tem cinco partes, e a 1.4 é o Acesso Seguro."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos graus as rodas giram para alinhar o carro com o bloco do SPIKE?",
+          "respostas": [
+            "120",
+            "120°",
+            "120 graus"
+          ],
+          "explicacao": "Girar as rodas 120° foi o que, nos testes, deixou o carro mais reto."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Que bloco resolveu o bug da guinada em −176° logo depois de zerar, com o hub em pé?",
+          "opcoes": [
+            "Definir a orientação do sensor: parte da frente",
+            "Zerar a guinada duas vezes",
+            "Girar as rodas 120°",
+            "Mover Reto com correção"
+          ],
+          "correta": 0,
+          "explicacao": "Foi o primeiro aprendizado com o giroscópio no Robôvara 2.0."
+        }
+      ]
+    },
+    {
       "id": "missao-maker",
       "titulo": "A Missão Maker",
       "descricao": "A sala sem conexão e o Objeto Maker.",
@@ -1129,6 +1321,109 @@
       ]
     },
     {
+      "id": "solucoes-do-robovara",
+      "titulo": "Soluções do Robôvara",
+      "descricao": "Por que o robô é do jeito que é, do hub ao caixote.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "Em 10/10 o Arthur notou que a borda do tapete da equipe é mais estreita que a do colégio. O que mudou?",
+          "opcoes": [
+            "O posicionamento passou a usar a parte frontal da base, igual em qualquer tapete",
+            "A equipe passou a treinar só no tapete do colégio",
+            "O robô ficou mais largo",
+            "O tapete da equipe foi trocado"
+          ],
+          "correta": 0,
+          "explicacao": "A frente da base é igual em qualquer tapete, então o posicionamento não depende da borda."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "O hub vertical deixou o robô mais compacto e com o peso melhor distribuído.",
+          "correta": true,
+          "explicacao": "O tapete de 2026 deixou menos espaço para posicionar, e o hub em pé ajudou."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "O motor da alavanca fica na ___ do robô, ___.",
+          "respostas": [
+            "frente",
+            "centralizado"
+          ],
+          "distratores": [
+            "traseira",
+            "lateral"
+          ],
+          "explicacao": "Na traseira fica o hub, com os botões fáceis de alcançar."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "De onde vem a altura certa da alavanca para abrir o livro?",
+          "opcoes": [
+            "De uma trava feita com um conector de fricção nos dois lados do para-choque",
+            "De uma regulagem feita a cada round",
+            "De um sensor de distância",
+            "De uma peça impressa em 3D"
+          ],
+          "correta": 0,
+          "explicacao": "É o conector de fricção \"um e meio\", do kit VinciBot, nos dois lados do para-choque."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que foi acrescentado ao caixote na versão 2.1?",
+          "opcoes": [
+            "Uma viga na frente, além das laterais",
+            "Uma tampa em cima",
+            "Um elástico para prender os blocos",
+            "Uma terceira alavanca"
+          ],
+          "correta": 0,
+          "explicacao": "Vigas nas laterais e uma na frente formam uma rampa com corrimão: os blocos não escapam."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Com o caixote da 2.1, a Alvenaria Educacional passou a fazer 128 pontos de forma consistente.",
+          "correta": true,
+          "explicacao": "Com 6 blocos nas áreas cinza ou amarela e o bônus de 20, a missão faz 128 pontos."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como o Robôvara leva o Objeto Maker.",
+          "passos": [
+            "A base de LEGO fica sobre o motor da frente o round todo",
+            "Antes da 4ª saída, o programador coloca o aparelho em cima dela",
+            "Na universidade, a alavanca desce em parte",
+            "O objeto fica na sala de aula"
+          ],
+          "explicacao": "O programador só coloca o aparelho na base antes da 4ª saída."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Com o Objeto Maker, o robô tem cerca de ___ cm de altura, e o limite é de ___ cm.",
+          "respostas": [
+            "15",
+            "20"
+          ],
+          "distratores": [
+            "10",
+            "30"
+          ],
+          "explicacao": "A base de LEGO fica sobre o motor da frente, abaixo do hub, e o robô respeita o limite da Kids 2."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos segundos dura a 4ª saída, que entrega o Objeto Maker e faz o Ingresso à Universidade?",
+          "respostas": [
+            "6",
+            "seis",
+            "6 segundos"
+          ],
+          "explicacao": "A 4ª saída leva só 6 segundos."
+        }
+      ]
+    },
+    {
       "id": "testes-e-melhorias",
       "titulo": "Treinos, testes e melhorias",
       "descricao": "Diário de bordo e o ciclo de engenharia.",
@@ -1155,7 +1450,7 @@
             "Programar as missões",
             "Refinar o posicionamento e as trocas"
           ],
-          "explicacao": "Foram dez encontros, de 7 de maio a 19 de junho, com 60 a 90 minutos cada."
+          "explicacao": "Foram nove encontros, de 7 de maio a 19 de junho, com 60 a 90 minutos cada."
         },
         {
           "tipo": "vf",
@@ -1225,7 +1520,7 @@
           "texto": "A equipe simulou mais de ___ rounds no site do TBR, com média de ___ pontos.",
           "respostas": [
             "40",
-            "476"
+            "468"
           ],
           "distratores": [
             "10",
@@ -1244,18 +1539,18 @@
           "enunciado": "Qual foi a melhor pontuação da equipe no Desafio Prático do Regional?",
           "opcoes": [
             "361 pontos",
-            "476 pontos",
+            "468 pontos",
             "389 pontos",
             "500 pontos"
           ],
           "correta": 0,
-          "explicacao": "361 pontos. A média de 476 foi nas simulações depois do Regional."
+          "explicacao": "361 pontos. A média de 468 foi nas simulações depois do Regional."
         },
         {
           "tipo": "melhor",
           "enunciado": "Como vocês se prepararam para os rounds sem ficar nervosos?",
           "respostas": [
-            "Depois do Regional passamos a treinar duas vezes por semana, fizemos um torneio de duplas para sentir o clima de um round e simulamos mais de 40 rounds no site do TBR, com média de 476 pontos. Também ensaiamos a banca com nossos pais.",
+            "Depois do Regional passamos a treinar duas vezes por semana, fizemos um torneio de duplas para sentir o clima de um round e simulamos mais de 40 rounds no site do TBR, com média de 468 pontos. Também ensaiamos a banca com nossos pais.",
             "A gente respira fundo.",
             "Não ficamos nervosos.",
             "A gente fica calmo porque já treinou muito, conhece bem o robô e sabe tudo sobre as missões, e a equipe é muito unida, então um ajuda o outro e todo mundo fica tranquilo e confiante na hora de apresentar e de jogar."
@@ -1274,6 +1569,290 @@
           "enunciado": "Quando a estrutura do robô muda, é preciso testar de novo todas as saídas, mesmo as que parecem não ter mudado.",
           "correta": true,
           "explicacao": "Foi o aprendizado do pré-regional: a equipe rodou todas as saídas uma por uma."
+        }
+      ]
+    },
+    {
+      "id": "causa-raiz-do-regional",
+      "titulo": "A causa-raiz do Regional",
+      "descricao": "Um só problema, dois zeros: o que aconteceu e como foi corrigido.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "escolha",
+          "enunciado": "No Regional, duas missões não pontuaram e a causa era a mesma. Qual era essa causa?",
+          "opcoes": [
+            "O robô batia no trecho estreito entre a cancela e o quebra-cabeça",
+            "A bateria do hub acabava no meio do round",
+            "O robô girava sem parar por causa do hub em pé",
+            "O caixote soltava os blocos fora do tapete"
+          ],
+          "correta": 0,
+          "explicacao": "Era uma só: a passagem estreita entre a cancela e o quebra-cabeça. O robô batia ali, e o resto veio em cadeia."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem como um só problema virou dois zeros no Regional.",
+          "passos": [
+            "O robô passa pelo trecho estreito entre a cancela e o quebra-cabeça",
+            "Ele bate e não completa o Acesso Seguro",
+            "A penalidade cai no tapete",
+            "A penalidade bloqueia a Missão Maker"
+          ],
+          "explicacao": "Uma batida só zerou o Acesso Seguro e, pela penalidade no tapete, também a Missão Maker."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "A ___ das duas missões zeradas era a mesma: o robô batia no trecho ___ entre a cancela e o quebra-cabeça.",
+          "respostas": [
+            "causa",
+            "estreito"
+          ],
+          "distratores": [
+            "bateria",
+            "largo"
+          ],
+          "explicacao": "Quando vários problemas vêm do mesmo motivo, esse motivo é a causa-raiz."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "No Regional, o Acesso Seguro e a Missão Maker deram zero por causas diferentes.",
+          "correta": false,
+          "dica": "Pense em quantas causas a equipe encontrou.",
+          "explicacao": "A causa foi uma só. A batida no trecho estreito impediu o Acesso Seguro, e a penalidade no tapete bloqueou a Maker."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Qual missão não foi completada porque o robô bateu no trecho estreito?",
+          "opcoes": [
+            "Acesso Seguro",
+            "Balanço Controlado",
+            "Alvenaria Educacional",
+            "Despertar do Conhecimento"
+          ],
+          "correta": 0,
+          "explicacao": "O Acesso Seguro ficou em zero nos três rounds do Regional."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada round do Regional ao resultado.",
+          "pares": [
+            {
+              "esquerda": "1º round",
+              "direita": "335 pontos e 1 penalidade"
+            },
+            {
+              "esquerda": "2º round",
+              "direita": "90 pontos e 4 penalidades"
+            },
+            {
+              "esquerda": "3º round",
+              "direita": "361 pontos e 1 penalidade"
+            }
+          ],
+          "explicacao": "O 2º round foi o mais difícil: 4 penalidades no tapete. O 3º foi a melhor nota do Regional."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que mudou no Robôvara 2.1 para resolver essa causa-raiz?",
+          "opcoes": [
+            "O carro é estacionado já na 1ª saída, pelo para-choque dianteiro, longe do quebra-cabeça",
+            "O robô ficou mais largo para não balançar",
+            "A equipe deixou de fazer a Missão Maker",
+            "A cancela passou a ser levantada antes de tudo"
+          ],
+          "correta": 0,
+          "explicacao": "Estacionando o carro logo na 1ª saída, o robô não precisa mais passar apertado entre a cancela e o quebra-cabeça."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Cada item é a causa-raiz, o efeito ou a correção?",
+          "caixas": [
+            "Causa-raiz",
+            "Efeito",
+            "Correção"
+          ],
+          "itens": [
+            {
+              "texto": "Trecho estreito entre a cancela e o quebra-cabeça",
+              "caixa": 0
+            },
+            {
+              "texto": "O robô bate e o Acesso Seguro não é completado",
+              "caixa": 1
+            },
+            {
+              "texto": "A penalidade no tapete bloqueia a Missão Maker",
+              "caixa": 1
+            },
+            {
+              "texto": "Carro estacionado na 1ª saída, longe do quebra-cabeça",
+              "caixa": 2
+            }
+          ],
+          "explicacao": "A causa-raiz é o motivo de tudo; os efeitos vêm dela; a correção ataca a causa, não só o efeito."
+        },
+        {
+          "tipo": "erro",
+          "texto": "No Regional, a penalidade caiu no tapete e bloqueou a [Alvenaria Educacional].",
+          "correcao": "Missão Maker",
+          "explicacao": "Foi a Missão Maker que ficou bloqueada pela penalidade."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "O que deu errado no Regional e o que vocês fizeram a respeito?",
+          "respostas": [
+            "Duas missões não pontuaram, o Acesso Seguro e a Maker, e a causa era a mesma: no trecho estreito entre a cancela e o quebra-cabeça o robô batia, a penalidade caía no tapete e bloqueava a Maker. Na 2.1, o carro é estacionado já na 1ª saída, longe do quebra-cabeça.",
+            "Foi azar. O tapete estava diferente e o robô não teve culpa.",
+            "O robô estava ruim, então reconstruímos tudo do zero.",
+            "A gente ficou nervoso e errou. Agora treinamos mais."
+          ],
+          "correta": 0,
+          "explicacao": "A melhor resposta tem a causa, o efeito e a correção, e mostra que a equipe analisou round por round."
+        }
+      ]
+    },
+    {
+      "id": "robovara-em-numeros",
+      "titulo": "A temporada em números",
+      "descricao": "Treinos, tempos, pontos e saídas do 1.0 ao 2.1.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos encontros de treino a equipe registrou no diário de bordo na temporada?",
+          "respostas": [
+            "35",
+            "trinta e cinco",
+            "35 treinos",
+            "35 encontros"
+          ],
+          "explicacao": "Foram 35 encontros, com foco específico no round e na construção do robô."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Os treinos da equipe tiveram foco específico no round e na construção do robô.",
+          "correta": true,
+          "explicacao": "Os 35 encontros do diário de bordo foram para treinar o round e construir o Robôvara."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Depois do Regional, os treinos passaram de ___ para ___ por semana.",
+          "respostas": [
+            "1",
+            "2"
+          ],
+          "distratores": [
+            "3",
+            "5"
+          ],
+          "explicacao": "Treinar mais vezes por semana ajudou a equipe a chegar mais preparada à Nacional."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada versão do Robôvara ao máximo de pontos nos treinos.",
+          "pares": [
+            {
+              "esquerda": "Robôvara 1.0",
+              "direita": "345 pontos"
+            },
+            {
+              "esquerda": "Robôvara 2.0",
+              "direita": "488 pontos"
+            },
+            {
+              "esquerda": "Robôvara 2.1",
+              "direita": "500 pontos"
+            }
+          ],
+          "explicacao": "O máximo nos treinos subiu a cada versão: 345, 488 e 500."
+        },
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada versão do Robôvara ao tempo de missões no round.",
+          "pares": [
+            {
+              "esquerda": "Robôvara 1.0",
+              "direita": "65 segundos"
+            },
+            {
+              "esquerda": "Robôvara 2.0",
+              "direita": "79 segundos"
+            },
+            {
+              "esquerda": "Robôvara 2.1",
+              "direita": "86 segundos"
+            }
+          ],
+          "explicacao": "A cada versão o robô faz mais coisas no round, e o tempo de missões foi de 65 para 79 e depois 86 segundos."
+        },
+        {
+          "tipo": "caixas",
+          "enunciado": "Cada item vale para o Robôvara 1.0 ou para o 2.0 e o 2.1?",
+          "caixas": [
+            "Robôvara 1.0",
+            "Robôvara 2.0 e 2.1"
+          ],
+          "itens": [
+            {
+              "texto": "3 saídas da base",
+              "caixa": 0
+            },
+            {
+              "texto": "4 saídas da base",
+              "caixa": 1
+            },
+            {
+              "texto": "Missão Maker não realizada",
+              "caixa": 0
+            },
+            {
+              "texto": "Missão Maker realizada",
+              "caixa": 1
+            }
+          ],
+          "explicacao": "O 1.0 fazia 3 saídas e não fazia a Maker. A partir do 2.0 são 4 saídas, com a Maker."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Mesmo fazendo a Missão Maker, ainda sobram de ___ a ___ segundos no round.",
+          "respostas": [
+            "5",
+            "10"
+          ],
+          "distratores": [
+            "30",
+            "60"
+          ],
+          "explicacao": "Nos rounds simulados com o Robôvara 2.1, sobram de 5 a 10 segundos, mesmo com a Maker."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Todas as duplas de posicionador e programador já fizeram 500 pontos em algum treino.",
+          "correta": true,
+          "explicacao": "É verdade. No Regional, a melhor nota foi 361; nos treinos, todas as duplas já chegaram a 500."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas tentativas a equipe fez na Alvenaria Educacional, contando o caixote, até chegar à solução?",
+          "respostas": [
+            "4",
+            "quatro",
+            "4 tentativas"
+          ],
+          "explicacao": "Foram 4: estante móvel, blocos amarrados, rampa com contenção e, por fim, o caixote com queda gradual."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Quanto vocês treinaram nesta temporada?",
+          "respostas": [
+            "Registramos 35 encontros no diário de bordo, com foco no round e na construção do robô. Depois do Regional passamos de 1 para 2 treinos por semana.",
+            "Treinamos bastante, mas não anotamos quantas vezes.",
+            "Só treinamos na semana antes do torneio.",
+            "Treinamos o suficiente para ganhar, então não precisamos contar."
+          ],
+          "correta": 0,
+          "explicacao": "Resposta com números e com o que o treino tinha de objetivo mostra que o trabalho foi planejado."
         }
       ]
     },
@@ -1331,6 +1910,27 @@
           "frente": "Diário de bordo",
           "verso": "Registro do que deu certo e errado em cada treino",
           "explicacao": "Pelo diário de bordo, qualquer um continua o trabalho do colega."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-causa-raiz",
+          "frente": "Causa-raiz",
+          "verso": "O motivo de verdade por trás de um problema; é ele que se corrige",
+          "explicacao": "No Regional, duas missões zeradas tinham a mesma causa-raiz: o trecho estreito entre a cancela e o quebra-cabeça."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-controle-proporcional",
+          "frente": "Controle proporcional",
+          "verso": "Girar rápido longe do ângulo e devagar perto dele",
+          "explicacao": "Foi a técnica que o Lucca pesquisou e ensinou aos outros programadores."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-programacao-zero",
+          "frente": "Programação zero",
+          "verso": "Programa que alinha as rodas no início do round",
+          "explicacao": "Foi ideia dos posicionadores e continua no Robôvara 2.1."
         }
       ]
     },
@@ -1435,23 +2035,31 @@
           }
         },
         {
-          "quem": "narrador",
-          "texto": "No Regional, a equipe ficou em 3º lugar geral. Depois, analisou cada round, missão por missão."
-        },
-        {
           "quem": "augusto",
-          "texto": "O para-choque balançava nas missões de empurrar. Agora ele é preso também embaixo."
+          "texto": "Antes do Regional, o para-choque balançava nas missões de empurrar. Ele passou a ser preso também embaixo."
         },
         {
           "quem": "joao",
           "texto": "E o suporte da esfera ganhou fixação embaixo, porque a esfera ficava solta."
         },
         {
+          "quem": "narrador",
+          "texto": "No Regional, a equipe ficou em 3º lugar geral. Depois, analisou cada round, missão por missão."
+        },
+        {
+          "quem": "augusto",
+          "texto": "A análise mostrou que o robô estava bom. O problema era a passagem estreita entre a cancela e o quebra-cabeça."
+        },
+        {
+          "quem": "joao",
+          "texto": "Então o carro passou a ser estacionado já na 1ª saída, longe do quebra-cabeça, e o caixote ganhou uma viga na frente."
+        },
+        {
           "pergunta": {
             "tipo": "erro",
-            "texto": "Depois do Regional, o para-choque passou a ser preso também [em cima].",
-            "correcao": "embaixo",
-            "explicacao": "Ele ganhou fixação embaixo, porque balançava nas missões de empurrar."
+            "texto": "Depois do Regional, o carro passou a ser estacionado já na [3ª] saída, longe do quebra-cabeça.",
+            "correcao": "1ª",
+            "explicacao": "Na 1ª saída o carro é estacionado pelo para-choque dianteiro, sem passar apertado entre a cancela e o quebra-cabeça."
           }
         },
         {

@@ -1130,9 +1130,9 @@
         },
         {
           "tipo": "erro",
-          "texto": "Na Dom Bosco, [20] estudantes responderam ao questionário impresso, e outros 20 responderam online.",
-          "correcao": "26",
-          "explicacao": "Foram 26 na Dom Bosco e 20 online, somando 46."
+          "texto": "Em nossa pesquisa inicial, buscamos coletar informações em duas formas diferentes. Parte das respostas vieram de um formulário online que a equipe divulgou e outra parte relevante veio da visita à [Escola Estadual Neusa Rezende].",
+          "correcao": "Dom Bosco",
+          "explicacao": "Foram 26 respostas na Dom Bosco e 20 online, somando 46."
         },
         {
           "tipo": "pares",
@@ -1183,7 +1183,7 @@
         },
         {
           "tipo": "escolha",
-          "enunciado": "Qual função as crianças mais queriam no professor de bolso?",
+          "enunciado": "No formulário de pesquisa que fizemos com os alunos da Dom Bosco, pedimos sugestões de ideias que as crianças imaginavam para um professor de bolso. Qual função as crianças mais sugeriram?",
           "opcoes": [
             "Tirar dúvidas de lição",
             "Jogos",
@@ -1485,19 +1485,15 @@
               "caixa": 0
             },
             {
-              "texto": "IA que gera rascunhos",
-              "caixa": 0
-            },
-            {
               "texto": "IA da Capivarinha",
               "caixa": 1
             },
             {
-              "texto": "Banco local com o conteúdo",
+              "texto": "Jornada de aprendizado guiado",
               "caixa": 1
             },
             {
-              "texto": "Aplicativo Android",
+              "texto": "Simulados para o aluno",
               "caixa": 1
             }
           ],
@@ -1607,11 +1603,10 @@
           "tipo": "ordem",
           "enunciado": "Coloque na ordem a sessão do experimento na ESEBA/UFU e no Colégio Dom Bosco.",
           "passos": [
-            "Pré-teste (Forma A)",
             "Divisão em dois grupos",
+            "Pré-teste (Forma A)",
             "15 minutos de estudo",
             "Pós-teste (Forma B)",
-            "Grupo da apostila conhece o app",
             "Formulário de percepção"
           ],
           "explicacao": "O grupo da apostila só tocou no app depois do pós-teste, para proteger a comparação."
@@ -2234,6 +2229,136 @@
           "frente": "DOI",
           "verso": "Código permanente que identifica um trabalho publicado",
           "explicacao": "Nosso trabalho tem DOI no repositório Zenodo."
+        }
+      ]
+    },
+    {
+      "id": "numeros-do-capi-aprende",
+      "titulo": "O Capi-Aprende em números",
+      "descricao": "Os números da pesquisa e o caminho do conteúdo, do professor ao aluno.",
+      "licao": 8,
+      "perguntas": [
+        {
+          "tipo": "pares",
+          "enunciado": "Ligue cada número ao que ele mostra.",
+          "pares": [
+            {
+              "esquerda": "22%",
+              "direita": "Brasileiros com conectividade significativa"
+            },
+            {
+              "esquerda": "3%",
+              "direita": "Conectividade significativa nas classes D e E"
+            },
+            {
+              "esquerda": "48,8%",
+              "direita": "Escolas de ensino fundamental que liberam a internet aos alunos"
+            },
+            {
+              "esquerda": "90,2%",
+              "direita": "Escolas de ensino fundamental que têm internet"
+            }
+          ],
+          "explicacao": "As fontes são a TIC Domicílios 2024 e o Censo Escolar 2024."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Embora ___% das escolas de ensino fundamental tenham internet, só ___% liberam o uso aos alunos.",
+          "respostas": [
+            "90,2",
+            "48,8"
+          ],
+          "distratores": [
+            "22",
+            "3"
+          ],
+          "explicacao": "Ter internet na escola não quer dizer que o aluno possa usar."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Dos 26 alunos da escola rural, quantos não têm computador nem tablet em casa?",
+          "respostas": [
+            "15",
+            "quinze",
+            "15 alunos"
+          ],
+          "explicacao": "15 de 26 alunos da escola rural, contra 1 de 20 nos demais."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Dos 20 estudantes que responderam o questionário online, quantos não tinham computador nem tablet?",
+          "opcoes": [
+            "1",
+            "5",
+            "9",
+            "15"
+          ],
+          "correta": 0,
+          "explicacao": "Só 1 de 20. A falta de aparelho se concentrou na escola rural."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantas crianças participaram do experimento na Escola Dom Bosco?",
+          "respostas": [
+            "10",
+            "dez",
+            "10 crianças"
+          ],
+          "explicacao": "Foram 10 alunos na Dom Bosco e 16 na ESEBA/UFU."
+        },
+        {
+          "tipo": "ordem",
+          "enunciado": "Coloque na ordem o caminho do conteúdo, do professor ao aluno e de volta.",
+          "passos": [
+            "O professor cria o conteúdo na plataforma",
+            "A IA monta um rascunho",
+            "O professor revisa e publica",
+            "O aluno baixa e estuda, mesmo sem internet",
+            "O progresso volta ao professor quando há internet"
+          ],
+          "explicacao": "A IA nunca publica nada sozinha: só depois da revisão o conteúdo é liberado para a turma."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que vai do celular do aluno para a plataforma do professor?",
+          "opcoes": [
+            "O uso, os resultados e as respostas que o aluno marcou como erradas",
+            "Todas as conversas com a Capivarinha",
+            "O nome e o endereço do aluno",
+            "Nada, os dados nunca saem do aparelho"
+          ],
+          "correta": 0,
+          "explicacao": "As conversas com a Capivarinha ficam no aparelho do aluno."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "O que os relatórios da plataforma mostram ao professor?",
+          "opcoes": [
+            "Quem usou o aplicativo, quem fez cada simulado e quais questões a turma mais erra",
+            "O que cada criança conversou com a Capivarinha",
+            "A localização dos alunos",
+            "A nota dos alunos nas outras matérias"
+          ],
+          "correta": 0,
+          "explicacao": "Saber quais questões a turma mais erra ajuda o professor a planejar a próxima aula."
+        },
+        {
+          "tipo": "vf",
+          "enunciado": "Na plataforma, cada professor vê só os alunos das suas turmas.",
+          "correta": true,
+          "explicacao": "Há também um perfil de gestão para cadastrar escolas, professores, turmas e alunos."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "A quem a equipe apresentou o Capi-Aprende na cidade?",
+          "opcoes": [
+            "Às Secretarias Municipais de Educação e da Juventude de Uberlândia",
+            "Ao Ministério da Educação",
+            "Só à diretoria do colégio",
+            "A nenhum órgão público"
+          ],
+          "correta": 0,
+          "explicacao": "Além disso, o trabalho foi publicado no Zenodo e ficou em 2º lugar na Feira Ciência Viva."
         }
       ]
     },

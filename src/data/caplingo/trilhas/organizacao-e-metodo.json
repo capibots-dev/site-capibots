@@ -934,6 +934,30 @@
           "texto": "O Esquenta TBR funcionou como um simulado, e as correções foram feitas para chegar melhor à etapa [nacional].",
           "correcao": "regional",
           "explicacao": "O Esquenta foi o pré-regional. As notas dele ajudaram a preparar a regional de Ituiutaba."
+        },
+        {
+          "tipo": "digite",
+          "enunciado": "Quantos encontros de treino a equipe registrou no diário de bordo na temporada?",
+          "respostas": [
+            "35",
+            "trinta e cinco",
+            "35 treinos",
+            "35 encontros"
+          ],
+          "explicacao": "Foram 35 encontros, com foco específico no round e na construção do robô."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Depois do Regional, a equipe passou de ___ para ___ treinos por semana.",
+          "respostas": [
+            "1",
+            "2"
+          ],
+          "distratores": [
+            "3",
+            "5"
+          ],
+          "explicacao": "Foi a primeira mudança de rotina depois da análise do Regional."
         }
       ]
     },
@@ -1584,6 +1608,43 @@
             }
           ],
           "explicacao": "Cada insucesso virou um aprendizado que a equipe leva para as próximas temporadas."
+        },
+        {
+          "tipo": "escolha",
+          "enunciado": "Depois do Regional, a equipe analisou cada round, missão por missão. O que descobriu sobre as duas missões zeradas?",
+          "opcoes": [
+            "Que as duas tinham a mesma causa-raiz",
+            "Que o robô precisava ser reconstruído",
+            "Que o tapete do colégio era diferente",
+            "Que os jurados erraram a conta"
+          ],
+          "correta": 0,
+          "explicacao": "O robô batia no trecho estreito entre a cancela e o quebra-cabeça; a penalidade bloqueou a Missão Maker."
+        },
+        {
+          "tipo": "lacunas",
+          "texto": "Cada problema registrado no diário virou uma mudança: os do torneio interno levaram ao Robôvara ___ e os do Regional, ao ___.",
+          "respostas": [
+            "2.0",
+            "2.1"
+          ],
+          "distratores": [
+            "1.0",
+            "3.0"
+          ],
+          "explicacao": "O diário de bordo é onde os problemas viram melhorias."
+        },
+        {
+          "tipo": "melhor",
+          "enunciado": "Como vocês descobriram o que deu errado no Regional?",
+          "respostas": [
+            "Analisamos round por round, missão por missão, e vimos que duas missões sem pontos tinham a mesma causa-raiz. Corrigimos isso no Robôvara 2.1.",
+            "Achamos que foi azar e continuamos do mesmo jeito.",
+            "Trocamos de robô e esperamos que melhorasse.",
+            "Cada um tinha uma opinião diferente e ficamos sem saber."
+          ],
+          "correta": 0,
+          "explicacao": "Procurar a causa-raiz evita corrigir só o efeito e deixar o problema voltar."
         }
       ]
     },
@@ -1648,6 +1709,20 @@
           "frente": "Melhoria contínua",
           "verso": "Avaliar e melhorar sempre, um pouco de cada vez",
           "explicacao": "Analisar as notas de cada torneio faz parte da melhoria contínua."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-causa-raiz",
+          "frente": "Causa-raiz",
+          "verso": "O motivo de verdade de um problema; resolvê-lo evita que ele volte",
+          "explicacao": "No Regional, a causa-raiz de duas missões zeradas foi uma só."
+        },
+        {
+          "tipo": "cartao",
+          "id": "cartao-diario-de-bordo",
+          "frente": "Diário de bordo",
+          "verso": "Caderno onde a equipe anota o que deu certo e o que deu errado",
+          "explicacao": "Cada problema anotado no diário virou uma mudança no robô."
         }
       ]
     },

@@ -306,14 +306,14 @@
         },
         {
           "tipo": "escolha",
-          "enunciado": "Qual é a pontuação máxima de uma partida do Kids 2, segundo as contas da equipe?",
+          "enunciado": "Qual é a pontuação máxima de uma partida(round) do Kids 2?",
           "opcoes": [
+            "100 pontos",
             "500 pontos",
-            "389 pontos",
-            "476 pontos",
-            "1.000 pontos"
+            "1.000 pontos",
+            "2.000 pontos"
           ],
-          "correta": 0,
+          "correta": 1,
           "explicacao": "30 + 35 + 128 + 45 + 42 + 20 + 55 + 75 + 30 + 40 = 500, com todos os blocos na cinza ou amarela."
         },
         {
