@@ -23,7 +23,7 @@ export type Caixas = Base & {
 };
 
 /** Flashcard: na lição vira "o que tem no verso?" com 3 versos errados tirados de outros cartões; no Baralho é cartão de estudo */
-export type Cartao = Base & { tipo: 'cartao'; frente: string; verso: string; grupo?: string };
+export type Cartao = Base & { tipo: 'cartao'; frente: string; verso: string; grupo?: string; palavra?: string };
 
 export type Pergunta = Escolha | VerdadeiroFalso | Lacunas | Ordem | Pares | Digite | Melhor | ErroTexto | Caixas | Cartao;
 
@@ -179,6 +179,8 @@ export type Progresso = {
   simulado: { ultimo?: ResultadoSimulado; melhor?: ResultadoSimulado; xpDia: string };
   /** dia do último Baralho estudado, por unidade ("trilha/unidade") */
   baralhos: Record<string, string>;
+  /** joguinhos de cartões, por "jogo/trilha": recorde e partidas com XP do dia */
+  jogos: Record<string, { recorde: number; xpDia: string; partidasHoje: number }>;
   /** XP e lições de hoje, que vão para o placar */
   hoje: { dia: string; xp: number; licoes: number };
   /** identidade no placar (só apelido); ausente até a criança entrar */
@@ -206,6 +208,7 @@ const vazio = (): Progresso => ({
   relampago: { recorde: 0, xpDia: '', rodadasHoje: 0 },
   simulado: { xpDia: '' },
   baralhos: {},
+  jogos: {},
   hoje: { dia: '', xp: 0, licoes: 0 },
 });
 
@@ -226,6 +229,7 @@ export const normalizarProgresso = (salvo: unknown): Progresso => {
     relampago: { ...base.relampago, ...s.relampago },
     simulado: { ...base.simulado, ...s.simulado },
     baralhos: s.baralhos ?? {},
+    jogos: s.jogos ?? {},
     hoje: { ...base.hoje, ...s.hoje },
   };
 };
@@ -641,10 +645,23 @@ export const mesclar = (a: Progresso, b: Progresso): Progresso => {
   const baralhos: Progresso['baralhos'] = {};
   for (const k of new Set([...Object.keys(a.baralhos), ...Object.keys(b.baralhos)])) baralhos[k] = depois(a.baralhos[k], b.baralhos[k]);
 
+  const jogos: Progresso['jogos'] = {};
+  for (const k of new Set([...Object.keys(a.jogos), ...Object.keys(b.jogos)])) {
+    const x = a.jogos[k];
+    const y = b.jogos[k];
+    if (!x || !y) jogos[k] = { ...(x ?? y) };
+    else
+      jogos[k] = {
+        recorde: x.recorde && y.recorde ? (k.startsWith('memoria') ? Math.min(x.recorde, y.recorde) : Math.max(x.recorde, y.recorde)) : x.recorde || y.recorde,
+        xpDia: depois(x.xpDia, y.xpDia),
+        partidasHoje: x.xpDia === y.xpDia ? maiorN(x.partidasHoje, y.partidasHoje) : x.xpDia > y.xpDia ? x.partidasHoje : y.partidasHoje,
+      };
+  }
+
   // XP do dia: se os dois aparelhos jogaram hoje, vale o maior (não dá para saber o que cada um somou sozinho)
   const hoje = a.hoje.dia === b.hoje.dia ? { dia: a.hoje.dia, xp: maiorN(a.hoje.xp, b.hoje.xp), licoes: maiorN(a.hoje.licoes, b.hoje.licoes) } : a.hoje.dia > b.hoje.dia ? { ...a.hoje } : { ...b.hoje };
 
-  return { xp: maiorN(a.xp, b.xp), sequencia, unidades, perguntas, relampago, simulado, baralhos, hoje, jogador: a.jogador ?? b.jogador, aviso: a.aviso };
+  return { xp: maiorN(a.xp, b.xp), sequencia, unidades, perguntas, relampago, simulado, baralhos, jogos, hoje, jogador: a.jogador ?? b.jogador, aviso: a.aviso };
 };
 
 const semJogador = (p: Progresso) => {
@@ -873,6 +890,88 @@ export const registrarBaralho = (chave: string) => {
   const p = lerProgresso();
   p.baralhos[chave] = dia();
   salvar(p);
+};
+
+// ---- Joguinhos com os cartões (memória, forca) ----
+
+export const PARTIDAS_COM_XP_JOGO = 3;
+export const XP_PARTIDA_JOGO = 5;
+
+/** Letras sem acento, em maiúsculas: "Giroscópio" vira "GIROSCOPIO" */
+export const semAcento = (t: string) =>
+  t
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toUpperCase();
+
+const PALAVRA_VALIDA = /^[\p{L}]+(-[\p{L}]+)*$/u;
+
+/** Palavra de jogo do cartão: o campo `palavra`, senão a frente se for uma palavra só de 3 a 14 letras; senão nada */
+export const palavraDeJogo = (c: Cartao): string | null => {
+  const serve = (t?: string) => {
+    const x = t?.trim();
+    if (!x || !PALAVRA_VALIDA.test(x)) return false;
+    const letras = x.replace(/-/g, '').length;
+    return letras >= 3 && letras <= 14;
+  };
+  if (c.palavra !== undefined) return serve(c.palavra) ? c.palavra.trim() : null;
+  return serve(c.frente) ? c.frente.trim() : null;
+};
+
+/** Cartões dos baralhos já destravados da trilha (unidades abertas) */
+export const cartoesDestravados = (trilha: Trilha, p: Progresso, liberado = false): Cartao[] =>
+  trilha.unidades.flatMap((u, i) => (unidadeAberta(trilha, i, p, liberado) ? cartoesDaUnidade(u) : []));
+
+export const MINIMO_MEMORIA = 4;
+
+/** Qualquer cartão serve, mas dois cartões com o mesmo verso não podem estar na mesma partida */
+export const cartoesParaMemoria = (cartoes: Cartao[]): Cartao[] => {
+  const versos = new Set<string>();
+  return cartoes.filter((c) => {
+    const v = c.verso.trim().toLowerCase();
+    if (versos.has(v)) return false;
+    versos.add(v);
+    return true;
+  });
+};
+
+export type PalavraJogo = { palavra: string; letras: string; dica: string; explicacao?: string };
+
+/** Palavras de jogo dos cartões destravados (letras sem acento em `letras`; sem repetir a mesma palavra) */
+export const palavrasDeJogo = (cartoes: Cartao[]): PalavraJogo[] => {
+  const vistas = new Set<string>();
+  const lista: PalavraJogo[] = [];
+  for (const c of cartoes) {
+    const palavra = palavraDeJogo(c);
+    if (!palavra) continue;
+    const letras = semAcento(palavra);
+    if (vistas.has(letras)) continue;
+    vistas.add(letras);
+    lista.push({ palavra, letras, dica: c.verso, explicacao: c.explicacao });
+  }
+  return lista;
+};
+
+export const recordeDoJogo = (jogo: string, trilhaId: string): number => lerProgresso().jogos[`${jogo}/${trilhaId}`]?.recorde ?? 0;
+
+/**
+ * Fecha uma partida: dá 5 XP nas 3 primeiras do dia (de cada jogo), guarda o recorde e não mexe em estrelas,
+ * sequência, vidas nem no registro de desempenho. `chave` é "jogo/trilha" ("memoria-4/..." guarda o menor número de jogadas).
+ */
+export const registrarJogo = (chave: string, resultado: number, menorEhMelhor = false) => {
+  const p = lerProgresso();
+  const hoje = dia();
+  const antes = p.jogos[chave] ?? { recorde: 0, xpDia: '', partidasHoje: 0 };
+  const j = antes.xpDia === hoje ? { ...antes } : { ...antes, xpDia: hoje, partidasHoje: 0 };
+  const xp = j.partidasHoje < PARTIDAS_COM_XP_JOGO ? XP_PARTIDA_JOGO : 0;
+  j.partidasHoje += 1;
+  const novoRecorde = menorEhMelhor ? !j.recorde || resultado < j.recorde : resultado > j.recorde;
+  if (novoRecorde) j.recorde = resultado;
+  p.jogos[chave] = j;
+  somarXp(p, xp);
+  salvar(p);
+  sincronizarDepois();
+  return { xp, novoRecorde, recorde: j.recorde };
 };
 
 // ---- Fotos das crianças nas histórias ----

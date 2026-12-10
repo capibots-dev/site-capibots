@@ -450,6 +450,8 @@ Cada cartão tem uma **frente** (o termo, a sigla, o número ou uma pergunta cur
 - Dentro da trilha, **nenhuma frente e nenhum verso podem se repetir**.
 - Os versos de uma mesma unidade devem ser **do mesmo tipo de coisa** (todos nomes de siglas, ou todos números, ou todos funções). Misturar tipos entrega a resposta. Para isso use o campo `grupo`: quando existir, as opções erradas saem só do mesmo grupo, e **cada grupo precisa de pelo menos 4 cartões** na trilha.
 - O cartão **não pode ser usado dentro de uma história**.
+- **Campo opcional `palavra`:** a palavra usada nos jogos de letras (forca) quando a frente não serve (de 3 a 14 letras, só letras com ou sem acento e hífen). Sem esse campo, a frente vale se for uma palavra só (3 a 14 letras, sem número nem outro sinal além do hífen). Cartão sem nenhuma das duas fica só no jogo da memória. Duas palavras de jogo iguais (sem acento) na mesma trilha são erro. Escolha uma palavra que a criança reconheça pela dica do verso.
+- **Jogos (botão 🎮 Jogos no topo de cada trilha):** usam só os cartões das unidades já destravadas. O **jogo da memória** aceita qualquer cartão (mínimo 4, sem dois versos iguais na mesma partida); a **forca** usa a palavra de jogo e o verso como dica. Cada jogo dá 5 XP nas 3 primeiras partidas do dia, não dá estrela, não conta como lição e não altera o Treino dos erros.
 - No Relâmpago o cartão não aparece (ele usa só verdadeiro ou falso e múltipla escolha). Nos demais modos aparece como qualquer pergunta.
 
 **Bons usos** (cada linha vem de uma unidade ou grupo diferente):

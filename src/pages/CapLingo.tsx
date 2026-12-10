@@ -13,6 +13,7 @@ import {
   SIMULADO_POR_TRILHA,
   TRILHAS,
   cartoesDaUnidade,
+  cartoesDestravados,
   dia,
   ehHistoria,
   elegiveisRelampago,
@@ -129,12 +130,21 @@ const CapLingo = () => {
                 <span className="text-4xl" aria-hidden>
                   {trilha.emoji}
                 </span>
-                <div>
+                <div className="min-w-0 flex-1">
                   <h2 id={`t-${trilha.id}`} className="text-xl font-extrabold">
                     {trilha.titulo}
                   </h2>
                   <p className="text-sm text-muted-foreground">{trilha.descricao}</p>
                 </div>
+                {cartoesDestravados(trilha, progresso, liberado).length >= CARTOES_PARA_BARALHO ? (
+                  <Button asChild size="sm" variant="outline" className="shrink-0">
+                    <Link to={`/caplingo/jogos/${trilha.id}${sufixo}`}>🎮 Jogos</Link>
+                  </Button>
+                ) : (
+                  <Button size="sm" variant="outline" disabled className="shrink-0" title="Destrave um baralho de cartões para jogar.">
+                    🎮 Jogos
+                  </Button>
+                )}
               </div>
               <ol className="space-y-4">
                 {trilha.unidades.map((unidade, i) => {

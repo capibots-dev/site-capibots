@@ -20,6 +20,9 @@ import CapLingoLicao from "./pages/CapLingoLicao";
 import CapLingoBaralho from "./pages/CapLingoBaralho";
 import { RaizApp } from "./components/caplingo/RaizApp";
 import CapLingoMapa from "./pages/CapLingoMapa";
+import CapLingoJogos from "./pages/CapLingoJogos";
+import CapLingoMemoria from "./pages/CapLingoMemoria";
+import CapLingoForca from "./pages/CapLingoForca";
 import CapLingoPerfil from "./pages/CapLingoPerfil";
 import CapLingoPlacar from "./pages/CapLingoPlacar";
 import CapLingoRelampago from "./pages/CapLingoRelampago";
@@ -28,6 +31,7 @@ import SimuladorTapete from "./pages/SimuladorTapete";
 import Rifa from "./pages/Rifa";
 import RifaPedido from "./pages/RifaPedido";
 import RifaAdmin from "./pages/RifaAdmin";
+import CapLingoAdmin from "./pages/CapLingoAdmin";
 import Imprensa from "./pages/Imprensa";
 import ImprensaRelease from "./pages/ImprensaRelease";
 import NotFound from "./pages/NotFound";
@@ -61,10 +65,14 @@ const App = () => (
           <Route path="/simulador-tapete" element={<SimuladorTapete />} />
           <Route path="/caplingo" element={<RaizApp />}>
             <Route index element={<CapLingo />} />
+            <Route path="admin" element={<CapLingoAdmin />} />
             <Route path="desafio" element={<CapLingoLicao modo="desafio" />} />
             <Route path="erros" element={<CapLingoLicao modo="erros" />} />
             <Route path="foco" element={<CapLingoLicao modo="foco" />} />
             <Route path="mapa" element={<CapLingoMapa />} />
+            <Route path="jogos/:trilha" element={<CapLingoJogos />} />
+            <Route path="jogos/:trilha/memoria" element={<CapLingoMemoria />} />
+            <Route path="jogos/:trilha/forca" element={<CapLingoForca />} />
             <Route path="placar" element={<CapLingoPlacar />} />
             <Route path="perfil" element={<CapLingoPerfil />} />
             <Route path="relampago" element={<CapLingoRelampago />} />

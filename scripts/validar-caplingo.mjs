@@ -82,6 +82,10 @@ const validarPergunta = (q, onde, { emHistoria = false } = {}) => {
       else if (q.frente.trim().length > MAX_FRENTE) e(`"frente" tem ${q.frente.trim().length} caracteres, o máximo é ${MAX_FRENTE}`);
       if (!texto(q.verso)) e('falta "verso"');
       else if (q.verso.trim().length > MAX_VERSO) e(`"verso" tem ${q.verso.trim().length} caracteres, o máximo é ${MAX_VERSO}`);
+      if (q.palavra !== undefined) {
+        if (typeof q.palavra !== 'string' || !/^\p{L}+(-\p{L}+)*$/u.test(q.palavra.trim())) e('"palavra" deve ter só letras (com ou sem acento) e hífen, sem espaço');
+        else if (q.palavra.trim().replace(/-/g, '').length < 3 || q.palavra.trim().replace(/-/g, '').length > 14) e('"palavra" deve ter de 3 a 14 letras');
+      }
       if (q.grupo !== undefined && !(typeof q.grupo === 'string' && SLUG.test(q.grupo))) e('"grupo" deve ter só minúsculas, números e hífens');
       if (q.id !== undefined && !(typeof q.id === 'string' && SLUG.test(q.id))) e('"id" deve ter só minúsculas, números e hífens');
       break;
@@ -164,6 +168,23 @@ const validarCartoes = (arquivo, trilha) => {
       else vistos.set(chave, unidade);
     }
   }
+  // Palavras de jogo (forca e demais jogos de letras): iguais na mesma trilha, sem acento, confundem o jogo
+  const semAcento = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const palavraDe = (q) => {
+    const ok = (t) => typeof t === 'string' && /^\p{L}+(-\p{L}+)*$/u.test(t.trim()) && t.trim().replace(/-/g, '').length >= 3 && t.trim().replace(/-/g, '').length <= 14;
+    if (q.palavra !== undefined) return ok(q.palavra) ? q.palavra.trim() : null;
+    return ok(q.frente) ? q.frente.trim() : null;
+  };
+  const palavrasVistas = new Map();
+  for (const { q, unidade, n } of todos) {
+    const w = palavraDe(q);
+    if (!w) continue;
+    const chave = semAcento(w);
+    if (palavrasVistas.has(chave)) erros.push(`${arquivo} > ${unidade} > pergunta ${n}: palavra de jogo "${w}" repetida na trilha (já aparece em ${palavrasVistas.get(chave)})`);
+    else palavrasVistas.set(chave, unidade);
+  }
+  if (palavrasVistas.size < 4) avisos.push(`${arquivo}: só ${palavrasVistas.size} palavra(s) de jogo; os jogos que precisam de 4 palavras ficarão cinza`);
+
   const grupos = new Map();
   for (const c of todos) {
     const g = c.q.grupo ?? null;
